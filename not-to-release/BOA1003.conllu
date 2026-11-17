@@ -44,7 +44,7 @@
 12	email	email	NOUN	_	_	10	obl	_	KID=2-6
 13	lei	lei	PRON	_	Number=Sing|Person=3|PronType=Prs	18	nsubj	_	KID=2-7
 14	però	però	ADV	_	_	18	advmod	_	KID=2-8
-15	m~	m~	X	_	_	16	reparandum	_	ExtLemma=me|ExtUPOS=PRON|Interrupted=Yes|KID=2-9
+15	m~	x	X	_	_	16	reparandum	_	ExtLemma=me|ExtUPOS=PRON|Interrupted=Yes|KID=2-9
 16	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	18	iobj	_	KID=2-10
 17	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	obj	_	KID=2-11
 18	manda	mandare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	parataxis:parenth	_	KID=2-12
@@ -104,13 +104,13 @@
 # text = okay
 # text_conversationanalysis = [°okay.°]
 # speaker_id = BO032
-1	okay	okay	INTJ	_	_	0	root	_	Backchannel=BOA1003_1b_2_5_7_8_11::36|Begin=15.425|End=15.811|Intonation=Falling|KID=9-0|OverlappingGroup=1|Volume=low
+1	okay	ok	INTJ	_	_	0	root	_	Backchannel=BOA1003_1b_2_5_7_8_11::36|Begin=15.425|End=15.811|Intonation=Falling|KID=9-0|OverlappingGroup=1|Volume=low
 
 # sent_id = BOA1003_10
 # text = certo
 # text_conversationanalysis = °c[erto.°]
 # speaker_id = BO032
-1	certo	certo	ADV	_	_	0	root	_	Backchannel=BOA1003_1b_2_5_7_8_11::45|Begin=18.515|End=18.937|Intonation=Falling|KID=10-0|OverlappingGroup=2|Volume=low
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Backchannel=BOA1003_1b_2_5_7_8_11::45|Begin=18.515|End=18.937|Intonation=Falling|KID=10-0|OverlappingGroup=2|Volume=low
 
 # sent_id = BOA1003_12
 # text = e questa parte
@@ -146,7 +146,7 @@
 # text = certo
 # text_conversationanalysis = [°certo.°]
 # speaker_id = BO032
-1	certo	certo	ADV	_	_	0	root	_	Begin=25.803|End=26.37|Intonation=Falling|KID=15-0|OverlappingGroup=7|Volume=low
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Begin=25.803|End=26.37|Intonation=Falling|KID=15-0|OverlappingGroup=7|Volume=low
 
 # sent_id = BOA1003_16
 # text = e questa parte qui
@@ -173,7 +173,7 @@
 # speaker_id = BO026
 1-2	alla	_	_	_	_	_	_	_	Begin=28.756|End=29.198|KID=18-0|OverlappingGroup=9|Prolonged=Yes
 1	a	a	ADP	_	_	2	case	_	KID=18-0a
-2	la	la	X	_	_	0	root	_	Coconstruct=conj:reform::BOA1003_17::1|ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=18-0b
+2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	0	root	_	Coconstruct=conj:reform::BOA1003_17::1|ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=18-0b
 
 # sent_id = BOA1003_19
 # text = e alla ca' foscari c'era anche appunto pao~ pallotti vagoni e infatti alcuni e serragiotto
@@ -189,7 +189,7 @@
 7	era	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=19-5
 8	anche	anche	ADV	_	_	11	advmod	_	KID=19-6
 9	appunto	appunto	ADV	_	_	11	discourse	_	KID=19-7
-10	pao~	pao~	X	_	_	11	reparandum	_	Interrupted=Yes|KID=19-8
+10	pao~	x	X	_	_	11	reparandum	_	Interrupted=Yes|KID=19-8
 11	pallotti	Pallotti	PROPN	_	_	7	nsubj	_	Intonation=WeaklyRising|KID=19-9
 12	vagoni	Vagoni	PROPN	_	_	11	conj	_	Intonation=WeaklyRising|KID=19-10|OverlappingGroup=10
 13	e	e	CCONJ	_	_	15	cc	_	KID=19-11|PaceFast=Yes|Prolonged=Yes
@@ -221,7 +221,7 @@
 11	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	KID=21-10
 12	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	ccomp	_	KID=21-11
 13	da	da	ADP	_	_	14	mark	_	KID=21-12
-14	verb~	verb~	X	_	_	12	xcomp	_	Interrupted=Yes|KID=21-13
+14	verb~	x	X	_	_	12	xcomp	_	Interrupted=Yes|KID=21-13
 15	dovrei	dovere	AUX	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	aux	_	KID=21-14
 16	riuscire	riuscire	VERB	_	VerbForm=Inf	12	parataxis:restart	_	KID=21-15
 17	anche	anche	ADV	_	_	19	advmod	_	KID=21-16
@@ -306,15 +306,15 @@
 13	tipo	tipo	NOUN	_	Gender=Masc|Number=Sing	12	discourse	_	KID=27-13|PaceFast=Yes
 14	millecinquecento	millecinquecento	NUM	_	NumType=Card	15	nummod	_	KID=27-14|OverlappingGroup=14|PaceFast=Yes
 15	euro	euro	NOUN	_	Gender=Masc	12	xcomp	_	KID=27-15|OverlappingGroup=14|PaceFast=Yes
-16	quindi	quindi	CCONJ	_	_	17	cc	_	KID=27-16|OverlappingGroup=14|PaceFast=Yes
+16	quindi	quindi	ADV	_	_	17	advmod	_	KID=27-16|OverlappingGroup=14|PaceFast=Yes
 17	voglio	volere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	parataxis	_	KID=27-17|PaceFast=Yes
-18	di~	di~	X	_	_	17	dep	_	End=53.7|Intonation=WeaklyRising|KID=27-18|PaceFast=Yes
+18	di~	x	X	_	_	17	dep	_	End=53.7|Intonation=WeaklyRising|KID=27-18|PaceFast=Yes
 
 # sent_id = BOA1003_28
 # text = quindi
 # text_conversationanalysis = [°quindi,°]
 # speaker_id = BO026
-1	quindi	quindi	CCONJ	_	_	0	root	_	Begin=52.545|End=53.116|Intonation=WeaklyRising|KID=28-0|OverlappingGroup=14|Volume=low
+1	quindi	quindi	ADV	_	_	0	root	_	Begin=52.545|End=53.116|Intonation=WeaklyRising|KID=28-0|OverlappingGroup=14|Volume=low
 
 # sent_id = BOA1003_29_30
 # text = mi dispiace più che altro perché riuscirei proprio con il suo esame a farcela
@@ -333,14 +333,17 @@
 11	suo	suo	ADJ	_	_	12	amod	_	KID=30-4|PaceFast=Yes
 12	esame	esame	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	KID=30-5|PaceFast=Yes
 13	a	a	ADP	_	_	14	case	_	KID=30-6|PaceFast=Yes
-14	farcela	farcela	NOUN	_	_	7	xcomp	_	End=57.159|Intonation=WeaklyRising|KID=30-7|OverlappingGroup=15|PaceFast=Yes
+14-16	farcela	_	_	_	_	_	_	_	End=57.159|Intonation=WeaklyRising|KID=30-7|OverlappingGroup=15|PaceFast=Yes
+14	far	fare	VERB	_	VerbForm=Inf	7	xcomp	_	KID=30-7a
+15	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	14	expl	_	KID=30-7b
+16	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	expl	_	KID=30-7c
 
 # sent_id = BOA1003_31
 # text = ora me lo scrivo
 # text_conversationanalysis = [ora me lo] scrivo.
 # speaker_id = BO026
 1	ora	ora	ADV	_	_	4	advmod	_	Begin=56.518|KID=31-0|OverlappingGroup=15
-2	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	4	expl	_	KID=31-1|OverlappingGroup=15
+2	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	4	expl	_	KID=31-1|OverlappingGroup=15
 3	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	KID=31-2|OverlappingGroup=15
 4	scrivo	scrivere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	End=57.552|Intonation=Falling|KID=31-3
 
@@ -355,7 +358,7 @@
 5	fa	fare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	KID=32-4
 6	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	KID=32-5
 7	colloquio	colloquio	NOUN	_	Gender=Masc|Number=Sing	5	obj	_	KID=32-6
-8	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	10	iobj	_	KID=32-7
+8	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	10	iobj	_	KID=32-7
 9	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	KID=32-8
 10	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=32-9
 11	e	e	CCONJ	_	_	12	cc	_	KID=32-10
@@ -598,7 +601,7 @@
 # speaker_id = BO032
 1	okay	ok	INTJ	_	_	0	root	_	Begin=98.245|Intonation=Falling|KID=53-0
 2	perfetto	perfetto	ADJ	_	Gender=Masc|Number=Sing	1	conj	_	Intonation=Falling|KID=53-1|OverlappingGroup=29
-3	quindi	quindi	SCONJ	_	_	8	mark	_	KID=53-2|OverlappingGroup=29|PaceFast=Yes
+3	quindi	quindi	ADV	_	_	8	advmod	_	KID=53-2|OverlappingGroup=29|PaceFast=Yes
 4	a	a	ADP	_	_	6	case	_	KID=53-3|PaceFast=Yes
 5	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	KID=53-4|PaceFast=Yes
 6	punto	punto	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	KID=53-5|PaceFast=Yes
@@ -684,7 +687,7 @@
 2	no	no	ADV	_	PronType=Neg	0	root	_	Intonation=Falling|KID=63-1|OverlappingGroup=35
 3	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	5	nsubj	_	KID=63-2|OverlappingGroup=35
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	KID=63-3
-5	suo	suo	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	2	conj	_	End=109.431|Intonation=Falling|KID=63-4
+5	suo	suo	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	2	conj	_	End=109.431|Intonation=Falling|KID=63-4
 
 # sent_id = BOA1003_64
 # text = okay

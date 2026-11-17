@@ -12,7 +12,7 @@
 # text_conversationanalysis = ha dimentica~ ah non l' ho neanche visto meno male.
 # speaker_id = BO026
 1	ha	avere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	aux	_	Begin=3.17|KID=0-0
-2	dimentica~	dimentica~	X	_	_	0	root	_	ExtUPOS=PROPN|Interrupted=Yes|KID=0-1
+2	dimentica~	x	X	_	_	0	root	_	ExtUPOS=PROPN|Interrupted=Yes|KID=0-1
 3	ah	ah	INTJ	_	_	8	discourse	_	KID=0-2
 4	non	non	ADV	_	PronType=Neg	8	advmod	_	KID=0-3
 5	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	8	obj	_	KID=0-4|SpaceAfter=No
@@ -23,10 +23,10 @@
 10	male	male	ADV	_	_	8	advmod	_	End=6.498|Intonation=Falling|KID=0-9
 
 # sent_id = BOA1009_1
-# text = buonasera io sono qua per chiederle se voleva far mi da correlatrice
+# text = buonasera io sono qua per chiederle se voleva farmi da correlatrice
 # text_conversationanalysis = buonasera. | io sono qua per chiederle se voleva farmi da correlatrice
 # speaker_id = BO037
-1	buonasera	buonasera	NOUN	_	_	3	discourse	_	Begin=8.32|End=8.955|Intonation=Falling|KID=1-0
+1	buonasera	buonasera	INTJ	_	_	3	discourse	_	Begin=8.32|End=8.955|Intonation=Falling|KID=1-0
 2	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Begin=9.286|KID=2-0
 3	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=2-1
 4	qua	qua	ADV	_	_	3	advmod	_	KID=2-2
@@ -36,10 +36,11 @@
 7	le	le	PRON	_	Clitic=Yes|Gender=Fem|Person=3|PronType=Prs	6	iobj	_	KID=2-4b
 8	se	se	SCONJ	_	_	10	mark	_	KID=2-5
 9	voleva	volere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	aux	_	KID=2-6
-10	far	fare	VERB	_	VerbForm=Inf	6	ccomp	_	KID=2-7
-11	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	10	iobj	_	KID=2-7
+10-11	farmi	_	_	_	_	_	_	_	KID=2-7
+10	far	fare	VERB	_	VerbForm=Inf	6	ccomp	_	KID=2-7a
+11	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	10	iobj	_	KID=2-7b
 12	da	da	ADP	_	_	13	case	_	KID=2-8
-13	correlatrice	correlatore	NOUN	_	_	10	nmod	_	KID=2-9
+13	correlatrice	correlatrice	NOUN	_	_	10	nmod	_	KID=2-9
 
 # sent_id = BOA1009_2
 # text = io ho come relatrice la professoressa rossi
@@ -48,9 +49,9 @@
 1	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	KID=2-10
 2	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=2-11
 3	come	come	ADP	_	_	4	case	_	KID=2-12
-4	relatrice	relatore	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	KID=2-13
+4	relatrice	relatrice	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	KID=2-13
 5	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	KID=2-14
-6	professoressa	professore	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	KID=2-15
+6	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	KID=2-15
 7	rossi	Rossi	PROPN	_	_	6	nmod	_	End=14.985|Intonation=Falling|KID=2-16
 
 # sent_id = BOA1009_3_4_6
@@ -179,13 +180,13 @@
 2	parlato	parlare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=13-1
 3	con	con	ADP	_	_	5	case	_	KID=13-2
 4	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=13-3
-5	professoressa	professore	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	KID=13-4
+5	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	KID=13-4
 6	rossi	Rossi	PROPN	_	_	5	nmod	_	KID=13-5
 7	che	che	PRON	_	PronType=Rel	9	nsubj	_	KID=13-6
 8	ha	avere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	KID=13-7
 9	accettato	accettare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	acl:relcl	_	KID=13-8
 10	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	KID=13-9
-11	mio	mio	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	12	det:poss	_	KID=13-10
+11	mio	mio	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	12	amod	_	KID=13-10
 12	progetto	progetto	NOUN	_	Gender=Masc|Number=Sing	9	obj	_	KID=13-11
 13	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	aux	_	KID=13-12
 14	molto	molto	ADV	_	_	15	advmod	_	KID=13-13
@@ -261,11 +262,11 @@
 # text = no lo so la professoressa verdi mi ha detto che sarà in congedo malattia per cui ha detto che può seguirmi informalmente però
 # text_conversationanalysis = [no: lo so la] [pr]ofessoressa verdi mi ha detto che sarà in congedo malattia per cui, | ha detto che può seguirmi informalmente però,
 # speaker_id = BO037
-1	no	no	INTJ	_	_	0	root	_	Begin=57.018|KID=21-0|OverlappingGroup=8|Prolonged=Yes
+1	no	no	ADV	_	PronType=Neg	0	root	_	Begin=57.018|KID=21-0|OverlappingGroup=8|Prolonged=Yes
 2	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	KID=21-1|OverlappingGroup=8
 3	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	conj	_	KID=21-2|OverlappingGroup=8
 4	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=21-3|OverlappingGroup=8
-5	professoressa	professoresso	ADJ	_	_	9	nsubj	_	KID=21-4|OverlappingGroup=9
+5	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	9	nsubj	_	KID=21-4|OverlappingGroup=9
 6	verdi	Verdi	PROPN	_	_	5	nmod	_	KID=21-5
 7	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	9	iobj	_	KID=21-6
 8	ha	avere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	KID=21-7
@@ -305,10 +306,10 @@
 6	non	non	ADV	_	PronType=Neg	8	advmod	_	KID=24-5
 7	può	potere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	KID=24-6
 8-9	farmi	_	_	_	_	_	_	_	KID=24-7
-8	far	fare	NOUN	_	_	5	conj:reform	_	KID=24-7a
+8	far	fare	VERB	_	VerbForm=Inf	5	conj:reform	_	KID=24-7a
 9	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	8	iobj	_	KID=24-7b
 10	da	da	ADP	_	_	11	case	_	KID=24-8
-11	correlatrice	correlatore	NOUN	_	_	8	obl	_	KID=24-9
+11	correlatrice	correlatrice	NOUN	_	_	8	obl	_	KID=24-9
 12	né	né	CCONJ	_	_	13	cc	_	KID=24-10|OverlappingGroup=11
 13	niente	niente	PRON	_	PronType=Ind	11	conj	_	KID=24-11|OverlappingGroup=11
 14	per	per	ADP	_	_	15	case	_	KID=24-12
@@ -323,7 +324,7 @@
 22-23	sulla	_	_	_	_	_	_	_	KID=27-1
 22	su	su	ADP	_	_	24	case	_	KID=27-1a
 23	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	KID=27-1b
-24	professoressa	professore	NOUN	_	Gender=Fem|Number=Sing	18	obl	_	KID=27-2|OverlappingGroup=12
+24	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	18	obl	_	KID=27-2|OverlappingGroup=12
 25	rossi	Rossi	PROPN	_	_	24	nmod	_	End=72.498|Intonation=Falling|KID=27-3
 26	che	che	PRON	_	PronType=Rel	31	nsubj	_	Begin=72.965|KID=29-0
 27	comunque	comunque	ADV	_	_	31	advmod	_	KID=29-1
@@ -491,7 +492,7 @@
 # text = certo
 # text_conversationanalysis = [certo].
 # speaker_id = BO037
-1	certo	certo	ADV	_	_	0	root	_	Begin=91.3|End=91.848|Intonation=Falling|KID=40-0|OverlappingGroup=18
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Begin=91.3|End=91.848|Intonation=Falling|KID=40-0|OverlappingGroup=18
 
 # sent_id = BOA1009_41
 # text = sì sì infatti comunque un po' di materiale usato quello del corso di didattica dell'italiano L2
@@ -573,15 +574,15 @@
 15	comunque	comunque	ADV	_	_	39	discourse	_	KID=48-1
 16	sia	sia	CCONJ	_	_	18	cc	_	KID=48-2
 17	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	KID=48-3
-18	professoressa	professore	NOUN	_	Gender=Fem|Number=Sing	39	nsubj	_	KID=48-4
+18	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	39	nsubj	_	KID=48-4
 19	rossi	Rossi	PROPN	_	_	18	nmod	_	KID=48-5
 20	che	che	CCONJ	_	_	22	cc	_	KID=48-6
 21	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	22	iobj	_	KID=48-7
-22	professoressa	professoressare	VERB	_	_	18	conj	_	KID=48-8
+22	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	18	conj	_	KID=48-8
 23	verdi	Verdi	PROPN	_	_	22	nmod	_	KID=48-9|PauseAfter=Yes
 24	sia	essere	CCONJ	_	_	27	cc	_	KID=48-11
 25	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	KID=48-12
-26	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	27	det:poss	_	KID=48-13
+26	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	27	amod	_	KID=48-13
 27	scuola	scuola	NOUN	_	Gender=Fem|Number=Sing	18	conj	_	KID=48-14
 28-29	della	_	_	_	_	_	_	_	KID=48-15
 28	di	di	ADP	_	_	30	case	_	KID=48-15a
@@ -602,7 +603,7 @@
 42	quindi	quindi	ADV	_	_	44	cc	_	KID=48-27|OverlappingGroup=24
 43	comunque	comunque	ADV	_	_	44	discourse	_	End=117.735|Intonation=WeaklyRising|KID=48-28
 44	materliali	materliale	NOUN	_	_	41	conj:reform	_	Begin=117.848|KID=50-0
-45	bibliografie	bibliografio	ADJ	_	_	41	conj:reform	_	KID=50-1|OverlappingGroup=25
+45	bibliografie	bibliografia	NOUN	_	_	41	conj:reform	_	KID=50-1|OverlappingGroup=25
 46	cose	cosa	NOUN	_	Gender=Fem|Number=Plur	41	conj:reform	_	End=119.87|Intonation=WeaklyRising|KID=50-2|OverlappingGroup=25
 
 # sent_id = BOA1009_47
@@ -641,9 +642,9 @@
 5	sì	sì	ADV	_	_	3	conj	_	KID=52-4|OverlappingGroup=27|PaceFast=Yes
 6	sì	sì	ADV	_	_	3	conj	_	KID=52-5|OverlappingGroup=27|PaceFast=Yes
 7	sì	sì	ADV	_	_	3	conj	_	KID=52-6|OverlappingGroup=27
-8	esatto	esatto	ADV	_	_	3	conj	_	KID=52-7
+8	esatto	esatto	ADJ	_	Gender=Masc|Number=Sing	3	conj	_	KID=52-7
 9	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	aux	_	KID=52-8
-10	fatto	figere	VERB	_	_	0	root	_	KID=52-9
+10	fatto	fare	VERB	_	_	0	root	_	KID=52-9
 11	tre	tre	NUM	_	NumType=Card	12	nummod	_	KID=52-10
 12	anni	anno	NOUN	_	Gender=Masc|Number=Plur	10	obj	_	KID=52-11
 13	di	di	ADP	_	_	14	case	_	KID=52-12
@@ -741,7 +742,7 @@
 8	tendenzialmente	tendenzialmente	ADV	_	_	11	advmod	_	KID=61-6|OverlappingGroup=31
 9	tutti	tutto	DET	_	Gender=Masc|Number=Plur|PronType=Tot	11	det	_	KID=61-7|OverlappingGroup=31
 10	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	_	KID=61-8|OverlappingGroup=31
-11	lav~	lav~	X	_	_	4	conj	_	End=142.668|Interrupted=Yes|KID=61-9|OverlappingGroup=31
+11	lav~	x	X	_	_	4	conj	_	End=142.668|Interrupted=Yes|KID=61-9|OverlappingGroup=31
 
 # sent_id = BOA1009_62
 # text = perché lo fanno per i genitori
@@ -760,7 +761,7 @@
 # speaker_id = BO037
 1	eh	eh	INTJ	_	_	5	discourse:filler	_	Begin=143.03|KID=63-0|Prolonged=Yes
 2	mh	mh	INTJ	_	_	5	discourse:filler	_	KID=63-1
-3	no	no	INTJ	_	_	5	discourse	_	Backchannel=BOA1009_62::3|KID=63-2
+3	no	no	ADV	_	PronType=Neg	5	discourse	_	Backchannel=BOA1009_62::3|KID=63-2
 4	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	KID=63-3
 5	fanno	fare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=63-4
 6	comunque	comunque	ADV	_	_	5	advmod	_	KID=63-5
@@ -785,7 +786,7 @@
 # text_conversationanalysis = s[ì esattamen]te come per il brokeri:ng dell[e lingue:]
 # speaker_id = BO026
 1	sì	sì	ADV	_	_	0	root	_	Begin=149.136|KID=64-0|OverlappingGroup=33
-2	esattamente	esatto	ADV	_	_	1	advmod	_	KID=64-1|OverlappingGroup=33
+2	esattamente	esattamente	ADV	_	_	1	advmod	_	KID=64-1|OverlappingGroup=33
 3	come	come	ADP	_	_	6	case	_	KID=64-2
 4	per	per	ADP	_	_	6	case	_	KID=64-3
 5	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=64-4
@@ -807,7 +808,7 @@
 # text = esatto esattamente
 # text_conversationanalysis = [esatto (.) es]attamente.
 # speaker_id = BO037
-1	esatto	esatto	ADV	_	_	0	root	_	Begin=152.071|KID=66-0|OverlappingGroup=34
+1	esatto	esatto	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Begin=152.071|KID=66-0|OverlappingGroup=34
 2	esattamente	esattamente	ADV	_	_	1	conj:reform	_	End=153.707|Intonation=Falling|KID=66-2|OverlappingGroup=34
 
 # sent_id = BOA1009_67
@@ -896,14 +897,14 @@
 2	conosce	conoscere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	reparandum	_	KID=76-1|OverlappingGroup=39
 3	lei	lei	PRON	_	Number=Sing|Person=3|PronType=Prs	5	nsubj	_	KID=76-2
 4	co	co	X	_	_	5	reparandum	_	KID=76-3
-5	conosce	conore	VERB	_	_	0	root	_	KID=76-4
+5	conosce	conoscere	VERB	_	_	0	root	_	KID=76-4
 6	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	KID=76-5
 7	scuola	scuola	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	KID=76-6
-8	torine~	torine~	X	_	_	7	dep	_	Interrupted=Yes|KID=76-7
+8	torine~	x	X	_	_	7	dep	_	Interrupted=Yes|KID=76-7
 9-10	del	_	_	_	_	_	_	_	KID=76-8
 9	di	di	ADP	_	_	11	case	_	KID=76-8a
 10	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	KID=76-8b
-11	piemonte	piemonte	NOUN	_	_	7	nmod	_	KID=76-9
+11	piemonte	Piemonte	PROPN	_	_	7	nmod	_	KID=76-9
 12	dove	dove	ADV	_	_	14	advmod	_	KID=76-10
 13	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	KID=76-11
 14	fatto	fare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	acl:relcl	_	KID=76-12
@@ -934,7 +935,7 @@
 # text = cioè i bambini compagni dei bambini non udenti che hanno imparato e ora comunicano mh
 # text_conversationanalysis = [cioè i bambini] compagni dei bam[bini non udenti che hanno impa]rato [e:: ora comunicano, mh].
 # speaker_id = BO026
-1	cioè	cioè	ADV	_	_	3	cc	_	Begin=181.065|KID=79-0|OverlappingGroup=41
+1	cioè	cioè	CCONJ	_	_	3	cc	_	Begin=181.065|KID=79-0|OverlappingGroup=41
 2	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	KID=79-1|OverlappingGroup=41
 3	bambini	bambino	NOUN	_	Gender=Masc|Number=Plur	0	root	_	KID=79-2|OverlappingGroup=41
 4	compagni	compagno	NOUN	_	Gender=Masc|Number=Plur	3	appos	_	KID=79-3
@@ -958,7 +959,7 @@
 # speaker_id = BO037
 1	che	che	PRON	_	PronType=Rel	3	nsubj	_	Begin=183.055|KID=80-0|OverlappingGroup=42
 2	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	KID=80-1|OverlappingGroup=42
-3	imparato	imparato	VERB	_	_	0	root	_	Coconstruct=conj:reform::BOA1009_79::12|Intonation=WeaklyRising|KID=80-2|OverlappingGroup=42
+3	imparato	imparare	VERB	_	_	0	root	_	Coconstruct=conj:reform::BOA1009_79::12|Intonation=WeaklyRising|KID=80-2|OverlappingGroup=42
 4	sì	sì	ADV	_	_	3	advmod	_	End=184.707|Intonation=Falling|KID=80-3|OverlappingGroup=42
 
 # sent_id = BOA1009_81
@@ -1040,7 +1041,7 @@
 # text = okay
 # text_conversationanalysis = [okay].
 # speaker_id = BO037
-1	okay	okay	INTJ	_	_	0	root	_	Begin=197.106|End=197.5|Intonation=Falling|KID=87-0|OverlappingGroup=47
+1	okay	ok	INTJ	_	_	0	root	_	Begin=197.106|End=197.5|Intonation=Falling|KID=87-0|OverlappingGroup=47
 
 # sent_id = BOA1009_88
 # text = per quello n~ non c'è problema perché sono
@@ -1048,12 +1049,12 @@
 # speaker_id = BO037
 1	per	per	ADP	_	_	2	case	_	Begin=199.29|KID=88-0|OverlappingGroup=46
 2	quello	quello	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	6	obl	_	KID=88-1|OverlappingGroup=46
-3	n~	n~	X	_	_	6	dep	_	Interrupted=Yes|KID=88-2|OverlappingGroup=46
+3	n~	x	X	_	_	6	dep	_	Interrupted=Yes|KID=88-2|OverlappingGroup=46
 4	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=88-3|OverlappingGroup=46
 5	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=88-4|OverlappingGroup=46|SpaceAfter=No
 6	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=88-5|OverlappingGroup=46
 7	problema	problema	NOUN	_	Gender=Masc|Number=Sing	6	nsubj	_	KID=88-6|OverlappingGroup=46
-8	perché	poiperché	SCONJ	_	_	9	mark	_	KID=88-7|OverlappingGroup=48
+8	perché	perché	SCONJ	_	_	9	mark	_	KID=88-7|OverlappingGroup=48
 9	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	advcl	_	End=202.267|KID=88-8|OverlappingGroup=48|Prolonged=Yes
 
 # sent_id = BOA1009_89b_91
@@ -1077,7 +1078,7 @@
 # text = certo
 # text_conversationanalysis = [certo].
 # speaker_id = BO037
-1	certo	certo	ADV	_	_	0	root	_	Begin=202.488|End=203.133|Intonation=Falling|KID=90-0|OverlappingGroup=49
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Begin=202.488|End=203.133|Intonation=Falling|KID=90-0|OverlappingGroup=49
 
 # sent_id = BOA1009_92
 # text = eh se lei dice che la rossi la può seguire
@@ -1125,7 +1126,7 @@
 6-7	dei	_	_	_	_	_	_	_	KID=94-5
 6	di	di	ADP	_	_	8	case	_	KID=94-5a
 7	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	_	KID=94-5b
-8	progett~	progett~	X	_	_	5	dep	_	ExtUPOS=PROPN|Interrupted=Yes|KID=94-6
+8	progett~	x	X	_	_	5	dep	_	ExtUPOS=PROPN|Interrupted=Yes|KID=94-6
 
 # sent_id = BOA1009_94b
 # text = lei la seguirebbe in quanto della stessa scuola la xxx della scuola interpreti
@@ -1142,7 +1143,7 @@
 8	stessa	stesso	ADJ	_	_	9	amod	_	KID=94-13
 9	scuola	scuola	NOUN	_	Gender=Fem|Number=Sing	3	obl	_	KID=94-14
 10	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	reparandum	_	KID=94-15
-11	xxx	x	SYM	_	_	14	dep	_	KID=94-16|OverlappingGroup=53
+11	xxx	x	X	_	_	14	dep	_	KID=94-16|OverlappingGroup=53
 12-13	della	_	_	_	_	_	_	_	KID=94-17
 12	di	di	ADP	_	_	14	case	_	KID=94-17a
 13	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	KID=94-17b
@@ -1158,7 +1159,7 @@
 3	sì	sì	ADV	_	_	1	conj	_	KID=96-1|OverlappingGroup=52
 4	sì	sì	ADV	_	_	1	conj	_	KID=96-2|OverlappingGroup=52
 5	sì	sì	ADV	_	_	1	conj	_	KID=96-3|OverlappingGroup=52
-6	assolutamente	assoluto	ADV	_	_	7	advmod	_	KID=96-4
+6	assolutamente	assolutamente	ADV	_	_	7	advmod	_	KID=96-4
 7	sì	sì	ADV	_	_	1	conj	_	End=221.84|Intonation=Falling|KID=96-5
 8	sì	sì	ADV	_	_	1	conj	_	Begin=222.105|KID=97-0
 9	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	KID=97-1
@@ -1189,7 +1190,7 @@
 32	appunto	appunto	ADV	_	_	35	advmod	_	KID=97-22
 33	questi	questo	PRON	_	Gender=Masc|Number=Plur|PronType=Dem	35	det	_	End=228.146|KID=97-23|Prolonged=Yes
 34	eh	eh	INTJ	_	_	35	discourse:filler	_	Begin=228.786|KID=99-0
-35	bambini	bambine	NOUN	_	_	29	acl:relcl	_	KID=99-1
+35	bambini	bambino	NOUN	_	_	29	acl:relcl	_	KID=99-1
 36	udenti	udente	ADJ	_	_	35	amod	_	KID=99-2|PaceFast=Yes
 37	figli	figlio	NOUN	_	Gender=Masc|Number=Plur	35	nmod	_	KID=99-3|PaceFast=Yes
 38	di	di	ADP	_	_	39	case	_	KID=99-4|PaceFast=Yes
@@ -1228,12 +1229,12 @@
 # speaker_id = BO026
 1	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	Begin=234.616|KID=101-0|OverlappingGroup=55|Prolonged=Yes
 2	servizio	servizio	NOUN	_	Gender=Masc|Number=Sing	31	nsubj	_	KID=101-1|OverlappingGroup=55
-3	dis~	dis~	X	_	_	2	dep	_	Interrupted=Yes|KID=101-2
+3	dis~	x	X	_	_	2	dep	_	Interrupted=Yes|KID=101-2
 4	studenti	studento	NOUN	_	_	2	nmod	_	KID=101-3
 5	disabili	disabile	ADJ	_	Number=Plur	4	amod	_	KID=101-4
 6	e	e	CCONJ	_	_	8	cc	_	KID=101-5|Prolonged=Yes
 7	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	KID=101-6|Prolonged=Yes
-8	professoressa	professore	NOUN	_	Gender=Fem|Number=Sing	2	conj	_	KID=101-7
+8	professoressa	professoressa	NOUN	_	Gender=Fem|Number=Sing	2	conj	_	KID=101-7
 9	che	che	PRON	_	PronType=Rel	13	nsubj	_	KID=101-8
 10	adesso	adesso	ADV	_	_	13	advmod	_	KID=101-9
 11	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	KID=101-10
@@ -1244,7 +1245,7 @@
 16	gruppo	gruppo	NOUN	_	Gender=Masc|Number=Sing	2	conj	_	KID=104-2
 17	di	di	ADP	_	_	18	case	_	KID=104-3
 18	assegnisti	assegnista	NOUN	_	_	16	nmod	_	KID=104-4
-19	av~	av~	X	_	_	20	reparandum	_	Interrupted=Yes|KID=104-5
+19	av~	x	X	_	_	20	reparandum	_	Interrupted=Yes|KID=104-5
 20	avevano	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	31	aux	_	KID=104-6
 21	inizialmente	inizialmente	ADV	_	_	23	advmod	_	KID=104-7
 22	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	23	expl	_	KID=104-8|SpaceAfter=No
@@ -1257,7 +1258,7 @@
 28	gruppo	gruppo	NOUN	_	Gender=Masc|Number=Sing	23	obl	_	KID=104-13
 29	di	di	ADP	_	_	30	case	_	KID=104-14
 30	ricerca	ricerca	NOUN	_	Gender=Fem|Number=Sing	28	nmod	_	KID=104-15
-31	lavorato	lavorato	VERB	_	_	0	root	_	End=250.301|Intonation=WeaklyRising|KID=104-16
+31	lavorato	lavorare	VERB	_	_	0	root	_	End=250.301|Intonation=WeaklyRising|KID=104-16
 32-33	sul	_	_	_	_	_	_	_	Begin=250.715|KID=105-0|Prolonged=Yes
 32	su	su	ADP	_	_	33	case	_	KID=105-0a
 33	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	reparandum	_	KID=105-0b
@@ -1381,8 +1382,8 @@
 4	con	con	ADP	_	_	5	case	_	KID=114-3
 5	ex-broker	ex-broker	NOUN	_	_	3	obl	_	KID=114-5|OverlappingGroup=59
 6	perché	perché	SCONJ	_	_	10	mark	_	KID=114-6|OverlappingGroup=59
-7	loro	loro	DET	_	Poss=Yes|PronType=Prs	10	nsubj	_	KID=114-7
-8	mh	mh	NOUN	_	_	10	discourse:filler	_	KID=114-8
+7	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	10	nsubj	_	KID=114-7
+8	mh	mh	INTJ	_	_	10	discourse:filler	_	KID=114-8
 9	li	li	PRON	_	Clitic=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	10	obj	_	KID=114-9
 10	conoscono	conoscere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	End=277.305|Intonation=WeaklyRising|KID=114-10|OverlappingGroup=60
 
@@ -1391,7 +1392,7 @@
 # text_conversationanalysis = [mh mh]
 # speaker_id = BO037
 1	mh	mh	INTJ	_	_	0	root	_	Begin=274.72|KID=115-0|OverlappingGroup=59|ProsodicLink=Yes
-2	mh	mh	NOUN	_	_	1	discourse	_	End=275.188|KID=115-1|OverlappingGroup=59
+2	mh	mh	INTJ	_	_	1	discourse	_	End=275.188|KID=115-1|OverlappingGroup=59
 
 # sent_id = BOA1009_116a
 # text = io poi avevo già contattato la mia insegnante di lingua dei segni qua che è un'interprete per cui comunque mi fa
@@ -1403,7 +1404,7 @@
 4	già	già	ADV	_	_	5	advmod	_	KID=116-3
 5	contattato	contattare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=116-4
 6	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	KID=116-5
-7	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	8	det:poss	_	KID=116-6
+7	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	8	amod	_	KID=116-6
 8	insegnante	insegnante	NOUN	_	Number=Sing	5	obj	_	KID=116-7
 9	di	di	ADP	_	_	10	case	_	KID=116-8
 10	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	8	nmod	_	KID=116-9
@@ -1466,7 +1467,7 @@
 # speaker_id = BO026
 1	d'	di	ADP	_	_	2	case	_	Begin=291.46|KID=119-0|SpaceAfter=No
 2	accordo	accordo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	KID=119-1
-3	allor~	allor~	X	_	_	6	dep	_	ExtUPOS=PROPN|Interrupted=Yes|KID=119-2
+3	allor~	x	X	_	_	6	dep	_	ExtUPOS=PROPN|Interrupted=Yes|KID=119-2
 4	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	6	nsubj	_	KID=119-3
 5	le	le	PRON	_	Clitic=Yes|Gender=Fem|Person=3|PronType=Prs	6	iobj	_	KID=119-4
 6	dico	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=119-5
@@ -1499,7 +1500,7 @@
 # text = certo di da quel punto di vista sono sì sì sì sono coperta
 # text_conversationanalysis = [certo di: da quel punto di vista sono::] | sì sì sì [sono coperta].
 # speaker_id = BO037
-1	certo	certo	ADV	_	_	0	root	_	Backchannel=BOA1009_119::5|Begin=295.73|KID=121-0|OverlappingGroup=62
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Backchannel=BOA1009_119::5|Begin=295.73|KID=121-0|OverlappingGroup=62
 2	di	di	ADP	_	_	3	reparandum	_	KID=121-1|OverlappingGroup=62|Prolonged=Yes
 3	da	da	ADP	_	_	5	case	_	KID=121-2|OverlappingGroup=62
 4	quel	quello	DET	_	PronType=Dem	5	det	_	KID=121-3|OverlappingGroup=62
@@ -1520,7 +1521,7 @@
 1	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	2	iobj	_	Begin=299.343|KID=123-0|OverlappingGroup=63
 2	ripete	ripetere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=123-1|OverlappingGroup=63
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=123-2|OverlappingGroup=63
-4	suo	suo	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	5	det:poss	_	KID=123-3|OverlappingGroup=63
+4	suo	suo	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	5	amod	_	KID=123-3|OverlappingGroup=63
 5	nome	nome	NOUN	_	Gender=Masc|Number=Sing	2	obj	_	End=300.365|Intonation=Rising|KID=123-4|OverlappingGroup=63
 
 # sent_id = BOA1009_124
@@ -1542,34 +1543,34 @@
 # text_conversationanalysis = gialli gi a elle elle i
 # speaker_id = BO037
 1	gialli	Gialli	PROPN	_	_	0	root	_	Begin=305.496|KID=126-0
-2	gi	G	NOUN	_	_	1	flat	_	KID=126-1
-3	i	I	NOUN	_	_	1	flat	_	KID=126-6
-4	a	A	NOUN	_	_	1	flat	_	KID=126-2
-5	elle	L	NOUN	_	_	1	flat	_	KID=126-3
-6	elle	L	NOUN	_	_	1	flat	_	KID=126-4
-7	i	I	NOUN	_	_	1	flat	_	End=307.185|KID=126-5
+2	gi	gi	NOUN	_	_	1	flat	_	KID=126-1
+3	i	i	NOUN	_	_	1	flat	_	KID=126-6
+4	a	a	NOUN	_	_	1	flat	_	KID=126-2
+5	elle	elle	NOUN	_	_	1	flat	_	KID=126-3
+6	elle	elle	NOUN	_	_	1	flat	_	KID=126-4
+7	i	i	NOUN	_	_	1	flat	_	End=307.185|KID=126-5
 
 # sent_id = BOA1009_127
 # text = gi i a elle
 # text_conversationanalysis = gi a [elle]
 # speaker_id = BO026
-1	gi	G	NOUN	_	_	0	root	_	Begin=307.581|KID=127-0
-2	i	I	NOUN	_	_	1	flat	_	KID=127-3
-3	a	A	NOUN	_	_	1	flat	_	KID=127-1
-4	elle	L	NOUN	_	_	1	flat	_	End=309.031|KID=127-2|OverlappingGroup=64
+1	gi	gi	NOUN	_	_	0	root	_	Begin=307.581|KID=127-0
+2	i	i	NOUN	_	_	1	flat	_	KID=127-3
+3	a	a	NOUN	_	_	1	flat	_	KID=127-1
+4	elle	elle	NOUN	_	_	1	flat	_	End=309.031|KID=127-2|OverlappingGroup=64
 
 # sent_id = BOA1009_128
 # text = elle i
 # text_conversationanalysis = [elle] i
 # speaker_id = BO037
-1	elle	L	NOUN	_	_	0	root	_	Begin=308.851|KID=128-0|OverlappingGroup=64
-2	i	I	NOUN	_	_	1	flat	_	End=309.553|KID=128-1
+1	elle	elle	NOUN	_	_	0	root	_	Begin=308.851|KID=128-0|OverlappingGroup=64
+2	i	i	NOUN	_	_	1	flat	_	End=309.553|KID=128-1
 
 # sent_id = BOA1009_129
 # text = okay
 # text_conversationanalysis = °okay.°
 # speaker_id = BO026
-1	okay	okay	INTJ	_	_	0	root	_	Begin=311.99|End=312.301|Intonation=Falling|KID=129-0|Volume=low
+1	okay	ok	INTJ	_	_	0	root	_	Begin=311.99|End=312.301|Intonation=Falling|KID=129-0|Volume=low
 
 # sent_id = BOA1009_130
 # text = eh correlazione per marzo duemiladiciotto
@@ -1653,7 +1654,7 @@
 # text = okay
 # text_conversationanalysis = [°okay.°]
 # speaker_id = BO026
-1	okay	okay	INTJ	_	_	0	root	_	Begin=327.843|End=328.213|Intonation=Falling|KID=135-0|OverlappingGroup=66|Volume=low
+1	okay	ok	INTJ	_	_	0	root	_	Begin=327.843|End=328.213|Intonation=Falling|KID=135-0|OverlappingGroup=66|Volume=low
 
 # sent_id = BOA1009_137_138
 # text = sì no è interessante xx
@@ -1712,7 +1713,7 @@
 # speaker_id = BO037
 1	sì	sì	ADV	_	_	0	root	_	Begin=343.47|KID=142-0|OverlappingGroup=70
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	KID=142-1|OverlappingGroup=70
-3	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	4	det:poss	_	KID=142-2|OverlappingGroup=70
+3	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	4	amod	_	KID=142-2|OverlappingGroup=70
 4	idea	idea	NOUN	_	Gender=Fem|Number=Sing	5	nsubj	_	KID=142-3|OverlappingGroup=70
 5	era	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	conj	_	KID=142-4|OverlappingGroup=70
 6	di	di	ADP	_	_	7	mark	_	KID=142-5|OverlappingGroup=70
@@ -1737,8 +1738,8 @@
 8	alcuni	alcuno	DET	_	PronType=Ind	9	det	_	KID=143-6
 9	articoli	articolo	NOUN	_	Gender=Masc|Number=Plur	6	obl	_	KID=143-7
 10	che	che	PRON	_	PronType=Rel	13	obj	_	KID=143-8
-11	pre~	pre~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=143-9|ProsodicLink=Yes
-12	pre~	pre~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=143-10|ProsodicLink=Yes
+11	pre~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=143-9|ProsodicLink=Yes
+12	pre~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=143-10|ProsodicLink=Yes
 13	presi	prendere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	9	acl:relcl	_	KID=143-11
 14	erroneamente	erroneamente	ADV	_	_	13	advmod	_	KID=143-12
 15	perché	perché	SCONJ	_	_	17	mark	_	KID=143-13
@@ -1862,7 +1863,7 @@
 # text = certo
 # text_conversationanalysis = cert[o].
 # speaker_id = BO026
-1	certo	certo	ADV	_	_	0	root	_	Begin=375.495|End=375.961|Intonation=Falling|KID=151-0
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Begin=375.495|End=375.961|Intonation=Falling|KID=151-0
 
 # sent_id = BOA1009_152
 # text = e da quel punto di vista comunque ho tutto il materiale della scuola di lingua dei segni di insegnanti sia sordi che udenti
@@ -1900,7 +1901,7 @@
 # text = certo
 # text_conversationanalysis = [certo].
 # speaker_id = BO026
-1	certo	certo	ADV	_	_	0	root	_	Backchannel=BOA1009_152::8|Begin=376.14|End=376.536|Intonation=Falling|KID=153-0|OverlappingGroup=79
+1	certo	certo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Backchannel=BOA1009_152::8|Begin=376.14|End=376.536|Intonation=Falling|KID=153-0|OverlappingGroup=79
 
 # sent_id = BOA1009_154_157
 # text = deve vedere se hanno fatto delle ricerche anche a roma gli esperti della lingua dei segni la volterra e la cnr
@@ -1911,7 +1912,7 @@
 3	se	se	SCONJ	_	_	5	mark	_	KID=154-2|OverlappingGroup=80
 4	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	KID=154-3|OverlappingGroup=80
 5	fatto	fare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	advcl	_	KID=154-4|OverlappingGroup=80|Prolonged=Yes
-6	delle	di	DET	_	Gender=Fem|Number=Plur|PronType=Ind	7	det	_	KID=154-5
+6	delle	del	DET	_	Gender=Fem|Number=Plur|PronType=Ind	7	det	_	KID=154-5
 7	ricerche	ricerca	NOUN	_	Gender=Fem|Number=Plur	5	obj	_	KID=154-6
 8	anche	anche	ADV	_	_	10	advmod	_	KID=154-7
 9	a	a	ADP	_	_	10	case	_	KID=154-8
@@ -2057,7 +2058,7 @@
 22	per	per	ADP	_	_	23	case	_	KID=167-3
 23	cui	cui	PRON	_	PronType=Rel	29	obl	_	KID=167-4
 24	comunque	comunque	ADV	_	_	29	advmod	_	End=416.826|Intonation=WeaklyRising|KID=167-5
-25	cioè	cioè	ADV	_	_	29	discourse	_	Begin=417.138|KID=168-0
+25	cioè	cioè	CCONJ	_	_	29	discourse	_	Begin=417.138|KID=168-0
 26	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	KID=168-1
 27	lavoro	lavoro	NOUN	_	Gender=Masc|Number=Sing	29	nsubj	_	KID=168-2
 28	grosso	grosso	ADJ	_	Gender=Masc|Number=Sing	27	amod	_	KID=168-3
@@ -2102,7 +2103,7 @@
 8	accumulare	accumulare	VERB	_	VerbForm=Inf	6	xcomp	_	KID=170-6
 9	bibliografia	bibliografia	NOUN	_	Gender=Fem|Number=Sing	8	obj	_	KID=170-7
 10	leggere	leggere	VERB	_	VerbForm=Inf	8	conj	_	KID=170-8|OverlappingGroup=91
-11	delle	di	DET	_	Gender=Fem|Number=Plur|PronType=Ind	12	det	_	KID=170-9
+11	delle	del	DET	_	Gender=Fem|Number=Plur|PronType=Ind	12	det	_	KID=170-9
 12	cose	cosa	NOUN	_	Gender=Fem|Number=Plur	10	obj	_	KID=170-10|Prolonged=Yes
 13	impostare	impostare	VERB	_	VerbForm=Inf	8	conj	_	KID=170-11|OverlappingGroup=92
 14	bene	bene	ADV	_	_	13	advmod	_	End=426.01|Intonation=Falling|KID=170-12|OverlappingGroup=92

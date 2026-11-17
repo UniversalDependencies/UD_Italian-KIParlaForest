@@ -38,7 +38,7 @@
 25	tutti	tutto	DET	_	Gender=Masc|Number=Plur|PronType=Tot	27	det:predet	_	Begin=8.6|KID=3-0
 26	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	_	KID=3-1
 27	dialetti	dialetto	NOUN	_	Gender=Masc|Number=Plur	30	nsubj	_	KID=3-2
-28	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	30	expl	_	KID=3-3
+28	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	30	expl	_	KID=3-3
 29	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	30	obj	_	KID=3-4|SpaceAfter=No
 30	hanno	avere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	parataxis:parenth	_	KID=3-5
 31	e	e	CCONJ	_	_	36	cc	_	KID=3-6
@@ -84,7 +84,7 @@
 # text = okay
 # text_conversationanalysis = okay,
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=21.258|End=21.735|Intonation=WeaklyRising|KID=9-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=21.258|End=21.735|Intonation=WeaklyRising|KID=9-0
 
 # sent_id = TOD1005bis_10
 # text = possiamo farla questa cosa
@@ -115,7 +115,7 @@
 12	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	14	expl	_	KID=12-4|SpaceAfter=No
 13	ha	avere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	KID=12-5
 14	provato	provare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	10	acl:relcl	_	KID=12-6|Prolonged=Yes
-15	comunque	comunque	CCONJ	_	_	9	cc	_	End=30.444|Intonation=WeaklyRising|KID=12-7
+15	comunque	comunque	ADV	_	_	9	advmod	_	End=30.444|Intonation=WeaklyRising|KID=12-7
 16	ma	ma	CCONJ	_	_	21	cc	_	Begin=31.484|End=31.795|KID=13-0
 17	suspence	suspence	NOUN	_	Gender=Fem	21	discourse	_	Begin=32.128|Intonation=Falling|KID=14-0
 18	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	KID=14-1
@@ -171,7 +171,7 @@
 18	fondamentale	fondamentale	ADJ	_	Number=Sing	17	amod	_	End=47.273|KID=19-3
 19	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	_	Begin=47.512|KID=20-0|Volume=low
 20	tre	tre	NUM	_	NumType=Card	14	discourse	_	KID=20-1|Volume=low
-21	okay	okay	INTJ	_	_	20	discourse	_	End=48.154|KID=20-2|Volume=low
+21	okay	ok	INTJ	_	_	20	discourse	_	End=48.154|KID=20-2|Volume=low
 22	quanto	quanto	ADV	_	_	24	advmod	_	Begin=49.046|KID=21-0
 23	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	KID=21-1
 24	diversi	diverso	ADJ	_	Gender=Masc|Number=Plur	8	ccomp	_	End=50.086|Intonation=Rising|KID=21-2
@@ -228,7 +228,7 @@
 # text = okay che in arabo standard sarebbe
 # text_conversationanalysis = okay? che in arabo standard sarebbe?
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=63.377|Intonation=Rising|KID=28-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=63.377|Intonation=Rising|KID=28-0
 2	che	che	PRON	_	PronType=Rel	6	nsubj	_	KID=28-1
 3	in	in	ADP	_	_	4	case	_	KID=28-2
 4	arabo	arabo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	KID=28-3
@@ -248,7 +248,7 @@
 # text_conversationanalysis = °bravissimo lui.°
 # speaker_id = TO017
 1	bravissimo	bravo	ADJ	_	Degree=Abs|Gender=Masc|Number=Sing	2	xcomp	_	Begin=67.538|KID=30-0|Volume=low
-2	lui	egli	PRON	_	_	0	root	_	End=68.423|Intonation=Falling|KID=30-1|Volume=low
+2	lui	lui	PRON	_	_	0	root	_	End=68.423|Intonation=Falling|KID=30-1|Volume=low
 
 # sent_id = TOD1005bis_31_33_34
 # text = beh vi piace vincere facile eh mh
@@ -266,7 +266,7 @@
 # text = okay questi sono i dialetti di cinque grosse eh capitali o città importanti del mondo arabo in cui si dice si dice sempre la stessa cosa che cosa vuoi adesso
 # text_conversationanalysis = okay questi sono i dialetti (di) cinque | <grosse> | e:h | ca:pita:li o città importanti del mondo arabo, | in cui si di~ si dice sempre la stessa cosa. che cosa vuoi adesso.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	5	discourse	_	Begin=75.039|KID=35-0
+1	okay	ok	INTJ	_	_	5	discourse	_	Begin=75.039|KID=35-0
 2	questi	questo	PRON	_	Gender=Masc|Number=Plur|PronType=Dem	5	nsubj	_	KID=35-1
 3	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	KID=35-2
 4	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	KID=35-3
@@ -355,7 +355,7 @@
 # text = quindi in dialettologia quando noi scriviamo i dialetti li scriviamo in alfabeto latino con dei segni per rappresentare i suoni che mancano
 # text_conversationanalysis = quindi in dialettologia quando noi scriviamo i dialetti li scriviamo in alfabeto (.) latino, con dei segni (.) per rappresentare i suoni che mancano.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	10	cc	_	Begin=99.1|KID=44-0
+1	quindi	quindi	ADV	_	_	10	advmod	_	Begin=99.1|KID=44-0
 2	in	in	ADP	_	_	3	case	_	KID=44-1
 3	dialettologia	dialettologia	NOUN	_	_	10	obl	_	KID=44-2
 4	quando	quando	SCONJ	_	_	6	mark	_	KID=44-3
@@ -430,7 +430,7 @@
 # text_conversationanalysis = e quindi per esempio noi >in alfabeto arabo< non posso scrivere tʃ,
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	11	cc	_	Begin=119.852|KID=50-0
-2	quindi	quindi	CCONJ	_	_	11	cc	_	KID=50-1
+2	quindi	quindi	ADV	_	_	11	advmod	_	KID=50-1
 3	per	per	ADP	_	_	4	case	_	KID=50-2
 4	esempio	esempio	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	KID=50-3
 5	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	11	nsubj	_	KID=50-4
@@ -479,7 +479,7 @@
 # text = quindi nel momento in cui un qualche stato arabo e non sembra che succederà nel prossimo futuro nel momento in cui uno qualche stato arabo volesse ufficiliazzare il dialetto dovrebbe pensare a un sistema ortografico per scriverlo un insieme di di regole
 # text_conversationanalysis = quindi | nel momento in cu:i un qualche stato arabo e non sembra che succederà nel prossimo futuro | nel momento in cui <uno qualche stato arabo> voless:e ufficiliazzare il dialetto, | dovrebbe pensare a un sistema ortografico per scriverlo. | un insieme di (.) di regole.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	34	cc	_	Begin=130.509|End=130.976|KID=54-0
+1	quindi	quindi	ADV	_	_	34	advmod	_	Begin=130.509|End=130.976|KID=54-0
 2-3	nel	_	_	_	_	_	_	_	Begin=131.8|KID=55-0
 2	in	in	ADP	_	_	4	case	_	KID=55-0a
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	KID=55-0b
@@ -534,7 +534,7 @@
 # text = okay per ora questo non è successo
 # text_conversationanalysis = okay. per ora questo non è successo
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	7	discourse	_	Begin=144.437|Intonation=Falling|KID=59-0
+1	okay	ok	INTJ	_	_	7	discourse	_	Begin=144.437|Intonation=Falling|KID=59-0
 2	per	per	ADP	_	_	3	case	_	KID=59-1
 3	ora	ora	ADV	_	_	7	advmod	_	KID=59-2
 4	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	7	nsubj	_	KID=59-3
@@ -546,7 +546,7 @@
 # text = quindi noi continuiamo a scrivere i dialetti nel nostro nella nostra trascrizione scientifica
 # text_conversationanalysis = quindi noi continuiamo a scrivere i dialetti nel nostro (.) nella nostra trascrizione scientifica,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=146.352|KID=60-0
+1	quindi	quindi	ADV	_	_	3	advmod	_	Begin=146.352|KID=60-0
 2	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	3	nsubj	_	KID=60-1
 3	continuiamo	continuare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=60-2
 4	a	a	ADP	_	_	5	mark	_	KID=60-3
@@ -556,11 +556,11 @@
 8-9	nel	_	_	_	_	_	_	_	KID=60-7
 8	in	in	ADP	_	_	10	case	_	KID=60-7a
 9	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	KID=60-7b
-10	nostro	nostro	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	13	reparandum	_	KID=60-8|PauseAfter=Yes
+10	nostro	nostro	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	13	reparandum	_	KID=60-8|PauseAfter=Yes
 11-12	nella	_	_	_	_	_	_	_	KID=60-10
 11	in	in	ADP	_	_	14	case	_	KID=60-10a
 12	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	KID=60-10b
-13	nostra	nostro	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	14	det:poss	_	KID=60-11
+13	nostra	nostro	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	14	amod	_	KID=60-11
 14	trascrizione	trascrizione	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	KID=60-12
 15	scientifica	scientifico	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	End=150.523|Intonation=WeaklyRising|KID=60-13
 
@@ -609,7 +609,7 @@
 3	li	li	PRON	_	Clitic=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	obj	_	KID=64-2
 4	posso	potere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=64-3
 5	leggere	leggere	VERB	_	VerbForm=Inf	0	root	_	KID=64-4|PauseAfter=Yes
-6	però	però	CCONJ	_	_	5	cc	_	End=164.188|Intonation=WeaklyRising|KID=64-6
+6	però	però	ADV	_	_	5	advmod	_	End=164.188|Intonation=WeaklyRising|KID=64-6
 7	allora	allora	ADV	_	_	10	advmod	_	Begin=164.613|KID=65-0
 8	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	10	nsubj	_	KID=65-1
 9	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	aux	_	KID=65-2
@@ -618,8 +618,8 @@
 12	fare	fare	VERB	_	VerbForm=Inf	10	xcomp	_	KID=65-5
 13	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	_	KID=65-6
 14	accenti	accento	NOUN	_	Gender=Masc|Number=Plur	12	obj	_	KID=65-7
-15	quindi	quindi	CCONJ	_	_	18	cc	_	End=166.681|KID=65-8
-16	ve	ve	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	18	iobj	_	Begin=167.073|KID=66-0
+15	quindi	quindi	ADV	_	_	18	advmod	_	End=166.681|KID=65-8
+16	ve	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	18	iobj	_	Begin=167.073|KID=66-0
 17	li	li	PRON	_	Clitic=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	18	obj	_	KID=66-1
 18	leggo	leggere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	conj	_	KID=66-2
 19	così	così	ADV	_	_	18	advmod	_	KID=66-3
@@ -655,9 +655,11 @@
 # speaker_id = TO017
 1	tu	tu	PRON	_	Number=Sing|Person=2|PronType=Prs	2	vocative	_	Begin=174.093|End=174.407|Intonation=Falling|KID=71-0
 2	vai	andare	VERB	_	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	Begin=174.433|KID=72-0
-3	leggimi	leggere	VERB	_	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	parataxis	_	KID=72-1|Prolonged=Yes
-4	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=72-2
-5	cairo	Cairo	PROPN	_	_	3	obj	_	End=176.023|Intonation=WeaklyRising|KID=72-3
+3-4	leggimi	_	_	_	_	_	_	_	KID=72-1|Prolonged=Yes
+3	leggi	leggere	VERB	_	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	parataxis	_	KID=72-1a
+4	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	3	iobj	_	KID=72-1b
+5	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=72-2
+6	cairo	Cairo	PROPN	_	_	3	obj	_	End=176.023|Intonation=WeaklyRising|KID=72-3
 
 # sent_id = TOD1005bis_73
 # text = come puoi dici cosa vuoi adesso
@@ -680,7 +682,7 @@
 # text = okay
 # text_conversationanalysis = oka:y,
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=178.776|End=179.387|Intonation=WeaklyRising|KID=75-0|Prolonged=Yes
+1	okay	ok	INTJ	_	_	0	root	_	Begin=178.776|End=179.387|Intonation=WeaklyRising|KID=75-0|Prolonged=Yes
 
 # sent_id = TOD1005bis_76_77_78
 # text = e qualcuno un dal marocco rabat che mi legga che mi dica non mi serve che mi correggete co~ cosa vuoi adesso in marocchino in rabatino
@@ -706,7 +708,7 @@
 17	che	che	SCONJ	_	_	19	mark	_	KID=77-6
 18	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	19	iobj	_	KID=77-7
 19	correggete	correggere	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	16	xcomp	_	KID=77-8
-20	co~	co~	X	_	_	21	reparandum	_	Interrupted=Yes|KID=77-9
+20	co~	x	X	_	_	21	reparandum	_	Interrupted=Yes|KID=77-9
 21	cosa	cosa	PRON	_	Gender=Fem|Number=Sing|PronType=Int	22	obj	_	KID=77-10
 22	vuoi	volere	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	13	ccomp	_	KID=77-11
 23	adesso	adesso	ADV	_	_	22	advmod	_	KID=77-12
@@ -731,9 +733,9 @@
 # text = okay xxxxxx okay
 # text_conversationanalysis = o:kay xxxxxx | okay
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=190.343|KID=81-0|Prolonged=Yes
+1	okay	ok	INTJ	_	_	0	root	_	Begin=190.343|KID=81-0|Prolonged=Yes
 2	xxxxxx	x	X	_	_	1	conj	_	End=191.98|KID=81-1|Unintelligible=Yes
-3	okay	okay	INTJ	_	_	1	conj	_	Begin=192.035|End=192.51|KID=82-0
+3	okay	ok	INTJ	_	_	1	conj	_	Begin=192.035|End=192.51|KID=82-0
 
 # sent_id = TOD1005bis_83_84_85_86_87_88_89_90_91_92
 # text = gli altri e secondo me continuereste a leggere meglio di quanto possa fare io comunque sono gli arabi in arabia saudita xxxxx mh a damasco xxxxx e a baghdad xxxx okay
@@ -753,7 +755,7 @@
 12	possa	potere	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	KID=84-9
 13	fare	fare	VERB	_	VerbForm=Inf	9	advcl	_	KID=84-10
 14	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	13	nsubj	_	End=197.711|KID=84-11|Prolonged=Yes
-15	comunque	comunque	CCONJ	_	_	18	cc	_	Begin=197.741|KID=85-0
+15	comunque	comunque	ADV	_	_	18	advmod	_	Begin=197.741|KID=85-0
 16	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	KID=85-1
 17	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	KID=85-2
 18	arabi	arabo	NOUN	_	Gender=Masc|Number=Plur	0	root	_	KID=85-3|Prolonged=Yes
@@ -769,7 +771,7 @@
 28	a	a	ADP	_	_	29	case	_	KID=90-2
 29	baghdad	Baghdad	PROPN	_	_	20	conj	_	End=205.941|Intonation=WeaklyRising|KID=90-3
 30	xxxx	x	X	_	_	29	parataxis	_	Begin=206.294|End=207.376|KID=91-0|Unintelligible=Yes
-31	okay	okay	INTJ	_	_	18	discourse	_	Begin=207.405|End=207.677|Intonation=WeaklyRising|KID=92-0
+31	okay	ok	INTJ	_	_	18	discourse	_	Begin=207.405|End=207.677|Intonation=WeaklyRising|KID=92-0
 
 # sent_id = TOD1005bis_93_94
 # text = questi sono ed è sempre la stessa frase
@@ -788,7 +790,7 @@
 # text = quindi a livello di variazione quanta ne abbiamo
 # text_conversationanalysis = quindi a livello di variazione quanta ne abbiamo
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	8	cc	_	Begin=210.14|KID=95-0
+1	quindi	quindi	ADV	_	_	8	advmod	_	Begin=210.14|KID=95-0
 2	a	a	ADP	_	_	3	case	_	KID=95-1
 3	livello	livello	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	KID=95-2
 4	di	di	ADP	_	_	5	case	_	KID=95-3
@@ -883,9 +885,9 @@
 # text = però comunque vede~ vedete che a livello di lessico di base la differenza dei dialetti tra loro e dei dialetti dal classico è notevolissima
 # text_conversationanalysis = però (.) comunque vede~ vedete che a livello di lessico di base, | la differenza (.) dei dialetti tra loro e dei dialetti dal classico è notevolissima.
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	4	cc	_	Begin=233.392|KID=105-0|PauseAfter=Yes
-2	comunque	comunque	CCONJ	_	_	4	cc	_	KID=105-2
-3	vede~	vede~	X	_	_	4	reparandum	_	ExtLemma=vedere|ExtUPOS=VERB|Interrupted=Yes|KID=105-3
+1	però	però	ADV	_	_	4	advmod	_	Begin=233.392|KID=105-0|PauseAfter=Yes
+2	comunque	comunque	ADV	_	_	4	advmod	_	KID=105-2
+3	vede~	x	X	_	_	4	reparandum	_	ExtLemma=vedere|ExtUPOS=VERB|Interrupted=Yes|KID=105-3
 4	vedete	vedere	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	KID=105-4
 5	che	che	SCONJ	_	_	27	mark	_	KID=105-5
 6	a	a	ADP	_	_	7	case	_	KID=105-6
@@ -929,7 +931,7 @@
 9	riprende	riprendere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	End=244.664|KID=111-1|Prolonged=Yes
 10	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	Begin=244.767|KID=112-0
 11	radice	radice	NOUN	_	Gender=Fem|Number=Sing	9	obj	_	KID=112-1
-12	no	no	INTJ	_	_	11	discourse	_	End=245.705|Intonation=WeaklyRising|KID=112-2
+12	no	no	ADV	_	PronType=Neg	11	discourse	_	End=245.705|Intonation=WeaklyRising|KID=112-2
 13	eh	eh	INTJ	_	_	16	discourse:filler	_	Begin=245.958|End=246.488|KID=113-0|Prolonged=Yes
 14-15	del	_	_	_	_	_	_	_	Begin=246.595|KID=114-0
 14	di	di	ADP	_	_	16	case	_	KID=114-0a
@@ -1016,14 +1018,14 @@
 6	in	in	ADP	_	_	8	case	_	KID=126-0a
 7	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=126-0b
 8	baghdadino	baghdadino	NOUN	_	_	2	obl	_	End=272.771|Intonation=Falling|KID=126-2
-9	okay	okay	INTJ	_	_	2	discourse	_	Begin=273.609|End=274.1|Intonation=WeaklyRising|KID=127-0
+9	okay	ok	INTJ	_	_	2	discourse	_	Begin=273.609|End=274.1|Intonation=WeaklyRising|KID=127-0
 
 # sent_id = TOD1005bis_128_129_130a
 # text = eh quindi abbiamo parecchia differenza
 # text_conversationanalysis = e:::h | quindi abbiamo parecchia, | differenza,
 # speaker_id = TO017
 1	eh	eh	INTJ	_	_	3	discourse:filler	_	Begin=274.757|End=275.323|KID=128-0|Prolonged=Yes
-2	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=275.417|KID=129-0
+2	quindi	quindi	ADV	_	_	3	advmod	_	Begin=275.417|KID=129-0
 3	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=129-1
 4	parecchia	parecchio	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	End=276.794|Intonation=WeaklyRising|KID=129-2
 5	differenza	differenza	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	Begin=277.494|Intonation=WeaklyRising|KID=130-0
@@ -1033,20 +1035,22 @@
 # text_conversationanalysis = e (.) ricordatevi stiamo parlando di dialetti di cinque capitali e di cinque grosse città. okay,
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	2	cc	_	KID=130-1|PauseAfter=Yes
-2	ricordatevi	ricordarsi	VERB	_	_	0	root	_	KID=130-3
-3	stiamo	essere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	KID=130-4
-4	parlando	parlare	VERB	_	VerbForm=Ger	2	ccomp	_	KID=130-5
-5	di	di	ADP	_	_	6	case	_	KID=130-6
-6	dialetti	dialetto	NOUN	_	Gender=Masc|Number=Plur	4	obl	_	KID=130-7
-7	di	di	ADP	_	_	9	case	_	KID=130-8
-8	cinque	cinque	NUM	_	NumType=Card	9	nummod	_	KID=130-9
-9	capitali	capitale	NOUN	_	Number=Plur	6	nmod	_	KID=130-10
-10	e	e	CCONJ	_	_	14	cc	_	KID=130-11
-11	di	di	ADP	_	_	14	case	_	KID=130-12
-12	cinque	cinque	NUM	_	NumType=Card	14	nummod	_	KID=130-13
-13	grosse	grosso	ADJ	_	Gender=Fem|Number=Plur	12	amod	_	KID=130-14
-14	città	città	NOUN	_	Gender=Fem	9	conj:reform	_	Intonation=Falling|KID=130-15
-15	okay	okay	INTJ	_	_	4	discourse	_	Intonation=WeaklyRising|KID=130-16
+2-3	ricordatevi	_	_	_	_	_	_	_	KID=130-3
+2	ricordate	ricordare	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	KID=130-3a
+3	vi	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	2	expl	_	KID=130-3b
+4	stiamo	essere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=130-4
+5	parlando	parlare	VERB	_	VerbForm=Ger	2	ccomp	_	KID=130-5
+6	di	di	ADP	_	_	7	case	_	KID=130-6
+7	dialetti	dialetto	NOUN	_	Gender=Masc|Number=Plur	5	obl	_	KID=130-7
+8	di	di	ADP	_	_	10	case	_	KID=130-8
+9	cinque	cinque	NUM	_	NumType=Card	10	nummod	_	KID=130-9
+10	capitali	capitale	NOUN	_	Number=Plur	7	nmod	_	KID=130-10
+11	e	e	CCONJ	_	_	15	cc	_	KID=130-11
+12	di	di	ADP	_	_	15	case	_	KID=130-12
+13	cinque	cinque	NUM	_	NumType=Card	15	nummod	_	KID=130-13
+14	grosse	grosso	ADJ	_	Gender=Fem|Number=Plur	13	amod	_	KID=130-14
+15	città	città	NOUN	_	Gender=Fem	10	conj:reform	_	Intonation=Falling|KID=130-15
+16	okay	ok	INTJ	_	_	5	discourse	_	Intonation=WeaklyRising|KID=130-16
 
 # sent_id = TOD1005bis_130d_131_132_133
 # text = se vado a considerare quello che succede eh se vado a pren~ comincio andare a prendere qualche dialetto sperduto delle campagne e delle montagne la faccenda si complica e non di poco
@@ -1063,7 +1067,7 @@
 9	se	se	SCONJ	_	_	10	mark	_	Begin=286.952|KID=132-0
 10	vado	andare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	reparandum	_	KID=132-1
 11	a	a	ADP	_	_	12	case	_	KID=132-2
-12	pren~	pren~	X	_	_	10	xcomp	_	Interrupted=Yes|KID=132-3
+12	pren~	x	X	_	_	10	xcomp	_	Interrupted=Yes|KID=132-3
 13	comincio	cominciare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	30	advcl	_	KID=132-4
 14	andare	andare	VERB	_	VerbForm=Inf	13	xcomp	_	KID=132-5
 15	a	a	ADP	_	_	16	mark	_	KID=132-6
@@ -1113,7 +1117,7 @@
 17	marginali	marginale	ADJ	_	Number=Plur	16	amod	_	Begin=301.811|End=302.747|KID=136-0
 18	tra	tra	ADP	_	_	19	case	_	Begin=302.893|KID=137-0
 19	virgolette	virgoletta	NOUN	_	Gender=Fem|Number=Plur	17	nmod	_	End=303.771|KID=137-1
-20	okay	okay	INTJ	_	_	3	discourse:tag	_	Begin=303.975|End=304.521|Intonation=WeaklyRising|KID=138-0
+20	okay	ok	INTJ	_	_	3	discourse:tag	_	Begin=303.975|End=304.521|Intonation=WeaklyRising|KID=138-0
 
 # sent_id = TOD1005bis_139_140_141_142_143
 # text = avete i pronomi suffissi di seconda persona plurale e i pronomi indipendenti indipendenti occhio di terza persona plurale maschile e femminile rispettivamente
@@ -1165,7 +1169,7 @@
 17	tutti	tutto	DET	_	Gender=Masc|Number=Plur|PronType=Tot	22	det	_	Begin=319.046|KID=145-0
 18	questi	questo	DET	_	Gender=Masc|Number=Plur|PronType=Dem	22	det	_	KID=145-1
 19	dialetti	dialetto	NOUN	_	Gender=Masc|Number=Plur	22	nsubj	_	KID=145-2
-20	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	22	expl	_	KID=145-3
+20	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	22	expl	_	KID=145-3
 21	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	22	obj	_	KID=145-4|SpaceAfter=No
 22	hanno	avere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	KID=145-5
 23	ancora	ancora	ADV	_	_	22	advmod	_	End=320.67|Intonation=WeaklyRising|KID=145-6
@@ -1195,7 +1199,7 @@
 18-19	dell'	_	_	_	_	_	_	_	KID=147-10|SpaceAfter=No
 18	di	di	ADP	_	_	20	case	_	KID=147-10a
 19	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	20	det	_	KID=147-10b
-20	uzbe~	uzbe~	X	_	_	17	nmod	_	ExtLemma=Uzbekistan|ExtUPOS=PROPN|Interrupted=Yes|KID=147-11
+20	uzbe~	x	X	_	_	17	nmod	_	ExtLemma=Uzbekistan|ExtUPOS=PROPN|Interrupted=Yes|KID=147-11
 21	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	KID=147-12
 22	dialetto	dialetto	NOUN	_	Gender=Masc|Number=Sing	14	obj	_	KID=147-13
 23-24	dell'	_	_	_	_	_	_	_	KID=147-14|SpaceAfter=No
@@ -1216,7 +1220,7 @@
 7	tutti	tutto	DET	_	Gender=Masc|Number=Plur|PronType=Tot	9	det:predet	_	KID=149-1
 8	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	KID=149-2
 9	colori	colore	NOUN	_	Gender=Masc|Number=Plur	5	obl	_	End=333.492|Intonation=WeaklyRising|KID=149-3
-10	okay	okay	INTJ	_	_	2	discourse:tag	_	Begin=333.516|End=333.951|Intonation=WeaklyRising|KID=150-0
+10	okay	ok	INTJ	_	_	2	discourse:tag	_	Begin=333.516|End=333.951|Intonation=WeaklyRising|KID=150-0
 
 # sent_id = TOD1005bis_151_152_153
 # text = avete per esempio avete delle forme che ancora possono ricordare il xx il xx dell'arabo standard vedete x x
@@ -1294,7 +1298,7 @@
 30	xx	x	X	_	_	29	obj	_	Begin=351.62|End=351.977|KID=158-0|Unintelligible=Yes
 31	e	e	CCONJ	_	_	32	cc	_	Begin=352.188|KID=159-0
 32	xx	x	X	_	_	30	conj	_	End=352.812|Intonation=WeaklyRising|KID=159-1
-33	okay	okay	INTJ	_	_	29	discourse:tag	_	Begin=353.235|End=353.851|Intonation=WeaklyRising|KID=160-0
+33	okay	ok	INTJ	_	_	29	discourse:tag	_	Begin=353.235|End=353.851|Intonation=WeaklyRising|KID=160-0
 
 # sent_id = TOD1005bis_161_162_163
 # text = eh in turchia è xx e in turchia avete la stessa cosa ma solo per il femminile avete xxx al maschile ma xxx al femminile
@@ -1433,7 +1437,7 @@
 20	xxx	x	X	_	_	19	obj	_	Begin=394.863|End=395.668|Intonation=WeaklyRising|KID=176-0
 21	e	e	CCONJ	_	_	22	cc	_	Begin=395.893|KID=177-0
 22	x	x	X	_	_	20	conj	_	End=396.692|Intonation=Falling|KID=177-1
-23	okay	okay	INTJ	_	_	19	discourse:tag	_	Begin=396.811|End=397.273|KID=178-0
+23	okay	ok	INTJ	_	_	19	discourse:tag	_	Begin=396.811|End=397.273|KID=178-0
 24	per	per	ADP	_	_	25	mark	_	Begin=397.321|KID=179-0
 25	dire	dire	VERB	_	VerbForm=Inf	19	xcomp	_	End=397.912|Intonation=WeaklyRising|KID=179-1
 26	loro	loro	PRON	_	Number=Plur|Person=3|PronType=Prs	25	obj	_	Begin=398.571|KID=180-0|PauseAfter=Yes
@@ -1458,13 +1462,13 @@
 10	xxx	x	X	_	_	9	obj	_	Begin=404.769|Intonation=WeaklyRising|KID=182-0
 11	e	e	CCONJ	_	_	12	cc	_	KID=182-1
 12	xxx	x	X	_	_	10	conj	_	End=406.331|Intonation=Falling|KID=182-2
-13	okay	okay	INTJ	_	_	3	discourse	_	Begin=406.45|End=406.975|KID=183-0
+13	okay	ok	INTJ	_	_	3	discourse	_	Begin=406.45|End=406.975|KID=183-0
 
 # sent_id = TOD1005bis_184_185_186_187_188_189
 # text = quindi appunto anche a livello di struttura morfologica di base eh i pronomi avete un bel po' di variazione e queste sono alcune solo delle forme
 # text_conversationanalysis = quindi. | appunto | anche a livello di struttura morfologica di ba:se. | e:h i pronomi, | avete un bel po' di variazione. | e queste sono alcu:ne solo (.) delle forme.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	14	cc	_	Begin=407.182|End=407.698|Intonation=Falling|KID=184-0
+1	quindi	quindi	ADV	_	_	14	advmod	_	Begin=407.182|End=407.698|Intonation=Falling|KID=184-0
 2	appunto	appunto	ADV	_	_	14	advmod	_	Begin=408.237|End=408.82|KID=185-0
 3	anche	anche	ADV	_	_	5	advmod	_	Begin=409.213|KID=186-0
 4	a	a	ADP	_	_	5	case	_	KID=186-1
@@ -1497,7 +1501,7 @@
 # text = quindi rimandiamo per ora la risposta alla nostra domanda di possiamo trovare qualcosa che tutti i i dialetti incluso l'arabo standard hanno in comune a cui proveremo a rispondere più avanti
 # text_conversationanalysis = quindi (.) rimandiamo per ora la risposta alla nostra domanda (.) di possiamo trovare qualcosa che tutti i | i dialetti. incluso l' arabo standard | hanno in comune, | a cui proveremo a rispondere più ava:nti,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	2	cc	_	Begin=419.494|KID=190-0|PauseAfter=Yes
+1	quindi	quindi	ADV	_	_	2	advmod	_	Begin=419.494|KID=190-0|PauseAfter=Yes
 2	rimandiamo	rimandare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=190-2
 3	per	per	ADP	_	_	4	case	_	KID=190-3
 4	ora	ora	ADV	_	_	2	advmod	_	KID=190-4
@@ -1506,7 +1510,7 @@
 7-8	alla	_	_	_	_	_	_	_	KID=190-7
 7	a	a	ADP	_	_	10	case	_	KID=190-7a
 8	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	KID=190-7b
-9	nostra	nostro	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	det:poss	_	KID=190-8
+9	nostra	nostro	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	amod	_	KID=190-8
 10	domanda	domanda	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	KID=190-9|PauseAfter=Yes
 11	di	di	ADP	_	_	13	mark	_	KID=190-11
 12	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	13	aux	_	KID=190-12|Reported=Yes
@@ -1588,7 +1592,7 @@
 # text_conversationanalysis = o mio dio quanti dialetti diversi ci sono
 # speaker_id = TO017
 1	oh	oh	INTJ	_	_	3	discourse	_	KID=200-6
-2	mio	mio	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	3	det:poss	_	KID=200-7
+2	mio	mio	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	3	amod	_	KID=200-7
 3	dio	Dio	PROPN	_	_	8	discourse	_	KID=200-8
 4	quanti	quanto	DET	_	Gender=Masc|Number=Plur|PronType=Int	5	det	_	KID=200-9
 5	dialetti	dialetto	NOUN	_	Gender=Masc|Number=Plur	8	nsubj	_	KID=200-10
@@ -1675,7 +1679,7 @@
 # text = okay cioè derivano tutte da una varietà di arabo da un proto arabo proto vuol dire degli inizi okay
 # text_conversationanalysis = okay, (cioè) derivano tutte, | da una varietà di arabo, | da u:n, | proto (.) arabo | proto vuol dire gli inizi. | okay,
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	3	discourse	_	Begin=465.765|Intonation=WeaklyRising|KID=208-0
+1	okay	ok	INTJ	_	_	3	discourse	_	Begin=465.765|Intonation=WeaklyRising|KID=208-0
 2	cioè	cioè	CCONJ	_	_	3	cc	_	KID=208-1
 3	derivano	derivare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=208-2
 4	tutte	tutto	PRON	_	Gender=Fem|Number=Plur|PronType=Ind	3	xcomp	_	End=467.474|Intonation=WeaklyRising|KID=208-3
@@ -1695,7 +1699,7 @@
 17	de	di	DET	_	_	19	det	_	KID=212-3a
 18	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	KID=212-3b
 19	inizi	inizo	NOUN	_	_	16	obj	_	End=480.462|Intonation=Falling|KID=212-4
-20	okay	okay	INTJ	_	_	16	discourse:tag	_	Begin=480.585|End=481.148|Intonation=WeaklyRising|KID=213-0
+20	okay	ok	INTJ	_	_	16	discourse:tag	_	Begin=480.585|End=481.148|Intonation=WeaklyRising|KID=213-0
 
 # sent_id = TOD1005bis_214
 # text = sapete che questa cosa è stata fatta per le lingue indoeuropee
@@ -1841,7 +1845,7 @@
 55	proto	proto	PART	_	_	56	amod	_	Begin=525.048|End=525.654|Intonation=WeaklyRising|KID=225-0
 56	indoeuropeo	indoeuropeo	NOUN	_	_	54	xcomp	_	Begin=526.644|End=527.488|Intonation=Falling|KID=226-0
 57	indoeuropeo	indoeuropeo	NOUN	_	_	56	conj	_	Begin=527.711|KID=227-0|PaceSlow=Yes|Prolonged=Yes
-58	okay	okay	INTJ	_	_	54	discourse:tag	_	Begin=531.549|End=532.017|Intonation=WeaklyRising|KID=229-0
+58	okay	ok	INTJ	_	_	54	discourse:tag	_	Begin=531.549|End=532.017|Intonation=WeaklyRising|KID=229-0
 
 # sent_id = TOD1005bis_230_231_232
 # text = ovviamente la ricostruzione di un~ una ricostruzione del genere è aleatoria nella migliore del~ noi non possiamo sapere se era sicuramente così
@@ -1851,7 +1855,7 @@
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	KID=230-1
 3	ricostruzione	ricostruzione	NOUN	_	Gender=Fem|Number=Sing	7	reparandum	_	KID=230-2
 4	di	di	ADP	_	_	5	case	_	KID=230-3
-5	un~	un~	X	_	_	3	nmod	_	ExtUPOS=DET|Interrupted=Yes|KID=230-4
+5	un~	x	X	_	_	3	nmod	_	ExtUPOS=DET|Interrupted=Yes|KID=230-4
 6	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=230-5
 7	ricostruzione	ricostruzione	NOUN	_	Gender=Fem|Number=Sing	12	nsubj	_	KID=230-6
 8-9	del	_	_	_	_	_	_	_	KID=230-7
@@ -1864,7 +1868,7 @@
 13	in	in	ADP	_	_	16	case	_	KID=232-1a
 14	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	KID=232-1b
 15	migliore	migliore	ADJ	_	Degree=Cmp|Number=Sing	16	amod	_	KID=232-2
-16	del~	del~	X	_	_	12	nmod	_	ExtUPOS=ADP|Interrupted=Yes|KID=232-3
+16	del~	x	X	_	_	12	nmod	_	ExtUPOS=ADP|Interrupted=Yes|KID=232-3
 17	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	20	nsubj	_	KID=232-4
 18	non	non	ADV	_	PronType=Neg	20	advmod	_	KID=232-5
 19	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	20	aux	_	KID=232-6
@@ -1900,8 +1904,8 @@
 6	regole	regola	NOUN	_	Gender=Fem|Number=Plur	4	nsubj	_	KID=235-3|Prolonged=Yes
 7	di	di	ADP	_	_	8	case	_	KID=235-4
 8	cambiamento	cambiamento	NOUN	_	Gender=Masc|Number=Sing	6	nmod	_	End=546.915|Intonation=WeaklyRising|KID=235-5
-9	nel~	nel~	X	_	_	13	reparandum	_	Begin=547.198|ExtUPOS=ADP|Interrupted=Yes|KID=236-0
-10	al~	al~	X	_	_	13	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=236-1
+9	nel~	x	X	_	_	13	reparandum	_	Begin=547.198|ExtUPOS=ADP|Interrupted=Yes|KID=236-0
+10	al~	x	X	_	_	13	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=236-1
 11-12	al	_	_	_	_	_	_	_	KID=236-2
 11	a	a	ADP	_	_	13	reparandum	_	KID=236-2a
 12	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	reparandum	_	KID=236-2b
@@ -1922,7 +1926,7 @@
 24	in	in	ADP	_	_	30	case	_	KID=237-1a
 25	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	KID=237-1b
 26	proto	proto	PART	_	_	30	amod	_	KID=237-2|Volume=low
-27	in~	in~	X	_	_	28	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=237-3|Volume=low
+27	in~	x	X	_	_	28	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=237-3|Volume=low
 28-29	nell'	_	_	_	_	_	_	_	KID=237-4|SpaceAfter=No|Volume=low
 28	in	in	ADP	_	_	30	case	_	KID=237-4a
 29	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	30	det	_	KID=237-4b
@@ -1977,7 +1981,7 @@
 # text = quindi la domanda è esiste un protoarabo eh
 # text_conversationanalysis = quindi la domanda è | esiste, | un proto a:rabo? | eh
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	KID=240-10
+1	quindi	quindi	ADV	_	_	4	advmod	_	KID=240-10
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	KID=240-11
 3	domanda	domanda	NOUN	_	Gender=Fem|Number=Sing	4	nsubj	_	KID=240-12
 4	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=569.163|KID=240-13
@@ -1990,7 +1994,7 @@
 # text = esist~ una volta tutte queste varietà di arabo avevano un nonno comune
 # text_conversationanalysis = esist~ una vo:lta tutte queste varietà di arabo (.) avevano, | un <no:nno> comune,
 # speaker_id = TO017
-1	esist~	esist~	X	_	_	0	root	_	Interrupted=Yes|KID=243-1
+1	esist~	x	X	_	_	0	root	_	Interrupted=Yes|KID=243-1
 2	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	KID=243-2
 3	volta	volta	NOUN	_	Gender=Fem|Number=Sing	9	obl	_	KID=243-3|Prolonged=Yes
 4	tutte	tutto	DET	_	Gender=Fem|Number=Plur|PronType=Tot	6	det:predet	_	KID=243-4
@@ -2020,7 +2024,7 @@
 11	abbiamo	avere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	aux	_	KID=245-10
 12	risolto	risolvere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=245-11
 13	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	KID=245-12
-14	nostro	nostro	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	15	det:poss	_	KID=245-13
+14	nostro	nostro	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	15	amod	_	KID=245-13
 15	problema	problema	NOUN	_	Gender=Masc|Number=Sing	12	obj	_	End=581.55|Intonation=Falling|KID=245-14
 
 # sent_id = TOD1005bis_246a
@@ -2045,11 +2049,11 @@
 5	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	KID=246-10
 6	lingue	lingua	NOUN	_	Gender=Fem|Number=Plur	0	root	_	KID=246-11
 7	che	che	PRON	_	PronType=Rel	8	nsubj	_	KID=246-12
-8	der~	der~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-13
+8	der~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-13
 9	che	che	PRON	_	PronType=Rel	10	nsubj	_	KID=246-14
-10	son~	son~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-15
+10	son~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-15
 11	che	che	PRON	_	PronType=Rel	13	nsubj	_	KID=246-16
-12	di~	di~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-17
+12	di~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=246-17
 13	discendono	discendere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	KID=246-18
 14-15	dal	_	_	_	_	_	_	_	KID=246-19
 14	da	da	ADP	_	_	16	case	_	KID=246-19a
@@ -2060,7 +2064,7 @@
 # text = okay finito facile
 # text_conversationanalysis = okay | finito. | facile
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=586.724|End=587.205|KID=247-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=586.724|End=587.205|KID=247-0
 2	finito	finire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	Begin=588.611|End=589.092|Intonation=Falling|KID=248-0
 3	facile	facile	ADJ	_	Number=Sing	1	conj	_	Begin=589.517|End=590.091|KID=249-0
 
@@ -2075,20 +2079,22 @@
 4	livello	livello	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	KID=250-2
 5	linguistico	linguistico	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	KID=250-3
 6	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	KID=250-4
-7	ritenerci	ritenersi	VERB	_	_	0	root	_	KID=250-5
-8	soddisfatti	soddisfatto	ADJ	_	Gender=Masc|Number=Plur	7	xcomp	_	End=593.338|Intonation=Falling|KID=250-6
+7-8	ritenerci	_	_	_	_	_	_	_	KID=250-5
+7	ritener	ritenere	VERB	_	VerbForm=Inf	0	root	_	KID=250-5a
+8	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	7	obj	_	KID=250-5b
+9	soddisfatti	soddisfatto	ADJ	_	Gender=Masc|Number=Plur	7	xcomp	_	End=593.338|Intonation=Falling|KID=250-6
 
 # sent_id = TOD1005bis_251
 # text = okay
 # text_conversationanalysis = okay
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=599.651|End=600.058|KID=251-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=599.651|End=600.058|KID=251-0
 
 # sent_id = TOD1005bis_252_253_254_255
 # text = quindi la domanda è esiste non esiste
 # text_conversationanalysis = quindi | la domanda è, | esiste, | non esiste,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=602.104|End=602.512|KID=252-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=602.104|End=602.512|KID=252-0
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	Begin=605.512|KID=253-0
 3	domanda	domanda	NOUN	_	Gender=Fem|Number=Sing	4	nsubj	_	KID=253-1
 4	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=606.418|Intonation=WeaklyRising|KID=253-2
@@ -2135,7 +2141,7 @@
 # text = quindi la domanda a questo punto è sono due domande che son più o meno la stessa domanda eh quando nasce quando nasce la lingua araba o qual è la prima attestazione che noi abbiamo di arabo
 # text_conversationanalysis = quindi | la domanda (.) a questo punto è, | sono due domande che son più o meno la stessa domanda, | e:::h | quando nasce (.) quando nasce la lingua araba. | o qual è la prima att:estazione che noi abbiamo | di arabo
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	7	cc	_	Begin=626.629|End=627.296|KID=262-0
+1	quindi	quindi	ADV	_	_	7	advmod	_	Begin=626.629|End=627.296|KID=262-0
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	Begin=628.247|KID=263-0
 3	domanda	domanda	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	KID=263-1|PauseAfter=Yes
 4	a	a	ADP	_	_	6	case	_	KID=263-3
@@ -2160,7 +2166,7 @@
 23	nasce	nascere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	KID=266-4
 24	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	KID=266-5
 25	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	23	nsubj	_	KID=266-6
-26	araba	araba	ADJ	_	_	25	amod	_	End=639.812|Intonation=Falling|KID=266-7
+26	araba	arabo	ADJ	_	_	25	amod	_	End=639.812|Intonation=Falling|KID=266-7
 27	o	o	CCONJ	_	_	32	cc	_	Begin=639.927|KID=267-0
 28	qual	quale	ADV	_	Number=Sing|PronType=Int	32	advmod	_	KID=267-1
 29	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	KID=267-2
@@ -2197,7 +2203,7 @@
 # text = lui dice i nabatei attenzione
 # text_conversationanalysis = lui dice, | i nabatei. attenzione.
 # speaker_id = TO017
-1	lui	egli	PRON	_	_	2	nsubj	_	Begin=647.966|KID=272-0
+1	lui	lui	PRON	_	_	2	nsubj	_	Begin=647.966|KID=272-0
 2	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=648.729|Intonation=WeaklyRising|KID=272-1
 3	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	Begin=648.941|KID=273-0
 4	nabatei	Nabateo	PROPN	_	_	2	obj	_	Intonation=Falling|KID=273-1
@@ -2246,7 +2252,7 @@
 5	re	re	NOUN	_	Gender=Masc	2	nmod	_	KID=277-3
 6	imru	Imru	PROPN	_	_	5	appos	_	KID=277-4
 7	al	al	PROPN	_	_	6	flat:name	_	KID=277-5b
-8	qays	qays	PROPN	_	_	6	flat:name	_	KID=277-6
+8	qays	Qays	PROPN	_	_	6	flat:name	_	KID=277-6
 
 # sent_id = TOD1005bis_277b
 # text = siete preparatissimi su questi
@@ -2283,7 +2289,7 @@
 # text = okay allora alcuni di voi alcune di queste cose le hanno già sentite
 # text_conversationanalysis = okay allora, | <alcu:ni> di voi <alcune> di queste cose le hanno già sentite.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	13	discourse	_	Begin=664.3|KID=281-0
+1	okay	ok	INTJ	_	_	13	discourse	_	Begin=664.3|KID=281-0
 2	allora	allora	ADV	_	_	13	discourse	_	End=665.014|Intonation=WeaklyRising|KID=281-1
 3	alcuni	alcuno	PRON	_	Gender=Masc|Number=Plur|PronType=Ind	13	nsubj	_	Begin=665.469|KID=282-0|PaceSlow=Yes|Prolonged=Yes
 4	di	di	ADP	_	_	5	case	_	KID=282-1
@@ -2312,14 +2318,14 @@
 7	di	di	ADP	_	_	9	case	_	KID=285-2a
 8	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	KID=285-2b
 9	jahiliyya	Jahiliyya	PROPN	_	_	6	nmod	_	KID=285-3
-10	quindi	quindi	CCONJ	_	_	14	cc	_	KID=285-4
+10	quindi	quindi	ADV	_	_	14	advmod	_	KID=285-4
 11	prima	prima	ADV	_	_	14	case	_	KID=285-5
 12-13	dell'	_	_	_	_	_	_	_	KID=285-6|SpaceAfter=No
 12	di	di	ADP	_	_	11	fixed	_	KID=285-6a
 13	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	KID=285-6b
 14	islam	Islam	PROPN	_	_	6	conj	_	End=676.944|KID=285-7
 15	eh	eh	INTJ	_	_	17	discourse:filler	_	Begin=677.328|KID=286-0|PauseAfter=Yes|Prolonged=Yes
-16	lui	egli	PRON	_	_	17	nsubj	_	KID=286-2
+16	lui	lui	PRON	_	_	17	nsubj	_	KID=286-2
 17	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	KID=286-3
 18	regno	regno	NOUN	_	Gender=Masc|Number=Sing	17	obj	_	KID=286-4
 19	nabateo	nabateo	ADJ	_	_	18	amod	_	End=679.186|Intonation=WeaklyRising|KID=286-5
@@ -2342,7 +2348,7 @@
 12	poi	poi	ADV	_	_	14	advmod	_	KID=288-1
 13	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	KID=288-2
 14	vediamo	vedere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	17	parataxis:parenth	_	KID=288-3|PauseAfter=Yes
-15	comunque	comunque	CCONJ	_	_	14	discourse	_	KID=288-5
+15	comunque	comunque	ADV	_	_	14	discourse	_	KID=288-5
 16	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	aux:pass	_	KID=288-6
 17	attestato	attestare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=288-7
 18	in	in	ADP	_	_	19	case	_	KID=288-8
@@ -2387,7 +2393,7 @@
 51	di	di	ADP	_	_	53	case	_	KID=290-7a
 52	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	53	det	_	KID=290-7b
 53	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	50	nmod	_	KID=290-8
-54	araba	araba	ADJ	_	_	53	amod	_	End=696.271|Intonation=WeaklyRising|KID=290-9
+54	araba	arabo	ADJ	_	_	53	amod	_	End=696.271|Intonation=WeaklyRising|KID=290-9
 
 # sent_id = TOD1005bis_291
 # text = l'amorreo
@@ -2406,7 +2412,7 @@
 # text = lui ci colpisce con l'amorreo che è un'altra lingua semitica estinta dai tempi che furono
 # text_conversationanalysis = lui ci colpisce, | con l' amo rr:eo che è un' altra lingua semitica estinta (.) dai tempi che furono,
 # speaker_id = TO017
-1	lui	egli	PRON	_	_	3	nsubj	_	Begin=699.544|KID=293-0
+1	lui	lui	PRON	_	_	3	nsubj	_	Begin=699.544|KID=293-0
 2	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	KID=293-1
 3	colpisce	colpire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=700.868|Intonation=WeaklyRising|KID=293-2
 4	con	con	ADP	_	_	6	case	_	Begin=701.282|KID=294-0
@@ -2430,7 +2436,7 @@
 # text = però l'amorreo io non mi esprimo in proposito dell'amorreo perché ho fatto poca filologia semitica ma l'amorreo ci dicono i semitisti che era una lingua diversa dall'arabo
 # text_conversationanalysis = però l' amorreo | io non mi esprimo in proposito dell' amorreo perché, | ho fatto poca filologia semitica ma l' amorreo (.) ci dicono i semitisti, | che era una lingua diversa | dall' arabo.
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	3	cc	_	Begin=709.497|KID=296-0
+1	però	però	ADV	_	_	3	advmod	_	Begin=709.497|KID=296-0
 2	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	3	det	_	KID=296-1|SpaceAfter=No
 3	amorreo	amorreo	NOUN	_	_	0	root	_	End=710.603|KID=296-2
 4	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	Begin=712.241|KID=298-0
@@ -2474,7 +2480,7 @@
 2	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=302-1
 3	anche	anche	ADV	_	_	2	advmod	_	KID=302-2
 4	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=302-3
-5	suda~	suda~	X	_	_	6	reparandum	_	End=722.576|Interrupted=Yes|KID=302-4
+5	suda~	x	X	_	_	6	reparandum	_	End=722.576|Interrupted=Yes|KID=302-4
 6	sudarabico	sudarabico	NOUN	_	_	2	nsubj	_	Begin=722.835|KID=303-0
 7	nordarabico	nordarabico	NOUN	_	_	6	conj	_	End=724.11|Intonation=Rising|KID=303-1
 
@@ -2558,8 +2564,8 @@
 # text = quindi questo se noi affrontiamo anche questa la la questione da da questo punto di vista
 # text_conversationanalysis = quindi | questo~ se noi affrontiamo anche que:sta: | la~ la questione da~ da questo punto di vista:,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	5	cc	_	Begin=743.199|End=743.787|KID=312-0
-2	questo	questo	X	_	_	5	dislocated	_	Begin=744.846|ExtUPOS=PRON|Interrupted=Yes|KID=313-0
+1	quindi	quindi	ADV	_	_	5	advmod	_	Begin=743.199|End=743.787|KID=312-0
+2	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	dislocated	_	Begin=744.846|ExtUPOS=PRON|Interrupted=Yes|KID=313-0
 3	se	se	SCONJ	_	_	5	mark	_	KID=313-1
 4	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	5	nsubj	_	KID=313-2
 5	affrontiamo	affrontare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=313-3
@@ -2568,7 +2574,7 @@
 8	la	la	X	_	_	10	reparandum	_	Begin=747.919|ExtUPOS=DET|Interrupted=Yes|KID=314-0
 9	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	KID=314-1
 10	questione	questione	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	KID=314-2
-11	da	da	X	_	_	14	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=314-3
+11	da	da	ADP	_	_	14	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=314-3
 12	da	da	ADP	_	_	14	case	_	KID=314-4
 13	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	KID=314-5
 14	punto	punto	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	KID=314-6
@@ -2619,13 +2625,13 @@
 7	a	a	ADP	_	_	9	case	_	Begin=758.692|KID=317-0
 8	tutto	tutto	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	KID=317-1
 9	quanto	quanto	PRON	_	Gender=Masc|Number=Sing|PronType=Rel	6	obl	_	KID=317-2
-10	però	però	CCONJ	_	_	14	cc	_	End=759.854|KID=317-3|Prolonged=Yes
+10	però	però	ADV	_	_	14	advmod	_	End=759.854|KID=317-3|Prolonged=Yes
 11	non	non	ADV	_	PronType=Neg	14	advmod	_	Begin=759.962|KID=318-0
 12	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	KID=318-1|Prolonged=Yes
 13	così	così	ADV	_	_	14	advmod	_	KID=318-2
 14	malposta	malposto	ADJ	_	_	6	conj	_	KID=318-3
-15	la	la	X	_	_	17	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=318-4
-16	la	la	X	_	_	17	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=318-5
+15	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=318-4
+16	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=318-5
 17	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	KID=318-6
 18	problema	problema	NOUN	_	Gender=Masc|Number=Sing	14	nsubj	_	End=763.151|Intonation=Falling|KID=318-7
 
@@ -2633,18 +2639,18 @@
 # text = quindi datemi un okay mandatemi un periodo in in anni
 # text_conversationanalysis = quindi datemi un (.) okay mandatemi u:n (.) periodo i~ in anni
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	2	cc	_	Begin=768.655|KID=319-0
+1	quindi	quindi	ADV	_	_	2	advmod	_	Begin=768.655|KID=319-0
 2-3	datemi	_	_	_	_	_	_	_	KID=319-1
 2	date	dare	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	KID=319-1a
 3	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	2	iobj	_	KID=319-1b
 4	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	obj	_	KID=319-2|PauseAfter=Yes
-5	okay	okay	INTJ	_	_	2	discourse	_	KID=319-4
+5	okay	ok	INTJ	_	_	2	discourse	_	KID=319-4
 6-7	mandatemi	_	_	_	_	_	_	_	KID=319-5
 6	mandate	mandare	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	parataxis:restart	_	KID=319-5a
 7	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	6	iobj	_	KID=319-5b
 8	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	KID=319-6|PauseAfter=Yes|Prolonged=Yes
 9	periodo	periodo	NOUN	_	Gender=Masc|Number=Sing	6	obj	_	KID=319-8
-10	in	in	X	_	_	11	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=319-10
+10	in	in	ADP	_	_	11	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=319-10
 11	in	in	ADP	_	_	12	case	_	KID=319-12
 12	anni	anno	NOUN	_	Gender=Masc|Number=Plur	9	nmod	_	End=772.561|KID=319-11
 
@@ -2675,7 +2681,7 @@
 3	cerchiamo	cercare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	17	parataxis:parenth	_	Begin=786.418|KID=323-0
 4	adesso	adesso	ADV	_	_	3	advmod	_	KID=323-1
 5	di	di	ADP	_	_	6	case	_	KID=323-2
-6	ricos~	ricos~	X	_	_	8	reparandum	_	Interrupted=Yes|KID=323-3
+6	ricos~	x	X	_	_	8	reparandum	_	Interrupted=Yes|KID=323-3
 7	di	di	ADP	_	_	8	mark	_	KID=323-4
 8	ripercorrere	ripercorrere	VERB	_	VerbForm=Inf	3	xcomp	_	KID=323-5
 9	brevemente	brevemente	ADV	_	_	8	advmod	_	KID=323-6|Prolonged=Yes
@@ -2703,8 +2709,8 @@
 29	per	per	ADP	_	_	30	case	_	Begin=794.047|KID=325-0
 30-32	raccontarvela	_	_	_	_	_	_	_	KID=325-1
 30	raccontar	raccontar	VERB	_	_	26	acl	_	End=795.276|KID=325-1a
-31	ve	ve	VERB	_	_	30	iobj	_	End=795.276|KID=325-1b
-32	la	la	VERB	_	_	30	iobj	_	End=795.276|KID=325-1c
+31	ve	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	30	iobj	_	End=795.276|KID=325-1b
+32	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	iobj	_	End=795.276|KID=325-1c
 
 # sent_id = TOD1005bis_326
 # text = partiamo dal periodo preislamico
@@ -2746,7 +2752,7 @@
 # speaker_id = TO017
 1	o	o	CCONJ	_	_	2	cc	_	Begin=809.46|KID=330-0
 2	esattamente	esattamente	ADV	_	_	0	root	_	Intonation=Falling|KID=330-1
-3	quindi	quindi	CCONJ	_	_	2	cc	_	End=810.853|Intonation=Rising|KID=330-2
+3	quindi	quindi	ADV	_	_	2	advmod	_	End=810.853|Intonation=Rising|KID=330-2
 
 # sent_id = TOD1005bis_331_332
 # text = eh seicentonovantadue
@@ -2777,7 +2783,7 @@
 14-15	dell'	_	_	_	_	_	_	_	Begin=821.811|KID=338-0|SpaceAfter=No
 14	di	di	ADP	_	_	17	case	_	KID=338-0a
 15	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	KID=338-0b
-16	e~	e~	X	_	_	17	reparandum	_	Interrupted=Yes|KID=338-1
+16	e~	x	X	_	_	17	reparandum	_	Interrupted=Yes|KID=338-1
 17	egira	Egira	PROPN	_	_	13	nmod	_	KID=338-2
 18	non	non	ADV	_	PronType=Neg	20	advmod	_	KID=338-3
 19	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	KID=338-4
@@ -2804,7 +2810,7 @@
 5	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=340-3b
 6	calendario	calendario	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	End=827.544|Intonation=WeaklyRising|KID=340-4
 7	islamico	islamico	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	Begin=828.3|KID=341-0|ProsodicLink=Yes
-8	okay	okay	INTJ	_	_	3	discourse	_	End=829.281|Intonation=Falling|KID=341-1
+8	okay	ok	INTJ	_	_	3	discourse	_	End=829.281|Intonation=Falling|KID=341-1
 
 # sent_id = TOD1005bis_342
 # text = seicentodieci la prima la rivelazione della prima sura la sura del grumo del grumo di sangue al profeta mohamed okay
@@ -2837,13 +2843,13 @@
 21	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	KID=342-16b
 22	profeta	profeta	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	KID=342-17
 23	mohamed	Mohamed	PROPN	_	_	22	appos	_	Intonation=Falling|KID=342-18
-24	okay	okay	INTJ	_	_	5	discourse:tag	_	End=834.531|Intonation=WeaklyRising|KID=342-19
+24	okay	ok	INTJ	_	_	5	discourse:tag	_	End=834.531|Intonation=WeaklyRising|KID=342-19
 
 # sent_id = TOD1005bis_343
 # text = quindi qui possiamo mettere una data sicura
 # text_conversationanalysis = quindi (qui) possiamo mettere una data sicura.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=835.012|KID=343-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=835.012|KID=343-0
 2	qui	qui	ADV	_	_	4	advmod	_	KID=343-1
 3	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	KID=343-2
 4	mettere	mettere	VERB	_	VerbForm=Inf	0	root	_	KID=343-3
@@ -2872,7 +2878,7 @@
 14	di	di	ADP	_	_	16	case	_	KID=346-6a
 15	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	16	det	_	KID=346-6b
 16	islam	Islam	PROPN	_	_	13	nmod	_	KID=346-7
-17	okay	okay	INTJ	_	_	13	discourse:tag	_	Intonation=WeaklyRising|KID=346-8
+17	okay	ok	INTJ	_	_	13	discourse:tag	_	Intonation=WeaklyRising|KID=346-8
 18	che	che	PRON	_	PronType=Rel	19	obl	_	End=846.137|KID=346-9
 19	succedono	succedere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	advcl:relcl	_	Begin=846.283|KID=347-0
 20	alcune	alcuno	DET	_	PronType=Ind	21	det	_	KID=347-1
@@ -2916,7 +2922,7 @@
 11	primi	primo	NUM	_	_	13	amod	_	KID=351-3
 12	quattro	quattro	NUM	_	NumType=Card	13	nummod	_	KID=351-4
 13	califfi	califfo	NOUN	_	Gender=Masc|Number=Plur	8	conj:reform	_	End=859.853|KID=351-5
-14	okay	okay	INTJ	_	_	2	discourse:tag	_	Begin=859.958|End=860.425|Intonation=WeaklyRising|KID=352-0
+14	okay	ok	INTJ	_	_	2	discourse:tag	_	Begin=859.958|End=860.425|Intonation=WeaklyRising|KID=352-0
 
 # sent_id = TOD1005bis_353_354_355_356
 # text = i primi quattro califfi i rāshidūn mh abū bakr ʿuthmān eh 'umar ʿuthmān e ʿalī okay ci siamo
@@ -2937,7 +2943,7 @@
 13	ʿuthmān	ʿUthmān	PROPN	_	_	8	conj	_	KID=356-5
 14	e	e	CCONJ	_	_	15	cc	_	KID=356-6
 15	ʿalī	ʿAlī	PROPN	_	_	8	conj	_	KID=356-7
-16	okay	okay	INTJ	_	_	4	discourse:tag	_	Intonation=Falling|KID=356-2
+16	okay	ok	INTJ	_	_	4	discourse:tag	_	Intonation=Falling|KID=356-2
 17	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	18	expl	_	KID=356-3
 18	siamo	essere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	discourse:tag	_	End=869.467|Intonation=Rising|KID=356-4
 
@@ -2945,8 +2951,8 @@
 # text = okay quindi diciamo il periodo dei primi quattro califfi
 # text_conversationanalysis = okay quindi diciamo il periodo dei primi quattro >califfi<,
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	3	discourse	_	Begin=869.467|KID=357-0
-2	quindi	quindi	CCONJ	_	_	3	cc	_	KID=357-1
+1	okay	ok	INTJ	_	_	3	discourse	_	Begin=869.467|KID=357-0
+2	quindi	quindi	ADV	_	_	3	advmod	_	KID=357-1
 3	diciamo	dire	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=357-2
 4	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=357-3
 5	periodo	periodo	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	KID=357-4
@@ -3022,13 +3028,13 @@
 5	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=361-4
 6	periodo	periodo	NOUN	_	Gender=Masc|Number=Sing	4	nsubj	_	KID=361-5
 7	islamico	islamico	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	End=882.905|KID=361-6|PaceFast=Yes
-8	okay	okay	INTJ	_	_	4	discourse:tag	_	Begin=885.19|End=885.701|Intonation=WeaklyRising|KID=362-0
+8	okay	ok	INTJ	_	_	4	discourse:tag	_	Begin=885.19|End=885.701|Intonation=WeaklyRising|KID=362-0
 
 # sent_id = TOD1005bis_363_364_365
 # text = quindi vediamo eh queste tre fasi in una alla volta
 # text_conversationanalysis = quindi vediamo | che queste tre fasi i::::n | una alla volta
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	2	cc	_	Begin=886.398|KID=363-0
+1	quindi	quindi	ADV	_	_	2	advmod	_	Begin=886.398|KID=363-0
 2	vediamo	vedere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	End=887.206|KID=363-1
 3	eh	eh	INTJ	_	_	6	discourse:filler	_	Begin=888.212|KID=364-0
 4	queste	questo	DET	_	Gender=Fem|Number=Plur|PronType=Dem	6	det	_	KID=364-1
@@ -3046,8 +3052,8 @@
 # text_conversationanalysis = e:::h | okay. quindi. | partiamo dal >periodo< pre (.) islamico il primo.
 # speaker_id = TO017
 1	eh	eh	INTJ	_	_	4	discourse:filler	_	Begin=894.916|End=895.659|KID=366-0|Prolonged=Yes
-2	okay	okay	INTJ	_	_	4	discourse	_	Begin=895.753|Intonation=Falling|KID=367-0
-3	quindi	quindi	CCONJ	_	_	4	cc	_	End=896.453|Intonation=Falling|KID=367-1
+2	okay	ok	INTJ	_	_	4	discourse	_	Begin=895.753|Intonation=Falling|KID=367-0
+3	quindi	quindi	ADV	_	_	4	advmod	_	End=896.453|Intonation=Falling|KID=367-1
 4	partiamo	partire	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Begin=896.9|KID=368-0
 5-6	dal	_	_	_	_	_	_	_	KID=368-1
 5	da	da	ADP	_	_	7	case	_	KID=368-1a
@@ -3065,7 +3071,7 @@
 1	quando	quando	ADV	_	_	2	reparandum	_	Begin=899.802|KID=369-0
 2	quando	quando	ADV	_	_	3	mark	_	KID=369-1
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=369-2
-4	bi~	bi~	X	_	_	6	dep	_	Interrupted=Yes|KID=369-3
+4	bi~	x	X	_	_	6	dep	_	Interrupted=Yes|KID=369-3
 5	avevamo	avere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	6	aux	_	KID=369-4
 6	detto	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	parataxis:restart	_	KID=369-5
 7	quando	quando	ADV	_	_	8	mark	_	KID=369-6
@@ -3077,7 +3083,7 @@
 13	nasce	nascere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	ccomp	_	KID=369-12
 14	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	KID=369-13
 15	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	13	obj	_	KID=369-14
-16	araba	araba	ADJ	_	_	15	amod	_	KID=369-15
+16	araba	arabo	ADJ	_	_	15	amod	_	KID=369-15
 17	o	o	CCONJ	_	_	19	cc	_	KID=369-16
 18	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	19	iobj	_	KID=369-17
 19	dite	dire	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	11	conj	_	End=904.675|Intonation=WeaklyRising|KID=369-18
@@ -3124,7 +3130,7 @@
 # text = quindi abbiamo una data
 # text_conversationanalysis = quindi abbiamo | una data
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	2	advmod	_	Begin=919.47|KID=377-0
+1	quindi	quindi	ADV	_	_	2	advmod	_	Begin=919.47|KID=377-0
 2	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	End=920.417|KID=377-1
 3	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	Begin=920.509|KID=378-0
 4	data	data	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	End=921.437|KID=378-1
@@ -3142,17 +3148,20 @@
 7	non	non	ADV	_	PronType=Neg	8	advmod	_	KID=379-6|Prolonged=Yes
 8	state	stare	AUX	_	_	4	parataxis:parenth	_	KID=379-7
 9	a	a	ADP	_	_	10	case	_	KID=379-8
-10	segnarvelo	segnare	VERB	_	_	8	xcomp	_	KID=379-9
-11	poi	poi	ADV	_	_	13	advmod	_	KID=379-10
-12	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	obj	_	KID=379-11
-13	vediamo	vedere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	conj	_	KID=379-12
-14	dopo	dopo	ADV	_	_	16	advmod	_	KID=379-13
-15	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	16	iobj	_	KID=379-14
-16	parliamo	parlare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	conj	_	KID=379-15
-17	dopo	dopo	ADV	_	_	16	advmod	_	KID=379-16
-18	di	di	ADP	_	_	20	case	_	KID=379-17
-19	quest'	questo	DET	_	PronType=Dem	20	det	_	KID=379-18|SpaceAfter=No
-20	iscrizione	iscrizione	NOUN	_	Gender=Fem|Number=Sing	16	dislocated	_	End=931.346|Intonation=WeaklyRising|KID=379-19
+10-12	segnarvelo	_	_	_	_	_	_	_	KID=379-9
+10	segnar	segnare	VERB	_	VerbForm=Inf	8	xcomp	_	KID=379-9a
+11	ve	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	10	iobj	_	KID=379-9b
+12	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	KID=379-9c
+13	poi	poi	ADV	_	_	15	advmod	_	KID=379-10
+14	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	KID=379-11
+15	vediamo	vedere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	conj	_	KID=379-12
+16	dopo	dopo	ADV	_	_	18	advmod	_	KID=379-13
+17	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	18	iobj	_	KID=379-14
+18	parliamo	parlare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	conj	_	KID=379-15
+19	dopo	dopo	ADV	_	_	18	advmod	_	KID=379-16
+20	di	di	ADP	_	_	22	case	_	KID=379-17
+21	quest'	questo	DET	_	PronType=Dem	22	det	_	KID=379-18|SpaceAfter=No
+22	iscrizione	iscrizione	NOUN	_	Gender=Fem|Number=Sing	18	dislocated	_	End=931.346|Intonation=WeaklyRising|KID=379-19
 
 # sent_id = TOD1005bis_380_381a
 # text = eh è la x ultima offerta
@@ -3176,7 +3185,7 @@
 # text = okay allora la prima attestazione che noi abbiamo non di arabo ma di qualcuno che parla
 # text_conversationanalysis = okay. | allora | la (.) prima (.) attestazione | che noi abbiamo. non di arabo | ma di qualcuno che parla:
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	5	discourse	_	Begin=940.209|End=940.553|Intonation=Falling|KID=382-0
+1	okay	ok	INTJ	_	_	5	discourse	_	Begin=940.209|End=940.553|Intonation=Falling|KID=382-0
 2	allora	allora	ADV	_	_	5	discourse	_	Begin=941.528|End=942.024|KID=383-0
 3	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	Begin=946.098|KID=384-0|PauseAfter=Yes
 4	prima	primo	DET	_	_	5	amod	_	KID=384-2|PauseAfter=Yes
@@ -3226,7 +3235,7 @@
 13-14	al	_	_	_	_	_	_	_	KID=390-5
 13	a	a	ADP	_	_	16	case	_	KID=390-5a
 14	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	KID=390-5b
-15	nostro	nostro	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	16	det:poss	_	KID=390-6
+15	nostro	nostro	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	16	amod	_	KID=390-6
 16	protoarabo	protoarabo	NOUN	_	_	12	obl	_	Intonation=WeaklyRising|KID=390-7
 17	per	per	ADP	_	_	18	mark	_	KID=390-9
 18	capire	capire	VERB	_	VerbForm=Inf	12	xcomp	_	KID=390-10
@@ -3354,7 +3363,7 @@
 45	formali	formale	ADJ	_	Number=Plur	44	amod	_	KID=399-2
 46	e	e	CCONJ	_	_	47	cc	_	KID=399-3
 47	informali	informale	ADJ	_	Number=Plur	45	conj	_	End=1003.705|Intonation=WeaklyRising|KID=399-4
-48	okay	okay	INTJ	_	_	1	discourse:tag	_	Begin=1003.836|End=1004.305|Intonation=WeaklyRising|KID=400-0
+48	okay	ok	INTJ	_	_	1	discourse:tag	_	Begin=1003.836|End=1004.305|Intonation=WeaklyRising|KID=400-0
 
 # sent_id = TOD1005bis_401
 # text = questo costa un sacco di soldi un bel registratore io non me lo posso permettere
@@ -3371,7 +3380,7 @@
 9	registratore	registratore	NOUN	_	Gender=Masc|Number=Sing	15	dislocated	_	KID=401-8
 10	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	15	nsubj	_	KID=401-9
 11	non	non	ADV	_	PronType=Neg	15	advmod	_	KID=401-10
-12	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	15	expl	_	KID=401-11
+12	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	15	expl	_	KID=401-11
 13	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	KID=401-12
 14	posso	potere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	aux	_	KID=401-13
 15	permettere	permettere	VERB	_	VerbForm=Inf	0	root	_	End=1008.506|Intonation=WeaklyRising|KID=401-14
@@ -3383,7 +3392,7 @@
 1	eh	eh	INTJ	_	_	2	discourse:filler	_	Begin=1009.05|End=1009.906|KID=402-0|Prolonged=Yes
 2	prendo	prendere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Begin=1010.111|KID=403-0
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=403-1
-4	mio	mio	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	6	det:poss	_	KID=403-2
+4	mio	mio	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	6	amod	_	KID=403-2
 5	enorme	enorme	ADJ	_	Number=Sing	6	amod	_	KID=403-3
 6	registratore	registratore	NOUN	_	Gender=Masc|Number=Sing	2	obj	_	Intonation=WeaklyRising|KID=403-4
 7	vado	andare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	KID=403-5
@@ -3407,15 +3416,15 @@
 24-25	nel	_	_	_	_	_	_	_	KID=403-21
 24	in	in	ADP	_	_	27	case	_	KID=403-21a
 25	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	KID=403-21b
-26	tuo	tuo	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	27	det:poss	_	KID=403-22
+26	tuo	tuo	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	27	amod	_	KID=403-22
 27	dialetto	dialetto	NOUN	_	Gender=Masc|Number=Sing	22	obl	_	KID=403-23
 
 # sent_id = TOD1005bis_403d
 # text = lui me lo dice eh
 # text_conversationanalysis = lui me lo dice eh.
 # speaker_id = TO017
-1	lui	egli	PRON	_	_	4	nsubj	_	KID=403-24
-2	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	4	iobj	_	KID=403-25
+1	lui	lui	PRON	_	_	4	nsubj	_	KID=403-24
+2	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	4	iobj	_	KID=403-25
 3	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	KID=403-26
 4	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=403-27
 5	eh	eh	INTJ	_	_	4	discourse	_	End=1018.105|Intonation=Falling|KID=403-28
@@ -3424,7 +3433,7 @@
 # text = quindi è molto facile descrivere una lingua mi basta una registrazione di uno che la parli
 # text_conversationanalysis = quindi è molto facile descrivere una lingua mi basta una registrazione di uno, | che la parli
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=1018.409|KID=404-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1018.409|KID=404-0
 2	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	KID=404-1
 3	molto	molto	ADV	_	_	4	advmod	_	KID=404-2
 4	facile	facile	ADJ	_	Number=Sing	0	root	_	KID=404-3
@@ -3457,7 +3466,7 @@
 2	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	KID=407-1
 3	problema	problema	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	KID=407-2
 4	qua	qua	ADV	_	_	1	advmod	_	KID=407-3
-5	però	però	CCONJ	_	_	1	cc	_	End=1026.267|KID=407-4
+5	però	però	ADV	_	_	1	advmod	_	End=1026.267|KID=407-4
 6-7	nel	_	_	_	_	_	_	_	Begin=1026.664|KID=408-0|Prolonged=Yes
 6	in	in	ADP	_	_	8	case	_	KID=408-0a
 7	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=408-0b
@@ -3483,7 +3492,7 @@
 # text = quindi non possiamo usare le registrazioni
 # text_conversationanalysis = quindi non possiamo usare le registrazioni
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=1034.285|KID=409-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1034.285|KID=409-0
 2	non	non	ADV	_	PronType=Neg	4	advmod	_	KID=409-1
 3	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	KID=409-2
 4	usare	usare	VERB	_	VerbForm=Inf	0	root	_	KID=409-3
@@ -3494,7 +3503,7 @@
 # text = quindi abbiamo cosa possiamo usare
 # text_conversationanalysis = quindi abbiamo, | cosa possiamo usare?
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	2	cc	_	KID=409-6
+1	quindi	quindi	ADV	_	_	2	advmod	_	KID=409-6
 2	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	End=1037.019|Intonation=WeaklyRising|KID=409-7
 3	cosa	cosa	PRON	_	Number=Sing|PronType=Int	5	obj	_	Begin=1037.537|KID=410-0
 4	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=410-1
@@ -3509,7 +3518,7 @@
 3	iscrizioni	iscrizione	NOUN	_	Gender=Fem|Number=Plur	0	root	_	KID=411-2|PauseAfter=Yes
 4	materiale	materiale	NOUN	_	Gender=Masc|Number=Sing	3	conj:reform	_	End=1042.34|Intonation=WeaklyRising|KID=411-4
 5	epigrafico	epigrafico	ADJ	_	_	4	amod	_	Begin=1047.098|Intonation=WeaklyRising|KID=412-0
-6	okay	okay	INTJ	_	_	3	discourse:tag	_	End=1048.697|Intonation=WeaklyRising|KID=412-1
+6	okay	ok	INTJ	_	_	3	discourse:tag	_	End=1048.697|Intonation=WeaklyRising|KID=412-1
 7	cose	cosa	NOUN	_	Gender=Fem|Number=Plur	3	conj:reform	_	Begin=1048.895|KID=413-0|PaceSlow=Yes
 8	che	che	PRON	_	PronType=Rel	11	obj	_	KID=413-1
 9	qualcuno	qualcuno	PRON	_	Gender=Masc|Number=Sing|PronType=Ind	11	nsubj	_	KID=413-2|PaceSlow=Yes
@@ -3605,7 +3614,7 @@
 # text = quindi va bene abbiamo materiale epigrafico poi che cosa abbiamo come documenti della lingua araba del passato
 # text_conversationanalysis = quindi va bene. abbiamo materiale epigrafico. poi che cosa abbiamo? | come docume:nti della lingua araba del passato,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=1075.359|KID=420-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1075.359|KID=420-0
 2	va	andare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	discourse	_	KID=420-1
 3	bene	bene	ADV	_	_	2	advmod	_	Intonation=Falling|KID=420-2
 4	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=420-3
@@ -3621,7 +3630,7 @@
 13	di	di	ADP	_	_	15	case	_	KID=421-2a
 14	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	KID=421-2b
 15	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	KID=421-3
-16	araba	araba	ADJ	_	_	15	amod	_	KID=421-4
+16	araba	arabo	ADJ	_	_	15	amod	_	KID=421-4
 17-18	del	_	_	_	_	_	_	_	KID=421-5
 17	di	di	ADP	_	_	19	case	_	KID=421-5a
 18	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	KID=421-5b
@@ -3637,11 +3646,11 @@
 # text = la la la poesia okay la poesia e l'altro testo direi piuttosto importante del passato della lingua araba corano
 # text_conversationanalysis = la~ la~ la poesia okay. la poesi:a | e: l' altro, | testo direi piuttosto importa:nte del passato della lingua araba, | corano,
 # speaker_id = TO017
-1	la	la	X	_	_	4	reparandum	_	Begin=1083.936|ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=423-0
-2	la	la	X	_	_	4	reparandum	_	ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=423-1
+1	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	reparandum	_	Begin=1083.936|ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=423-0
+2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	reparandum	_	ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=423-1
 3	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	KID=423-2
 4	poesia	poesia	NOUN	_	Gender=Fem|Number=Sing	0	root	_	KID=423-3
-5	okay	okay	INTJ	_	_	4	discourse	_	Intonation=Falling|KID=423-4
+5	okay	ok	INTJ	_	_	4	discourse	_	Intonation=Falling|KID=423-4
 6	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=423-5
 7	poesia	poesia	NOUN	_	Gender=Fem|Number=Sing	4	conj:reform	_	End=1087.673|KID=423-6|Prolonged=Yes
 8	e	e	CCONJ	_	_	11	cc	_	Begin=1088.494|KID=424-0|Prolonged=Yes
@@ -3659,14 +3668,14 @@
 18	di	di	ADP	_	_	20	case	_	KID=425-6a
 19	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	KID=425-6b
 20	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	17	nmod	_	KID=425-7
-21	araba	araba	ADJ	_	_	20	amod	_	End=1094.222|Intonation=WeaklyRising|KID=425-8
+21	araba	arabo	ADJ	_	_	20	amod	_	End=1094.222|Intonation=WeaklyRising|KID=425-8
 22	corano	Corano	PROPN	_	_	11	conj:reform	_	Begin=1095.199|Intonation=WeaklyRising|KID=426-0
 
 # sent_id = TOD1005bis_426b_427
 # text = okay abbiamo la poesia corano testo coranico
 # text_conversationanalysis = o:kay. abbiamo la poesia, | co:rano. testo coranico,
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	2	discourse	_	Intonation=Falling|KID=426-1|Prolonged=Yes
+1	okay	ok	INTJ	_	_	2	discourse	_	Intonation=Falling|KID=426-1|Prolonged=Yes
 2	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=426-2
 3	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	KID=426-3
 4	poesia	poesia	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	End=1097.359|Intonation=WeaklyRising|KID=426-4
@@ -3684,7 +3693,7 @@
 4	che	che	SCONJ	_	_	6	mark	_	KID=428-3
 5	hai	avere	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	aux	_	KID=428-4
 6	detto	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	ccomp	_	KID=428-5|PauseAfter=Yes
-7	scusa	scusa	INTJ	_	_	3	discourse	_	End=1101.962|Intonation=WeaklyRising|KID=428-7
+7	scusa	scusare	VERB	_	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	discourse	_	End=1101.962|Intonation=WeaklyRising|KID=428-7
 
 # sent_id = TOD1005bis_429
 # text = ci sono scoperte delle scritture xxx
@@ -3705,7 +3714,7 @@
 # speaker_id = TO017
 1	sì	sì	ADV	_	_	0	root	_	Begin=1106.737|KID=430-0
 2	sì	sì	ADV	_	_	1	conj	_	KID=430-1
-3	okay	okay	INTJ	_	_	5	discourse	_	Intonation=Falling|KID=430-2
+3	okay	ok	INTJ	_	_	5	discourse	_	Intonation=Falling|KID=430-2
 4	sempre	sempre	ADV	_	_	5	advmod	_	KID=430-3
 5	stiamo	stare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	1	conj	_	KID=430-4|PauseAfter=Yes
 6-7	nel	_	_	_	_	_	_	_	KID=430-6
@@ -3718,7 +3727,7 @@
 # text = okay se abbiamo fortuna possiamo anche trovare qualcosa su carta o su pergamena
 # text_conversationanalysis = okay se abbiamo fortuna possiamo anche trovare qualcosa su carta o su pergamena.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	7	discourse	_	KID=430-9
+1	okay	ok	INTJ	_	_	7	discourse	_	KID=430-9
 2	se	se	SCONJ	_	_	3	mark	_	KID=430-10
 3	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	advcl	_	KID=430-11
 4	fortuna	fortuna	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	KID=430-12
@@ -3790,11 +3799,11 @@
 # text = sì dillo ta~ al massimo se dici albicocche dico no albicocche no
 # text_conversationanalysis = sì dillo. ta~ al massimo se dici albibocche dico no~ (albicocche) no
 # speaker_id = TO017
-1	sì	sì	INTJ	_	_	0	root	_	Begin=1129.7|KID=436-0
+1	sì	sì	ADV	_	_	0	root	_	Begin=1129.7|KID=436-0
 2-3	dillo	_	_	_	_	_	_	_	KID=436-1
 2	di	dire	VERB	_	_	1	conj	_	Intonation=Falling|KID=436-1a
 3	llo	lo	PRON	_	_	2	obj	_	Intonation=Falling|KID=436-1b
-4	ta~	ta~	X	_	_	2	dep	_	Interrupted=Yes|KID=436-2
+4	ta~	x	X	_	_	2	dep	_	Interrupted=Yes|KID=436-2
 5-6	al	_	_	_	_	_	_	_	KID=436-3
 5	a	a	ADP	_	_	7	case	_	KID=436-3a
 6	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	KID=436-3b
@@ -3803,7 +3812,7 @@
 9	dici	dire	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	11	advcl	_	KID=436-6
 10	albicocche	albicocca	NOUN	_	Gender=Fem|Number=Plur	9	obj	_	KID=436-7|Reported=Yes
 11	dico	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	conj	_	KID=436-8
-12	no	no	X	_	_	11	ccomp	_	KID=436-9|Reported=Yes
+12	no	no	ADV	_	PronType=Neg	11	ccomp	_	KID=436-9|Reported=Yes
 13	albicocche	albicocca	ADV	_	_	12	conj	_	KID=436-10
 14	no	no	ADV	_	PronType=Neg	13	advmod	_	End=1133.071|KID=436-11
 
@@ -3818,16 +3827,16 @@
 # text = okay va bene mh sì sì perché anche quelli comunque adesso non mi ricordo esattamente la quando sono stati messi codificati ufficialmente ma potremo sì poesia corano e quindi gli hadith
 # text_conversationanalysis = okay va bene m::h sì sì perché anche quelli comunque, adesso non mi ricordo esattamente la, | quando sono stati messi, | codificati ufficialmente ma potremo sì poesia corano e quindi xxx
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=1135.838|KID=438-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=1135.838|KID=438-0
 2	va	andare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	KID=438-1
 3	bene	bene	ADV	_	_	2	advmod	_	KID=438-2
 4	mh	mh	INTJ	_	_	5	discourse	_	KID=438-3|Prolonged=Yes
-5	sì	sì	INTJ	_	_	1	conj	_	KID=438-4
-6	sì	sì	INTJ	_	_	5	conj	_	KID=438-5
+5	sì	sì	ADV	_	_	1	conj	_	KID=438-4
+6	sì	sì	ADV	_	_	5	conj	_	KID=438-5
 7	perché	perché	SCONJ	_	_	9	mark	_	KID=438-6
 8	anche	anche	ADV	_	_	9	advmod	_	KID=438-7
 9	quelli	quello	PRON	_	Gender=Masc|Number=Plur|PronType=Dem	14	advcl	_	KID=438-8
-10	comunque	comunque	CCONJ	_	_	9	advmod	_	Intonation=WeaklyRising|KID=438-9
+10	comunque	comunque	ADV	_	_	9	advmod	_	Intonation=WeaklyRising|KID=438-9
 11	adesso	adesso	ADV	_	_	14	advmod	_	KID=438-10
 12	non	non	ADV	_	PronType=Neg	14	advmod	_	KID=438-11
 13	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	14	expl	_	KID=438-12
@@ -3842,11 +3851,11 @@
 22	ufficialmente	ufficialmente	ADV	_	_	21	advmod	_	KID=440-1
 23	ma	ma	CCONJ	_	_	24	cc	_	KID=440-2
 24	potremo	potere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	14	conj	_	KID=440-3
-25	sì	sì	INTJ	_	_	24	discourse	_	KID=440-4
+25	sì	sì	ADV	_	_	24	discourse	_	KID=440-4
 26	poesia	poesia	NOUN	_	Gender=Fem|Number=Sing	24	obj	_	KID=440-5
 27	corano	Corano	PROPN	_	_	26	conj	_	KID=440-6
 28	e	e	CCONJ	_	_	31	cc	_	KID=440-7
-29	quindi	quindi	CCONJ	_	_	31	cc	_	KID=440-8
+29	quindi	quindi	ADV	_	_	31	advmod	_	KID=440-8
 30	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	31	det	_	KID=440-10
 31	hadith	hadith	NOUN	_	_	26	conj	_	End=1149.758|KID=440-9
 
@@ -3869,7 +3878,7 @@
 12	parlavano	parlare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	5	acl:relcl	_	KID=443-2
 13	di	di	ADP	_	_	14	case	_	KID=443-3
 14	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	12	obl	_	KID=443-4
-15	quindi	quindi	CCONJ	_	_	17	cc	_	KID=443-5
+15	quindi	quindi	ADV	_	_	17	advmod	_	KID=443-5
 16	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	17	iobj	_	KID=443-6
 17	interessa	interessare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	End=1157.576|Intonation=WeaklyRising|KID=443-7
 
@@ -3930,7 +3939,7 @@
 36	di	di	ADP	_	_	38	case	_	KID=449-6a
 37	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	_	KID=449-6b
 38	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	35	nmod	_	KID=449-7
-39	araba	araba	ADJ	_	_	38	amod	_	KID=449-8
+39	araba	arabo	ADJ	_	_	38	amod	_	KID=449-8
 40	classica	classico	ADJ	_	Gender=Fem|Number=Sing	38	amod	_	End=1180.296|Intonation=Falling|KID=449-9
 41	che	che	SCONJ	_	_	42	nsubj	_	Begin=1180.992|KID=450-0
 42	scrisse	scrivere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	35	acl:relcl	_	KID=450-1
@@ -3978,7 +3987,7 @@
 26	eh	eh	INTJ	_	_	28	discourse:filler	_	Begin=1203.583|KID=459-0|Prolonged=Yes
 27	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	28	cop	_	KID=459-1|PauseAfter=Yes
 28	persiano	persiano	ADJ	_	Gender=Masc|Number=Sing	16	conj	_	KID=459-3|PauseAfter=Yes
-29	lui	egli	PRON	_	_	28	nsubj	_	End=1205.889|KID=459-5
+29	lui	lui	PRON	_	_	28	nsubj	_	End=1205.889|KID=459-5
 30	ma	ma	CCONJ	_	_	31	cc	_	Begin=1205.996|End=1206.389|Intonation=Falling|KID=460-0
 31	imparò	imparare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	16	conj	_	Begin=1206.883|KID=461-0
 32	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	33	det	_	KID=461-1|SpaceAfter=No
@@ -3989,7 +3998,7 @@
 36	perfezione	perfezione	NOUN	_	Gender=Fem|Number=Sing	31	obl	_	Intonation=WeaklyRising|KID=461-4
 37	scrisse	scrivere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	31	conj	_	KID=461-5
 38	poi	poi	ADV	_	_	41	advmod	_	KID=461-6
-39	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	41	expl	_	KID=461-7
+39	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	41	expl	_	KID=461-7
 40	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	41	expl	_	KID=461-8
 41	furono	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	31	conj	_	KID=461-9
 42	altri	altro	PRON	_	Gender=Masc|Number=Plur|PronType=Ind	41	nsubj	_	Intonation=Falling|KID=461-10|Prolonged=Yes
@@ -4037,7 +4046,7 @@
 1	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	3	nsubj	_	Begin=1217.789|KID=464-0
 2	siamo	essere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	KID=464-1
 3	linguisti	linguista	NOUN	_	Gender=Masc|Number=Plur	0	root	_	KID=464-2
-4	quindi	quindi	CCONJ	_	_	6	cc	_	KID=464-3
+4	quindi	quindi	ADV	_	_	6	advmod	_	KID=464-3
 5	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	KID=464-4
 6	usare	usare	VERB	_	VerbForm=Inf	3	conj	_	KID=464-5
 7	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	KID=464-6
@@ -4053,7 +4062,7 @@
 4	che	che	PRON	_	PronType=Rel	6	obj	_	KID=465-3
 5	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	KID=465-4
 6	fatto	fare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	acl:relcl	_	KID=465-5
-7	gl~	gl~	X	_	_	8	reparandum	_	ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=465-6
+7	gl~	x	X	_	_	8	reparandum	_	ExtLemma=il|ExtUPOS=DET|Interrupted=Yes|KID=465-6
 8	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	KID=465-7|Prolonged=Yes
 9	indoeuropeisti	indoeuropeista	NOUN	_	_	6	nsubj	_	End=1223.55|KID=465-8|Prolonged=Yes
 
@@ -4072,9 +4081,9 @@
 9	decostruzioni	decostruzione	NOUN	_	Gender=Fem|Number=Plur	7	obj	_	KID=467-3
 10	dia	dia	PART	_	_	11	amod	_	KID=467-4|PauseAfter=Yes
 11	croniche	croniche	ADJ	_	_	9	amod	_	KID=467-6
-12	okay	okay	INTJ	_	_	7	discourse:tag	_	Intonation=WeaklyRising|KID=467-7
+12	okay	ok	INTJ	_	_	7	discourse:tag	_	Intonation=WeaklyRising|KID=467-7
 13	studiare	studiare	VERB	_	VerbForm=Inf	7	conj:reform	_	End=1232.165|Intonation=WeaklyRising|KID=467-8
-14	a~	a~	X	_	_	15	reparandum	_	Begin=1233.392|Interrupted=Yes|KID=468-0
+14	a~	x	X	_	_	15	reparandum	_	Begin=1233.392|Interrupted=Yes|KID=468-0
 15-16	dalla	_	_	_	_	_	_	_	KID=468-1
 15	da	da	ADP	_	_	17	case	_	KID=468-1a
 16	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	KID=468-1b
@@ -4158,7 +4167,7 @@
 6	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	8	dislocated	_	KID=474-5
 7	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=474-6
 8	interessa	interessare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=1257.711|KID=474-7
-9	okay	okay	INTJ	_	_	8	discourse:tag	_	Begin=1257.814|End=1258.406|Intonation=WeaklyRising|KID=475-0
+9	okay	ok	INTJ	_	_	8	discourse:tag	_	Begin=1257.814|End=1258.406|Intonation=WeaklyRising|KID=475-0
 
 # sent_id = TOD1005bis_476_477_478_479_480_481
 # text = e uno di questi documenti è proprio la prima attestazione che noi abbiamo non tanto della lingua araba quanto eh della parola arabo che è questo
@@ -4208,8 +4217,8 @@
 7	stele	stele	NOUN	_	Gender=Fem|Number=Sing	0	root	_	End=1279.043|KID=484-1
 8	che	che	PRON	_	PronType=Rel	9	nsubj	_	Begin=1279.299|KID=485-0
 9	celebra	celebrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	KID=485-1
-10	il	il	X	_	_	12	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=485-2
-11	il	il	X	_	_	12	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=485-4
+10	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=485-2
+11	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	reparandum	_	ExtUPOS=DET|Interrupted=Yes|KID=485-4
 12	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	KID=485-5
 13	re	re	NOUN	_	Gender=Masc	9	obj	_	KID=485-6
 14	neoassiro	neoassiro	ADJ	_	_	13	amod	_	KID=485-7
@@ -4233,7 +4242,7 @@
 11	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	KID=485-20
 12	neoassiro	neoassiro	NOUN	_	_	10	obj	_	End=1286.331|KID=485-21
 13	e	e	CCONJ	_	_	17	cc	_	Begin=1286.45|KID=486-0
-14	comunque	comunque	CCONJ	_	_	17	cc	_	KID=486-1
+14	comunque	comunque	ADV	_	_	17	advmod	_	KID=486-1
 15	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	KID=486-2
 16	tutti	tutto	PRON	_	Gender=Masc|Number=Plur|PronType=Ind	17	xcomp	_	KID=486-3
 17	morti	morire	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	10	conj	_	KID=486-4|Prolonged=Yes
@@ -4243,7 +4252,7 @@
 21	che	che	PRON	_	PronType=Rel	22	nsubj	_	KID=486-8
 22	parlavano	parlare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	20	acl:relcl	_	KID=486-9
 23	assiro	assiro	NOUN	_	_	22	obj	_	KID=486-11
-24	quindi	quindi	CCONJ	_	_	28	cc	_	KID=486-12
+24	quindi	quindi	ADV	_	_	28	advmod	_	KID=486-12
 25	non	non	ADV	_	PronType=Neg	28	advmod	_	KID=486-13
 26	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	28	obj	_	KID=486-14
 27	possono	potere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux	_	KID=486-15
@@ -4257,7 +4266,7 @@
 2	in	in	ADP	_	_	4	case	_	KID=487-2
 3	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	KID=487-3
 4	monolito	monolito	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	End=1292.855|KID=487-4
-5	lui	egli	PRON	_	_	6	nsubj	_	Begin=1293.018|KID=488-0
+5	lui	lui	PRON	_	_	6	nsubj	_	Begin=1293.018|KID=488-0
 6	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=488-1|PauseAfter=Yes
 7	eh	eh	INTJ	_	_	6	discourse:filler	_	KID=488-3|Prolonged=Yes
 8	che	che	SCONJ	_	_	11	mark	_	KID=488-4
@@ -4274,10 +4283,10 @@
 19	scritto	scrivere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	parataxis:parenth	_	KID=490-5
 20	in	in	ADP	_	_	21	case	_	KID=490-6
 21	cuneiforme	cuneiforme	NOUN	_	_	19	obl	_	KID=490-7
-22	okay	okay	INTJ	_	_	19	discourse:tag	_	Intonation=WeaklyRising|KID=490-8
+22	okay	ok	INTJ	_	_	19	discourse:tag	_	Intonation=WeaklyRising|KID=490-8
 23	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	24	det	_	KID=490-9
 24	monolito	monolito	NOUN	_	Gender=Masc|Number=Sing	19	nsubj	_	End=1302.35|Intonation=Falling|KID=490-10
-25	quindi	quindi	CCONJ	_	_	28	cc	_	Begin=1302.394|End=1302.756|KID=491-0
+25	quindi	quindi	ADV	_	_	28	advmod	_	Begin=1302.394|End=1302.756|KID=491-0
 26	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	Begin=1302.974|KID=492-0
 27	anche	anche	ADV	_	_	28	advmod	_	KID=492-1
 28	difficile	difficile	ADJ	_	Number=Sing	19	conj	_	KID=492-2
@@ -4293,7 +4302,7 @@
 # text = comunque gindibu l'arabo è andato a questa battaglia di qarqar nel nord della siria ha portato mille cammelli ed è stato sterminato dal potentissimo salmanassar terzo
 # text_conversationanalysis = comunque xxx l' arabo, | è andato a questa battaglia, | di xxx nel nord della siria | ha portato mille cammelli, | ed è stato st:erminato. dal | potentissimo xxx terzo.
 # speaker_id = TO017
-1	comunque	comunque	CCONJ	_	_	6	discourse	_	Begin=1306.043|KID=493-0
+1	comunque	comunque	ADV	_	_	6	discourse	_	Begin=1306.043|KID=493-0
 2	gindibu	Gindibu	X	_	_	6	nsubj	_	KID=493-1
 3	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	KID=493-2|SpaceAfter=No
 4	arabo	arabo	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	End=1307.7|Intonation=WeaklyRising|KID=493-3
@@ -4359,14 +4368,14 @@
 # text = comunque questo monolito è stato mh trovato eh eh a kurkh nel sud della turchia per questo si chiama monolito di kurkh
 # text_conversationanalysis = comunque, | questo monolito è stato mh trovato eh~ eh a (kurk) nel sud della turchia per questo si chiama monolito di (kurk)
 # speaker_id = TO017
-1	comunque	comunque	CCONJ	_	_	7	cc	_	Begin=1326.362|End=1327.206|Intonation=WeaklyRising|KID=501-0
+1	comunque	comunque	ADV	_	_	7	advmod	_	Begin=1326.362|End=1327.206|Intonation=WeaklyRising|KID=501-0
 2	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Begin=1328.118|KID=502-0
 3	monolito	monolito	NOUN	_	Gender=Masc|Number=Sing	7	nsubj:pass	_	KID=502-1
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	KID=502-2
 5	stato	essere	AUX	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	aux:pass	_	KID=502-3
 6	mh	mh	INTJ	_	_	7	discourse:filler	_	KID=502-4
 7	trovato	trovare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=502-5
-8	eh	eh	X	_	_	11	discourse:filler	_	ExtUPOS=INTJ|Interrupted=Yes|KID=502-6
+8	eh	eh	INTJ	_	_	11	discourse:filler	_	ExtUPOS=INTJ|Interrupted=Yes|KID=502-6
 9	eh	eh	INTJ	_	_	11	discourse:filler	_	KID=502-7
 10	a	a	ADP	_	_	11	case	_	KID=502-8
 11	kurkh	Kurkh	NOUN	_	_	7	obl	_	KID=502-9
@@ -4426,7 +4435,7 @@
 # text_conversationanalysis = e:::h~ da~ i (allora) | da un punto strettamente linguistico questo non ci dice niente | nel senso che | c' è un tipo che qualcuno chiamava l' arabo.
 # speaker_id = TO017
 1	eh	eh	INTJ	_	_	13	discourse:filler	_	Begin=1345.693|KID=508-0|Prolonged=Yes
-2	da	da	X	_	_	13	dep	_	ExtUPOS=ADP|Interrupted=Yes|KID=508-1
+2	da	da	ADP	_	_	13	dep	_	ExtUPOS=ADP|Interrupted=Yes|KID=508-1
 3	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	dep	_	KID=508-2
 4	allora	allora	ADV	_	_	13	advmod	_	End=1346.899|KID=508-3
 5	da	da	ADP	_	_	7	case	_	Begin=1347.256|KID=509-0
@@ -4458,7 +4467,7 @@
 # text = però voi potete anche chiamare me simone il napoletano okay per un milione di ragioni che vi vengono in mente e poi io vengo da torino
 # text_conversationanalysis = però poi potete anche chiamare me simone il napolet:ano | okay, | per | un <m:ilione> di ragioni che vi vengono in mente e poi io vengo da torino
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	5	cc	_	Begin=1353.333|KID=512-0
+1	però	però	ADV	_	_	5	advmod	_	Begin=1353.333|KID=512-0
 2	voi	voi	PRON	_	Number=Plur|Person=2|PronType=Prs	5	nsubj	_	KID=512-1
 3	potete	potere	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	aux	_	KID=512-2
 4	anche	anche	ADV	_	_	5	advmod	_	KID=512-3
@@ -4467,7 +4476,7 @@
 7	simone	Simone	PROPN	_	_	5	xcomp	_	KID=512-6
 8	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	KID=512-7
 9	napoletano	napoletano	ADJ	_	Gender=Masc|Number=Sing	7	appos	_	End=1355.818|KID=512-8|Prolonged=Yes
-10	okay	okay	INTJ	_	_	5	discourse:tag	_	Begin=1355.962|End=1356.512|Intonation=WeaklyRising|KID=513-0
+10	okay	ok	INTJ	_	_	5	discourse:tag	_	Begin=1355.962|End=1356.512|Intonation=WeaklyRising|KID=513-0
 11	per	per	ADP	_	_	13	case	_	Begin=1356.762|End=1357.056|KID=514-0
 12	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	Begin=1357.262|KID=515-0
 13	milione	milione	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	KID=515-1|PaceSlow=Yes|Prolonged=Yes
@@ -4519,17 +4528,17 @@
 28	napoletano	napoletano	ADJ	_	Gender=Masc|Number=Sing	26	appos	_	Intonation=Falling|KID=518-8
 29	e	e	CCONJ	_	_	31	cc	_	KID=518-9
 30	invece	invece	ADV	_	_	31	advmod	_	KID=518-10
-31	no	no	INTJ	_	_	21	conj	_	End=1368.588|Intonation=Falling|KID=518-11
+31	no	no	ADV	_	PronType=Neg	21	conj	_	End=1368.588|Intonation=Falling|KID=518-11
 
 # sent_id = TOD1005bis_519_520a
 # text = okay comunque non parla~ quindi noi non sappiamo nulla della lingua che parlasse questo gindibu quindi questo non è particolamente utile
 # text_conversationanalysis = okay, comunque non parla~ quindi noi non sappiamo nu:lla della lingua (.) che parlasse (.) questo xxx | quindi questo non è particolamente utile.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	4	discourse	_	Begin=1369.087|Intonation=WeaklyRising|KID=519-0
-2	comunque	comunque	CCONJ	_	_	4	cc	_	KID=519-1
+1	okay	ok	INTJ	_	_	4	discourse	_	Begin=1369.087|Intonation=WeaklyRising|KID=519-0
+2	comunque	comunque	ADV	_	_	4	advmod	_	KID=519-1
 3	non	non	ADV	_	PronType=Neg	4	advmod	_	KID=519-2
-4	parla~	parla~	X	_	_	0	root	_	Interrupted=Yes|KID=519-3
-5	quindi	quindi	CCONJ	_	_	8	cc	_	KID=519-4
+4	parla~	x	X	_	_	0	root	_	Interrupted=Yes|KID=519-3
+5	quindi	quindi	ADV	_	_	8	advmod	_	KID=519-4
 6	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	8	nsubj	_	KID=519-5
 7	non	non	ADV	_	PronType=Neg	8	advmod	_	KID=519-6
 8	sappiamo	sapere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	parataxis:restart	_	KID=519-7
@@ -4542,7 +4551,7 @@
 14	parlasse	parlare	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	12	acl:relcl	_	KID=519-13|PauseAfter=Yes
 15	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	16	det	_	KID=519-15
 16	gindibu	Gindibu	PROPN	_	_	14	nsubj	_	End=1373.985|KID=519-16
-17	quindi	quindi	CCONJ	_	_	22	cc	_	Begin=1374.03|KID=520-0
+17	quindi	quindi	ADV	_	_	22	advmod	_	Begin=1374.03|KID=520-0
 18	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	22	nsubj	_	KID=520-1
 19	non	non	ADV	_	PronType=Neg	22	advmod	_	KID=520-2
 20	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	KID=520-3
@@ -4614,7 +4623,7 @@
 25	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	KID=527-1
 26	carbonio	carbonio	NOUN	_	Gender=Masc|Number=Sing	23	obl	_	KID=527-2
 27	quattordici	quattordici	NUM	_	NumType=Card	26	compound	_	End=1394.426|KID=527-3
-28	okay	okay	INTJ	_	_	23	discourse:tag	_	Begin=1394.462|Intonation=WeaklyRising|KID=528-0
+28	okay	ok	INTJ	_	_	23	discourse:tag	_	Begin=1394.462|Intonation=WeaklyRising|KID=528-0
 
 # sent_id = TOD1005bis_528b_529
 # text = se voi avete dei resti umani se avete una mummia il piede di qualcuno potete grattugiarne un pezzettino fare il test del carbonio quattordici e vi dice quanto è vecchio
@@ -4684,7 +4693,7 @@
 # text = comunque gli scienziati fanno queste cose
 # text_conversationanalysis = comunque gli scienziati fanno queste cose
 # speaker_id = TO017
-1	comunque	comunque	CCONJ	_	_	4	cc	_	Begin=1408.235|KID=531-0
+1	comunque	comunque	ADV	_	_	4	advmod	_	Begin=1408.235|KID=531-0
 2	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	KID=531-1
 3	scienziati	scienziato	NOUN	_	Gender=Masc|Number=Plur	4	nsubj	_	KID=531-2
 4	fanno	fare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=531-3
@@ -4721,7 +4730,7 @@
 # text = quindi o qualcuno è stato abbastanza gentile da scrivere la data su su quel pezzo di pietra oppure non potete sapere quando è stato scritto
 # text_conversationanalysis = quindi | o qualcuno è stato abbastanza gentile da scrivere la data | su | su quel pezzo di pietra oppure non potete sapere quando è stato scritto
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	7	cc	_	Begin=1415.206|End=1415.529|KID=533-0
+1	quindi	quindi	ADV	_	_	7	advmod	_	Begin=1415.206|End=1415.529|KID=533-0
 2	o	o	CCONJ	_	_	7	cc	_	Begin=1415.756|KID=534-0
 3	qualcuno	qualcuno	PRON	_	Gender=Masc|Number=Sing|PronType=Ind	7	nsubj	_	KID=534-1
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	KID=534-2
@@ -4790,7 +4799,7 @@
 # text_conversationanalysis = e: | >comunque: circa:< | >sedicimila<? °ho fatto° il conto giusto? sì. | sedici. (.) eh scusate milleseicento | eh (.) eh anche molto molto mo:lto prima | e::h | della | u~ un migliaio di anni prima dell' iscrizione di xxx (.) quella che mi avete citato voi come prima attestazione, | della lingua araba. quindi | (da) passato, | remoto.
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	14	cc	_	Begin=1442.593|End=1442.884|KID=547-0|Prolonged=Yes
-2	comunque	comunque	CCONJ	_	_	14	cc	_	Begin=1443.218|KID=548-0|PaceFast=Yes|Prolonged=Yes
+2	comunque	comunque	ADV	_	_	14	advmod	_	Begin=1443.218|KID=548-0|PaceFast=Yes|Prolonged=Yes
 3	circa	circa	ADV	_	_	4	advmod	_	End=1445.212|KID=548-1|PaceFast=Yes|Prolonged=Yes
 4	sedicimila	sedicimila	NUM	_	NumType=Card	14	reparandum	_	Begin=1445.587|Intonation=Rising|KID=549-0|PaceFast=Yes
 5	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	KID=549-1|Volume=low
@@ -4814,7 +4823,7 @@
 23-24	della	_	_	_	_	_	_	_	Begin=1454.187|End=1454.843|KID=553-0
 23	di	di	ADP	_	_	24	case	_	KID=553-0a
 24	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	nmod	_	KID=553-0b
-25	un	un	X	_	_	26	reparandum	_	Begin=1455.006|ExtUPOS=DET|Interrupted=Yes|KID=554-1
+25	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	reparandum	_	Begin=1455.006|ExtUPOS=DET|Interrupted=Yes|KID=554-1
 26	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	KID=554-20
 27	migliaio	migliaio	NOUN	_	Gender=Masc|Number=Sing	21	conj:reform	_	KID=554-2
 28	di	di	ADP	_	_	29	case	_	KID=554-3
@@ -4840,7 +4849,7 @@
 46	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	_	KID=555-0b
 47	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	44	nmod	_	KID=555-1
 48	araba	arabo	ADJ	_	Gender=Fem|Number=Sing	47	amod	_	Intonation=Falling|KID=555-2
-49	quindi	quindi	CCONJ	_	_	51	cc	_	End=1461.782|KID=555-3
+49	quindi	quindi	ADV	_	_	51	advmod	_	End=1461.782|KID=555-3
 50	da	da	ADP	_	_	51	case	_	Begin=1463.064|KID=556-0
 51	passato	passato	NOUN	_	Gender=Masc|Number=Sing	14	conj	_	End=1464.123|Intonation=WeaklyRising|KID=556-1
 52	remoto	remoto	ADJ	_	Gender=Masc|Number=Sing	51	amod	_	Begin=1464.32|End=1464.902|Intonation=Falling|KID=557-0
@@ -4849,7 +4858,7 @@
 # text = il il documento dopo che abbiamo nella storia sono gli annali di un altro assiro con un nome impronunciabile che è tiglath-pileser terzo anche qua dove lui se la canta se la suona dice come sono bravo è venu~ son venuti un sacco di sovrani stranieri a portarmi doni offerte perché io sono bellissimo e grande conquistatore
 # text_conversationanalysis = i~ il documento dopo che abbiamo nella storia sono gli annali di un altro ass:iro con un nome impronunciabile che è xxx terzo, | anche qua dove lui se la canta se la suona dice come sono bravo | è venu~ son venuti un sacco di sovrani stranieri a portarmi <doni offerte> perché io sono bellissimo | e grande conquistatore
 # speaker_id = TO017
-1	il	il	X	_	_	2	reparandum	_	Begin=1466.458|ExtUPOS=DET|Interrupted=Yes|KID=558-1
+1	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	reparandum	_	Begin=1466.458|ExtUPOS=DET|Interrupted=Yes|KID=558-1
 2	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	KID=558-23
 3	documento	documento	NOUN	_	Gender=Masc|Number=Sing	12	nsubj	_	KID=558-2
 4	dopo	dopo	ADV	_	_	3	advmod	_	KID=558-3
@@ -4877,11 +4886,11 @@
 25	anche	anche	ADV	_	_	31	advmod	_	Begin=1474.315|KID=559-0
 26	qua	qua	ADV	_	_	31	advmod	_	KID=559-1
 27	dove	dove	ADV	_	_	31	advmod	_	KID=559-2
-28	lui	egli	PRON	_	_	31	nsubj	_	KID=559-3
-29	se	se	PRON	_	Clitic=Yes|Person=3|PronType=Prs	31	expl:impers	_	KID=559-4
+28	lui	lui	PRON	_	_	31	nsubj	_	KID=559-3
+29	se	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	31	expl:impers	_	KID=559-4
 30	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	31	obj	_	KID=559-5
 31	canta	cantare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	KID=559-6
-32	se	se	PRON	_	Clitic=Yes|Person=3|PronType=Prs	34	expl:impers	_	KID=559-7
+32	se	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	34	expl:impers	_	KID=559-7
 33	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	34	obj	_	KID=559-8
 34	suona	suonare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	conj	_	KID=559-9
 35	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	conj	_	KID=559-10
@@ -4889,7 +4898,7 @@
 37	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	38	cop	_	KID=559-12
 38	bravo	bravo	ADJ	_	Gender=Masc|Number=Sing	35	ccomp	_	End=1478.205|KID=559-13|Reported=Yes
 39	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	cop	_	Begin=1478.443|KID=560-0
-40	venu~	venu~	X	_	_	42	reparandum	_	Interrupted=Yes|KID=560-1
+40	venu~	x	X	_	_	42	reparandum	_	Interrupted=Yes|KID=560-1
 41	son	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	42	aux	_	KID=560-2
 42	venuti	venire	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	38	conj	_	KID=560-3
 43	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	44	det	_	KID=560-4
@@ -4918,7 +4927,7 @@
 1	e	e	CCONJ	_	_	6	cc	_	Begin=1486.018|KID=562-0
 2	a	a	ADP	_	_	5	case	_	KID=562-1
 3	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=562-2
-4	certo	certo	DET	_	_	5	amod	_	KID=562-3
+4	certo	certo	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	KID=562-3
 5	punto	punto	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	KID=562-4
 6	arriva	arrivare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=562-5
 7	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=562-6
@@ -4975,7 +4984,7 @@
 27	tutto	tutto	PRON	_	Gender=Masc|Number=Sing|PronType=Ind	24	obl	_	KID=569-3
 28	sicuri	sicuro	ADJ	_	Gender=Masc|Number=Plur	24	obj	_	KID=569-4|PauseAfter=Yes
 29	ma	ma	CCONJ	_	_	34	cc	_	End=1505.731|KID=569-6|Prolonged=Yes
-30	comunque	comunque	CCONJ	_	_	34	discourse	_	Begin=1505.946|KID=570-0
+30	comunque	comunque	ADV	_	_	34	discourse	_	Begin=1505.946|KID=570-0
 31	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	KID=570-1
 32	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	34	det	_	KID=570-2|SpaceAfter=No
 33	ottavo	ottavo	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	34	amod	_	KID=570-3
@@ -4989,7 +4998,7 @@
 40	secolo	secolo	NOUN	_	_	36	nmod	_	KID=571-4
 41	avanti	avanti	ADV	_	_	42	advmod	_	KID=571-5
 42	cristo	Cristo	PROPN	_	_	40	nmod	_	KID=571-6
-43	quindi	quindi	CCONJ	_	_	45	cc	_	KID=571-7
+43	quindi	quindi	ADV	_	_	45	advmod	_	KID=571-7
 44	stiamo	essere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	45	aux	_	KID=571-8
 45	parlando	parlare	VERB	_	VerbForm=Ger	34	conj	_	KID=571-9
 46	sempre	sempre	ADV	_	_	45	advmod	_	KID=571-10|PaceFast=Yes
@@ -4999,7 +5008,7 @@
 50	di	di	ADP	_	_	51	case	_	KID=571-14
 51	tempo	tempo	NOUN	_	Gender=Masc|Number=Sing	49	nmod	_	KID=571-15
 52	fa	fa	ADV	_	_	51	advmod	_	End=1512.756|Intonation=Falling|KID=571-16
-53	quest~	quest~	X	_	_	54	reparandum	_	Begin=1513.691|Interrupted=Yes|KID=572-0
+53	quest~	x	X	_	_	54	reparandum	_	Begin=1513.691|Interrupted=Yes|KID=572-0
 54	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	55	det	_	KID=572-1
 55	tipo	tipo	NOUN	_	Gender=Masc|Number=Sing	57	nsubj	_	KID=572-2
 56	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	57	aux	_	KID=572-3
@@ -5017,7 +5026,7 @@
 68	e	e	CCONJ	_	_	70	cc	_	Begin=1519.724|End=1520.073|KID=574-0
 69	giovani	giovane	ADJ	_	Number=Plur	70	amod	_	Begin=1520.724|KID=575-0|PaceSlow=Yes|Prolonged=Yes
 70	cammelli	cammello	NOUN	_	Gender=Masc|Number=Plur	67	conj	_	End=1522.149|KID=575-1|PaceSlow=Yes
-71	okay	okay	INTJ	_	_	66	discourse:tag	_	Begin=1522.343|End=1522.957|Intonation=WeaklyRising|KID=576-0
+71	okay	ok	INTJ	_	_	66	discourse:tag	_	Begin=1522.343|End=1522.957|Intonation=WeaklyRising|KID=576-0
 
 # sent_id = TOD1005bis_577_578_579_580_581
 # text = ora nāqat e bakr sono due parole che avete ancora oggi in arabo okay
@@ -5036,7 +5045,7 @@
 11	oggi	oggi	ADV	_	_	9	advmod	_	KID=580-6
 12	in	in	ADP	_	_	13	case	_	KID=580-7
 13	arabo	arabo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	End=1527.849|KID=580-8
-14	okay	okay	INTJ	_	_	7	discourse:tag	_	Begin=1527.9|End=1528.267|Intonation=WeaklyRising|KID=581-0
+14	okay	ok	INTJ	_	_	7	discourse:tag	_	Begin=1527.9|End=1528.267|Intonation=WeaklyRising|KID=581-0
 
 # sent_id = TOD1005bis_582_583_584_585_586
 # text = nāqat cammello femmina bakr vitello di cammello giovane cammello okay
@@ -5051,13 +5060,13 @@
 7	cammello	cammello	NOUN	_	Gender=Masc|Number=Sing	5	nmod	_	KID=585-2
 8	giovane	giovane	ADJ	_	Number=Sing	9	amod	_	KID=585-3
 9	cammello	cammello	NOUN	_	Gender=Masc|Number=Sing	5	conj:reform	_	End=1532.949|Intonation=Falling|KID=585-4
-10	okay	okay	INTJ	_	_	1	discourse:tag	_	Begin=1533.115|End=1533.528|Intonation=WeaklyRising|KID=586-0
+10	okay	ok	INTJ	_	_	1	discourse:tag	_	Begin=1533.115|End=1533.528|Intonation=WeaklyRising|KID=586-0
 
 # sent_id = TOD1005bis_587_588
 # text = quindi è di nuovo è scritto in cuneiforme quindi ci so~ i~ il cuneiforme non era proprio stato pensato per scrivere l'arabo
 # text_conversationanalysis = quindi è di nuovo (.) iscritto in cuneiforme. | quindi ci so~ i~ il cuneiforme non era (proprio) stato pensato per scrivere l' arabo.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	6	cc	_	Begin=1534.162|KID=587-0
+1	quindi	quindi	ADV	_	_	6	advmod	_	Begin=1534.162|KID=587-0
 2	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	reparandum	_	KID=587-1
 3	di	di	ADP	_	_	4	case	_	KID=587-2
 4	nuovo	nuovo	ADJ	_	_	6	obl	_	KID=587-3|PauseAfter=Yes
@@ -5065,10 +5074,10 @@
 6	scritto	scrivere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=587-5
 7	in	in	ADP	_	_	8	case	_	KID=587-6
 8	cuneiforme	cuneiforme	NOUN	_	_	6	obl	_	End=1536.012|Intonation=Falling|KID=587-7
-9	quindi	quindi	CCONJ	_	_	11	cc	_	Begin=1536.655|KID=588-0
+9	quindi	quindi	ADV	_	_	11	advmod	_	Begin=1536.655|KID=588-0
 10	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	11	expl	_	KID=588-1
-11	so~	so~	X	_	_	6	conj	_	Interrupted=Yes|KID=588-2
-12	i~	i~	X	_	_	11	dep	_	Interrupted=Yes|KID=588-3
+11	so~	x	X	_	_	6	conj	_	Interrupted=Yes|KID=588-2
+12	i~	x	X	_	_	11	dep	_	Interrupted=Yes|KID=588-3
 13	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	KID=588-4
 14	cuneiforme	cuneiforme	NOUN	_	_	19	nsubj:pass	_	KID=588-5
 15	non	non	ADV	_	PronType=Neg	19	advmod	_	KID=588-6
@@ -5153,7 +5162,7 @@
 31	quello	quello	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	25	nmod	_	KID=597-1
 32	che	che	PRON	_	PronType=Rel	33	obj	_	KID=597-2
 33	pensavamo	pensare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	31	acl:relcl	_	End=1569.862|Intonation=Falling|KID=597-3
-34	okay	okay	INTJ	_	_	13	discourse:tag	_	Begin=1570.331|End=1570.893|Intonation=WeaklyRising|KID=598-0
+34	okay	ok	INTJ	_	_	13	discourse:tag	_	Begin=1570.331|End=1570.893|Intonation=WeaklyRising|KID=598-0
 
 # sent_id = TOD1005bis_599_600_601_602a
 # text = eh ovviamente questo è molto poco è talmente poco che è praticamente nulla mh
@@ -5203,7 +5212,7 @@
 23	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	24	aux	_	KID=604-3
 24	interpretare	interpretare	VERB	_	VerbForm=Inf	20	acl:relcl	_	KID=604-4
 25	ma	ma	CCONJ	_	_	28	cc	_	KID=604-5
-26	comunque	comunque	CCONJ	_	_	28	advmod	_	KID=604-6
+26	comunque	comunque	ADV	_	_	28	advmod	_	KID=604-6
 27	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	28	expl	_	KID=604-7
 28	sono	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	conj	_	KID=604-8
 29	dei	del	DET	_	Gender=Masc|Number=Plur|PronType=Ind	31	reparandum	_	End=1587.741|KID=604-9|Prolonged=Yes
@@ -5225,7 +5234,7 @@
 # text_conversationanalysis = e:::h quindi | dobbiamo trovare più materiale.
 # speaker_id = TO017
 1	eh	eh	INTJ	_	_	4	discourse	_	Begin=1595.831|KID=609-0|Prolonged=Yes
-2	quindi	quindi	CCONJ	_	_	4	cc	_	End=1596.75|KID=609-1
+2	quindi	quindi	ADV	_	_	4	advmod	_	End=1596.75|KID=609-1
 3	dobbiamo	dovere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	Begin=1597.061|KID=610-0
 4	trovare	trovare	VERB	_	VerbForm=Inf	0	root	_	KID=610-1
 5	più	più	ADV	_	_	6	advmod	_	KID=610-2
@@ -5272,7 +5281,7 @@
 19	a	a	ADP	_	_	21	case	_	KID=617-0a
 20	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	KID=617-0b
 21	epoca	epoca	NOUN	_	Gender=Fem|Number=Sing	18	obl	_	Intonation=Falling|KID=617-1
-22	okay	okay	INTJ	_	_	4	discourse:tag	_	Intonation=WeaklyRising|KID=617-2
+22	okay	ok	INTJ	_	_	4	discourse:tag	_	Intonation=WeaklyRising|KID=617-2
 
 # sent_id = TOD1005bis_617b_618_619_620_621_622
 # text = cosa possiamo trovare di scritto che provenga dall'area diciamo penisola eh mesopotamia levante eh mh nella prima metà del primo millennio avanti cristo
@@ -5359,7 +5368,7 @@
 22	xxx	x	X	_	_	23	dep	_	Begin=1642.628|End=1643.578|KID=630-0|Unintelligible=Yes
 23	stati	stato	NOUN	_	Gender=Masc|Number=Plur	18	conj:reform	_	Begin=1643.974|KID=631-0|PaceFast=Yes
 24	moderni	moderno	ADJ	_	Gender=Masc|Number=Plur	23	amod	_	End=1644.564|KID=631-1|PaceFast=Yes
-25	okay	okay	INTJ	_	_	18	discourse	_	Begin=1645.431|End=1645.65|KID=632-0
+25	okay	ok	INTJ	_	_	18	discourse	_	Begin=1645.431|End=1645.65|KID=632-0
 
 # sent_id = TOD1005bis_633
 # text = serve che io faccia queste precisazioni
@@ -5385,7 +5394,7 @@
 5	di	di	ADP	_	_	7	case	_	KID=634-3a
 6	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=634-3b
 7	penisola	penisola	NOUN	_	Gender=Fem|Number=Sing	4	nmod	_	KID=634-5
-8	araba	araba	ADJ	_	_	7	amod	_	KID=634-6
+8	araba	arabo	ADJ	_	_	7	amod	_	KID=634-6
 9	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	10	expl	_	KID=634-7|SpaceAfter=No
 10	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=634-8
 11-12	dei	_	_	_	_	_	_	_	KID=634-9
@@ -5441,7 +5450,7 @@
 23	testamento	Testamento	PROPN	_	_	18	obl	_	KID=639-2
 24	etcetera	etcetera	ADV	_	_	23	advmod	_	KID=639-3
 25	etcetera	etcetera	ADV	_	_	24	conj	_	End=1666.305|Intonation=WeaklyRising|KID=639-4
-26	okay	okay	INTJ	_	_	18	discourse	_	Begin=1666.472|End=1666.931|Intonation=WeaklyRising|KID=640-0
+26	okay	ok	INTJ	_	_	18	discourse	_	Begin=1666.472|End=1666.931|Intonation=WeaklyRising|KID=640-0
 
 # sent_id = TOD1005bis_641_642_643_644
 # text = erano regno sabeo il regno di saba il regno mineo il regno adramutico e il regno catabanico
@@ -5488,12 +5497,12 @@
 16	erano	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	17	aux	_	KID=651-1
 17	inventati	inventare	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	14	parataxis:restart	_	KID=651-2
 18	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	KID=651-3
-19	loro	loro	DET	_	Poss=Yes|PronType=Prs	20	det:poss	_	KID=651-4
+19	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	20	amod	_	KID=651-4
 20	alfabeto	alfabeto	NOUN	_	Gender=Masc|Number=Sing	17	obj	_	End=1681.38|KID=651-5
 21	per	per	ADP	_	_	22	mark	_	Begin=1681.941|KID=652-0
 22	scrivere	scrivere	VERB	_	VerbForm=Inf	17	advcl	_	KID=652-1
 23	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	_	KID=652-2
-24	loro	loro	DET	_	Poss=Yes|PronType=Prs	25	det:poss	_	KID=652-3
+24	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	25	amod	_	KID=652-3
 25	lingue	lingua	NOUN	_	Gender=Fem|Number=Plur	22	obj	_	End=1683.218|KID=652-4
 
 # sent_id = TOD1005bis_653_654_655_656_657_658_659_660_661_662_663_664_665_666
@@ -5516,7 +5525,7 @@
 14	ancient	ancient	ADJ	_	_	16	amod	_	Begin=1692.749|End=1693.214|KID=659-0
 15	south	south	ADJ	_	_	16	amod	_	Begin=1693.442|End=1693.964|KID=660-0
 16	arabian	arabian	ADJ	_	_	13	appos	_	Begin=1694.465|End=1695.001|KID=661-0
-17	okay	okay	INTJ	_	_	10	discourse	_	Begin=1695.308|End=1695.614|Intonation=WeaklyRising|KID=662-0
+17	okay	ok	INTJ	_	_	10	discourse	_	Begin=1695.308|End=1695.614|Intonation=WeaklyRising|KID=662-0
 18	sud	sud	ADJ	_	_	19	amod	_	Begin=1695.846|End=1696.105|KID=663-0
 19	arabico	arabico	NOUN	_	_	13	appos	_	Begin=1696.295|End=1696.872|Intonation=WeaklyRising|KID=664-0
 20	antico	antico	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	Begin=1697.353|End=1697.903|Intonation=WeaklyRising|KID=665-0
@@ -5534,7 +5543,7 @@
 4-5	nel	_	_	_	_	_	_	_	Begin=1702.936|KID=668-0
 4	in	in	ADP	_	_	7	case	_	KID=668-0a
 5	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	KID=668-0b
-6	loro	loro	DET	_	Poss=Yes|PronType=Prs	7	det:poss	_	KID=668-1
+6	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	7	amod	_	KID=668-1
 7	alfabeto	alfabeto	NOUN	_	Gender=Masc|Number=Sing	3	obl	_	KID=668-2
 8	che	che	SCONJ	_	_	9	nsubj	_	KID=668-3
 9	era	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	acl:relcl	_	KID=668-4
@@ -5570,13 +5579,13 @@
 3	loro	loro	PRON	_	Number=Plur|Person=3|PronType=Prs	4	nsubj	_	KID=673-2
 4	scrivevano	scrivere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=673-3
 5	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=673-4
-6	loro	loro	DET	_	Poss=Yes|PronType=Prs	7	det:poss	_	KID=673-5
+6	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	7	amod	_	KID=673-5
 7	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	KID=673-6
 8	che	che	PRON	_	PronType=Rel	11	nsubj	_	KID=673-7
 9	non	non	ADV	_	PronType=Neg	11	advmod	_	KID=673-8
 10	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	11	expl	_	KID=673-9|SpaceAfter=No
 11	entrava	entrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	acl:relcl	_	KID=673-10
-12	nie~	nie~	X	_	_	11	obj	_	ExtLemma=niente|ExtUPOS=NOUN|Interrupted=Yes|KID=673-11
+12	nie~	x	X	_	_	11	obj	_	ExtLemma=niente|ExtUPOS=NOUN|Interrupted=Yes|KID=673-11
 13	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	cop	_	KID=673-12
 14	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	KID=673-13
 15	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	11	conj	_	KID=673-14
@@ -5622,7 +5631,7 @@
 3	romani	romano	NOUN	_	Gender=Masc|Number=Plur	4	nsubj	_	KID=680-5
 4	arrivano	arrivare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	38	advcl	_	End=1728.735|KID=680-6|Prolonged=Yes
 5	settecento	settecento	NUM	_	NumType=Card	8	nummod	_	Begin=1730.127|KID=681-0
-6	se~	se~	X	_	_	7	reparandum	_	Interrupted=Yes|KID=681-1
+6	se~	x	X	_	_	7	reparandum	_	Interrupted=Yes|KID=681-1
 7	ottocento	ottocento	NUM	_	NumType=Card	5	conj:reform	_	KID=681-2
 8	anni	anno	NOUN	_	Gender=Masc|Number=Plur	4	obl	_	KID=681-3
 9	dopo	dopo	ADV	_	_	8	advmod	_	End=1732.527|KID=681-4|Prolonged=Yes
@@ -5644,9 +5653,9 @@
 25	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	Begin=1737.179|KID=683-0
 26	eh	eh	INTJ	_	_	29	discourse	_	KID=683-1|Prolonged=Yes
 27	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	KID=683-2
-28	medio	Medio	ADJ	_	_	29	amod	_	KID=683-3
+28	medio	medio	ADJ	_	_	29	amod	_	KID=683-3
 29	oriente	Oriente	PROPN	_	_	23	acl:relcl	_	End=1739.09|KID=683-4
-30	quel~	quel~	X	_	_	31	reparandum	_	Begin=1739.664|ExtUPOS=PRON|Interrupted=Yes|KID=684-0
+30	quel~	x	X	_	_	31	reparandum	_	Begin=1739.664|ExtUPOS=PRON|Interrupted=Yes|KID=684-0
 31	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	KID=684-1
 32	parte	parte	NOUN	_	Gender=Fem|Number=Sing	38	dislocated	_	KID=684-2
 33	sud	sud	NOUN	_	_	32	nmod	_	KID=684-3|Prolonged=Yes
@@ -5798,7 +5807,7 @@
 17	albero	albero	NOUN	_	Gender=Masc|Number=Sing	12	conj:reform	_	KID=701-9
 18	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	19	det	_	KID=701-10|SpaceAfter=No
 19	olibano	olibano	NOUN	_	_	17	nmod	_	End=1787.682|Intonation=Falling|KID=701-11
-20	okay	okay	NOUN	_	_	17	discourse:tag	_	Begin=1787.749|Intonation=WeaklyRising|KID=702-0
+20	okay	ok	INTJ	_	_	17	discourse:tag	_	Begin=1787.749|Intonation=WeaklyRising|KID=702-0
 21	che	che	PRON	_	PronType=Rel	23	nsubj	_	KID=702-1
 22	cresce	crescere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	reparandum	_	End=1788.813|KID=702-2
 23	cresce	crescere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	Begin=1789.4|KID=703-0
@@ -5836,7 +5845,7 @@
 # text = quindi ancora adesso costa un po' ma non quanto costava all'epoca
 # text_conversationanalysis = quindi ancora adesso costa un po' | ma non | quanto costava | all' epoca.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=1802.552|KID=707-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1802.552|KID=707-0
 2	ancora	ancora	ADV	_	_	3	advmod	_	KID=707-1
 3	adesso	adesso	ADV	_	_	4	advmod	_	KID=707-2
 4	costa	costare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=707-3
@@ -5871,7 +5880,7 @@
 13	yemen	Yemen	PROPN	_	_	11	nmod	_	KID=712-6
 14	e	e	CCONJ	_	_	15	cc	_	KID=712-7
 15	oman	Oman	PROPN	_	_	13	conj	_	KID=712-8
-16	quindi	quindi	CCONJ	_	_	23	cc	_	KID=712-9
+16	quindi	quindi	ADV	_	_	23	advmod	_	KID=712-9
 17	loro	loro	PRON	_	Number=Plur|Person=3|PronType=Prs	23	nsubj	_	KID=712-10
 18	erano	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	20	cop	_	KID=712-11
 19	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	_	KID=712-12
@@ -5938,7 +5947,7 @@
 # speaker_id = TO017
 1	innanzitutto	innanzitutto	ADV	_	_	6	advmod	_	End=1831.476|KID=717-9
 2	perché	perché	ADV	_	_	6	mark	_	Begin=1832.535|KID=718-0
-3	si	si	X	_	_	6	reparandum	_	ExtUPOS=PRON|Interrupted=Yes|KID=718-1
+3	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	6	reparandum	_	ExtUPOS=PRON|Interrupted=Yes|KID=718-1
 4	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	6	nsubj	_	KID=718-2
 5	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	6	expl	_	KID=718-3
 6	chiama	chiamare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=718-4
@@ -5987,23 +5996,23 @@
 # text = il il bianco in in generale okay
 # text_conversationanalysis = i~ il bianco. in~ in generale. | okay,
 # speaker_id = TO017
-1	il	il	X	_	_	2	reparandum	_	Begin=1848.807|ExtUPOS=DET|Interrupted=Yes|KID=725-1
+1	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	reparandum	_	Begin=1848.807|ExtUPOS=DET|Interrupted=Yes|KID=725-1
 2	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	KID=725-6
 3	bianco	bianco	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Intonation=Falling|KID=725-2
-4	in	in	X	_	_	5	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=725-3
+4	in	in	ADP	_	_	5	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=725-3
 5	in	in	ADP	_	_	6	case	_	KID=725-4
 6	generale	generale	ADJ	_	Number=Sing	3	obl	_	End=1850.744|Intonation=Falling|KID=725-5
-7	okay	okay	INTJ	_	_	3	discourse:tag	_	Begin=1850.856|End=1851.274|Intonation=WeaklyRising|KID=726-0
+7	okay	ok	INTJ	_	_	3	discourse:tag	_	Begin=1850.856|End=1851.274|Intonation=WeaklyRising|KID=726-0
 
 # sent_id = TOD1005bis_727_728_729_730
 # text = quindi c'è xxx quindi c'è il il xxx il latte lo yogurt il libano probabilmente si chiama lubnaan per via delle montagne la catena montuosa dell'antilibano che è sempre bianca di neve okay quindi sarebbe paese bianco in qualche modo
 # text_conversationanalysis = quindi c' è (xxx) quindi c' è::: i:::il il (xxx) il latte | lo yogurt in <libano> (.) <probabilme:nte> si chiama (xxx) | per via delle montagne la catena montuosa dell' antilibano che è sempre bianca di neve okay quindi sarebbe | paese bia:nco. in qualche modo:
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=1851.509|KID=727-0
+1	quindi	quindi	ADV	_	_	3	advmod	_	Begin=1851.509|KID=727-0
 2	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	KID=727-1|SpaceAfter=No
 3	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=727-2
 4	xxx	x	X	_	_	3	nsubj	_	KID=727-3|Unintelligible=Yes
-5	quindi	quindi	CCONJ	_	_	7	cc	_	KID=727-4
+5	quindi	quindi	ADV	_	_	7	advmod	_	KID=727-4
 6	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	7	expl	_	KID=727-5|SpaceAfter=No
 7	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	KID=727-6|Prolonged=Yes
 8	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	reparandum	_	KID=727-7|Prolonged=Yes
@@ -6038,8 +6047,8 @@
 35	bianca	bianco	ADJ	_	Gender=Fem|Number=Sing	27	acl:relcl	_	KID=729-12
 36	di	di	ADP	_	_	37	case	_	KID=729-13
 37	neve	neve	NOUN	_	Gender=Fem|Number=Sing	35	nmod	_	KID=729-14
-38	okay	okay	INTJ	_	_	35	discourse:tag	_	KID=729-15
-39	quindi	quindi	CCONJ	_	_	40	cc	_	KID=729-16
+38	okay	ok	INTJ	_	_	35	discourse:tag	_	KID=729-15
+39	quindi	quindi	ADV	_	_	40	advmod	_	KID=729-16
 40	sarebbe	essere	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	conj	_	End=1866.241|KID=729-17
 41	paese	paese	NOUN	_	Gender=Masc|Number=Sing	40	nsubj	_	Begin=1866.35|KID=730-0
 42	bianco	bianco	ADJ	_	Gender=Masc|Number=Sing	41	amod	_	Intonation=Falling|KID=730-1|Prolonged=Yes
@@ -6098,7 +6107,7 @@
 6	solito	solito	NOUN	_	Gender=Masc	8	obl	_	KID=736-1
 7	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	8	expl:pass	_	KID=736-2
 8	brucia	bruciare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	End=1879.562|Intonation=Falling|KID=736-3
-9	okay	okay	INTJ	_	_	8	discourse:tag	_	Begin=1879.768|End=1880.109|Intonation=WeaklyRising|KID=737-0
+9	okay	ok	INTJ	_	_	8	discourse:tag	_	Begin=1879.768|End=1880.109|Intonation=WeaklyRising|KID=737-0
 
 # sent_id = TOD1005bis_738_739_740_741_742a
 # text = lo potete lo potete lo mettete in un piccolo braciere se ancora adesso se voi andate in oman in yemen se arrivate a casa di qualcuno vi bruciano quest'incenso in un braciere che fa un fumo incredibile e molto aromatico
@@ -6180,7 +6189,7 @@
 16	proprietà	proprietà	NOUN	_	Gender=Fem	14	nmod	_	End=1899.137|KID=744-13|Prolonged=Yes
 17	antinfiammatoria	antinfiammatorio	ADJ	_	_	16	amod	_	Begin=1899.814|KID=745-0
 18	e	e	CCONJ	_	_	20	cc	_	KID=745-1
-19	quindi	quindi	CCONJ	_	_	20	cc	_	KID=745-2
+19	quindi	quindi	ADV	_	_	20	advmod	_	KID=745-2
 20	dicono	dire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	KID=745-3
 21	che	che	SCONJ	_	_	22	mark	_	KID=745-4
 22	vada	andare	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	ccomp	_	KID=745-5
@@ -6220,7 +6229,7 @@
 19	potete	potere	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	20	aux	_	Begin=1909.8|KID=748-0
 20-21	farlo	_	_	_	_	_	_	_	KID=748-1
 20	far	fare	VERB	_	VerbForm=Inf	17	parataxis:parenth	_	KID=748-1a
-21	lo	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	obj	_	KID=748-1b
+21	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	KID=748-1b
 22	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	25	nsubj	_	KID=748-2
 23	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	25	obj	_	KID=748-3|SpaceAfter=No
 24	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	25	aux	_	KID=748-4
@@ -6235,7 +6244,7 @@
 33	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	34	det	_	KID=749-5
 34	chewing	chewing	NOUN	_	_	31	obl	_	KID=749-6
 35	gum	gum	NOUN	_	_	34	compound	_	End=1914.046|KID=749-7
-36	okay	okay	INTJ	_	_	31	discourse:tag	_	Begin=1914.063|End=1914.54|Intonation=WeaklyRising|KID=750-0
+36	okay	ok	INTJ	_	_	31	discourse:tag	_	Begin=1914.063|End=1914.54|Intonation=WeaklyRising|KID=750-0
 
 # sent_id = TOD1005bis_751_752
 # text = all'inizio si attacca molto ai denti ma poi passa questa cosa
@@ -6288,13 +6297,13 @@
 # text_conversationanalysis = um. | >okay<.
 # speaker_id = TO017
 1	um	um	INTJ	_	_	0	root	_	Begin=1924.682|End=1924.859|Intonation=Falling|KID=755-0
-2	okay	okay	INTJ	_	_	1	conj	_	Begin=1925.068|End=1925.359|Intonation=Falling|KID=756-0|PaceFast=Yes
+2	okay	ok	INTJ	_	_	1	conj	_	Begin=1925.068|End=1925.359|Intonation=Falling|KID=756-0|PaceFast=Yes
 
 # sent_id = TOD1005bis_757_758
 # text = okay bene parentesi così
 # text_conversationanalysis = okay. bene. | parentesi::: così.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=1926.622|Intonation=Falling|KID=757-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=1926.622|Intonation=Falling|KID=757-0
 2	bene	bene	ADV	_	_	1	conj	_	End=1927.486|Intonation=Falling|KID=757-1
 3	parentesi	parentendere	NOUN	_	_	1	conj	_	Begin=1927.742|KID=758-0|Prolonged=Yes
 4	così	così	ADV	_	_	3	advmod	_	End=1929.623|Intonation=Falling|KID=758-1
@@ -6304,7 +6313,7 @@
 # text_conversationanalysis = e:::h | quindi c' erano questi qua ricco:ni con tutto il loro ince:nso che lo smerc:iavano, | eh,
 # speaker_id = TO017
 1	eh	eh	INTJ	_	_	4	discourse:filler	_	Begin=1930.986|End=1931.621|KID=759-0|Prolonged=Yes
-2	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=1932.342|KID=760-0
+2	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1932.342|KID=760-0
 3	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=760-1|SpaceAfter=No
 4	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=760-2
 5	questi	questo	PRON	_	Gender=Masc|Number=Plur|PronType=Dem	4	nsubj	_	KID=760-3
@@ -6313,7 +6322,7 @@
 8	con	con	ADP	_	_	12	case	_	KID=760-6
 9	tutto	tutto	DET	_	Gender=Masc|Number=Sing|PronType=Tot	12	det:predet	_	KID=760-7
 10	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	KID=760-8
-11	loro	loro	DET	_	Poss=Yes|PronType=Prs	12	det:poss	_	KID=760-9
+11	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	12	amod	_	KID=760-9
 12	incenso	incenso	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	KID=760-10|Prolonged=Yes
 13	che	che	SCONJ	_	_	15	nsubj	_	KID=760-11
 14	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	KID=760-12
@@ -6350,7 +6359,7 @@
 20	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	KID=762-2
 21	copti	copto	NOUN	_	Gender=Masc|Number=Plur	19	nsubj	_	Intonation=Falling|KID=762-3
 22	tutti	tutto	PRON	_	Gender=Masc|Number=Plur|PronType=Ind	24	nsubj	_	KID=762-4
-23	gli	il	PRON	_	_	24	expl	_	KID=762-5
+23	gli	gli	PRON	_	_	24	expl	_	KID=762-5
 24	compravano	comprare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	3	conj:reform	_	KID=762-6
 25	st'	questo	DET	_	_	26	det	_	KID=762-7|SpaceAfter=No
 26	incenso	incenso	NOUN	_	Gender=Masc|Number=Sing	24	obj	_	End=1942.669|KID=762-8
@@ -6364,7 +6373,7 @@
 3-4	nel	_	_	_	_	_	_	_	KID=763-2
 3	in	in	ADP	_	_	6	case	_	KID=763-2a
 4	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=763-2b
-5	loro	loro	DET	_	Poss=Yes|PronType=Prs	6	det:poss	_	KID=763-3
+5	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	6	amod	_	KID=763-3
 6	sudarabico	sudarabico	NOUN	_	_	2	obl	_	End=1946.388|Intonation=Falling|KID=763-4
 7	bello	bello	ADJ	_	Gender=Masc|Number=Sing	2	parataxis:parenth	_	Begin=1946.851|End=1947.315|Intonation=Falling|KID=764-0
 
@@ -6380,7 +6389,7 @@
 # text = comunque su questa cosa del fatto che si parlava sudarabico si parlava sudarabico antico ci torniamo perché poi ci interessa anche dopo ma per ora tenetevi tenetevi questa storia qua
 # text_conversationanalysis = comunque (.) su questa cosa del fatto che si parlava sudarabic~ si parlava sudarabico antico ci torniamo. | perché poi ci interessa anche dopo. ma per ora | tenetevi | tenetevi questa storia qua.
 # speaker_id = TO017
-1	comunque	comunque	CCONJ	_	_	17	cc	_	Begin=1952.673|KID=766-0|PauseAfter=Yes
+1	comunque	comunque	ADV	_	_	17	advmod	_	Begin=1952.673|KID=766-0|PauseAfter=Yes
 2	su	su	ADP	_	_	4	case	_	KID=766-2
 3	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	KID=766-3
 4	cosa	cosa	NOUN	_	Gender=Fem|Number=Sing	17	obl	_	KID=766-4
@@ -6404,14 +6413,18 @@
 21	interessa	interessare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	KID=767-3
 22	anche	anche	ADV	_	_	23	advmod	_	KID=767-4
 23	dopo	dopo	ADV	_	_	21	advmod	_	Intonation=Falling|KID=767-5
-24	ma	ma	CCONJ	_	_	28	cc	_	KID=767-6
+24	ma	ma	CCONJ	_	_	29	cc	_	KID=767-6
 25	per	per	ADP	_	_	26	case	_	KID=767-7
-26	ora	ora	NOUN	_	Gender=Fem|Number=Sing	28	obl	_	End=1959.997|KID=767-8
-27	tenetevi	tenere	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	28	reparandum	_	Begin=1960.261|End=1960.871|KID=768-0
-28	tenetevi	tenere	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	17	conj	_	Begin=1961.073|KID=769-0
-29	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	30	det	_	KID=769-1
-30	storia	storia	NOUN	_	Gender=Fem|Number=Sing	28	obj	_	KID=769-2
-31	qua	qua	ADV	_	_	30	advmod	_	End=1962.318|Intonation=Falling|KID=769-3
+26	ora	ora	NOUN	_	Gender=Fem|Number=Sing	29	obl	_	End=1959.997|KID=767-8
+27-28	tenetevi	_	_	_	_	_	_	_	Begin=1960.261|End=1960.871|KID=768-0
+27	tenete	tenere	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	29	reparandum	_	KID=768-0a
+28	vi	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	27	expl	_	KID=768-0b
+29-30	tenetevi	_	_	_	_	_	_	_	Begin=1961.073|KID=769-0
+29	tenete	tenere	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	17	conj	_	KID=769-0a
+30	vi	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	29	expl	_	KID=769-0b
+31	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	32	det	_	KID=769-1
+32	storia	storia	NOUN	_	Gender=Fem|Number=Sing	29	obj	_	KID=769-2
+33	qua	qua	ADV	_	_	32	advmod	_	End=1962.318|Intonation=Falling|KID=769-3
 
 # sent_id = TOD1005bis_770_771
 # text = poi c'era eh
@@ -6464,7 +6477,7 @@
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	KID=777-3
 5	morto	morire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=777-4
 6	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=777-5
-7	loro	loro	DET	_	Poss=Yes|PronType=Prs	8	det:poss	_	KID=777-6
+7	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	8	amod	_	KID=777-6
 8	sistema	sistema	NOUN	_	Gender=Masc|Number=Sing	5	nsubj	_	KID=777-7
 9	di	di	ADP	_	_	10	case	_	KID=777-8
 10	scrittura	scrittura	NOUN	_	Gender=Fem|Number=Sing	8	nmod	_	End=1978.448|Intonation=Falling|KID=777-9
@@ -6473,7 +6486,7 @@
 # text = però in realtà questo alfabeto fu esportato fu esportato in altri posti e ancora oggi ci sono delle lingue che vengono scritte in un lontano discendente di questo alfabeto
 # text_conversationanalysis = però (.) in realtà | questo alfabeto fu esportato | fu esportato in altri posti | e ancora oggi ci sono delle lingue che vengono <scritte> in u:n lontano discendente di questo alfabeto.
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	7	cc	_	Begin=1979.914|KID=778-0|PauseAfter=Yes
+1	però	però	ADV	_	_	7	advmod	_	Begin=1979.914|KID=778-0|PauseAfter=Yes
 2	in	in	ADP	_	_	3	case	_	KID=778-2
 3	realtà	realtà	NOUN	_	Gender=Fem	7	obl	_	End=1980.979|KID=778-3
 4	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Begin=1981.144|KID=779-0
@@ -6556,7 +6569,7 @@
 6	che	che	PRON	_	PronType=Rel	9	nsubj	_	Begin=2009.592|KID=787-0
 7	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	KID=787-1
 8	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	KID=787-2
-9	lingua	lingua	X	_	_	5	acl:relcl	_	ExtUPOS=NOUN|Interrupted=Yes|KID=787-3|PaceFast=Yes
+9	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	5	acl:relcl	_	ExtUPOS=NOUN|Interrupted=Yes|KID=787-3|PaceFast=Yes
 10	anche	anche	ADV	_	_	12	advmod	_	KID=787-4
 11	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	KID=787-5
 12	geez	geez	NOUN	_	_	14	nsubj	_	KID=787-6
@@ -6631,7 +6644,7 @@
 7	qui	qui	ADV	_	_	5	conj:reform	_	End=2028.081|KID=793-1
 8	sotto	sotto	ADV	_	_	7	advmod	_	Begin=2030.459|End=2031.083|KID=794-0
 9	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	11	reparandum	_	Begin=2031.421|KID=795-0
-10	si	si	X	_	_	11	reparandum	_	ExtUPOS=PRON|Interrupted=Yes|KID=795-1|Prolonged=Yes
+10	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	11	reparandum	_	ExtUPOS=PRON|Interrupted=Yes|KID=795-1|Prolonged=Yes
 11	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	12	expl	_	KID=795-2
 12	parla	parlare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=795-3|PauseAfter=Yes
 13	amarico	amarico	NOUN	_	_	12	obj	_	KID=795-5
@@ -6651,28 +6664,28 @@
 26	in	in	ADP	_	_	27	case	_	KID=795-18
 27	numeri	numero	NOUN	_	Gender=Masc|Number=Plur	25	obl	_	KID=795-19
 28	consistenti	consistente	ADJ	_	Number=Plur	27	amod	_	KID=795-20
-29	comunque	comunque	CCONJ	_	_	25	advmod	_	End=2037.951|KID=795-21
+29	comunque	comunque	ADV	_	_	25	advmod	_	End=2037.951|KID=795-21
 30	e	e	CCONJ	_	_	31	reparandum	_	Begin=2038.267|KID=796-0|PauseAfter=Yes
 31	e	e	CCONJ	_	_	34	cc	_	KID=796-2
 32	che	che	PRON	_	PronType=Rel	34	nsubj:pass	_	KID=796-3
 33	viene	venire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	aux:pass	_	KID=796-4
 34	scritta	scrivere	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	25	conj	_	End=2039.727|KID=796-5
-35	in	in	X	_	_	37	reparandum	_	Begin=2040.021|ExtUPOS=ADP|Interrupted=Yes|KID=797-0
+35	in	in	ADP	_	_	37	reparandum	_	Begin=2040.021|ExtUPOS=ADP|Interrupted=Yes|KID=797-0
 36	nel	nel	X	_	_	37	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=797-1
 37-38	nel	_	_	_	_	_	_	_	KID=797-2
 37	in	in	ADP	_	_	40	case	_	KID=797-2a
 38	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	KID=797-2b
-39	suo	suo	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	40	det:poss	_	KID=797-3
+39	suo	suo	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	40	amod	_	KID=797-3
 40	alfabeto	alfabeto	NOUN	_	Gender=Masc|Number=Sing	34	obl	_	KID=797-4
 41	che	che	PRON	_	PronType=Rel	47	nsubj	_	KID=797-5
 42	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	cop	_	KID=797-17
 43	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	47	det	_	KID=797-6
 44	discendente	discendente	NOUN	_	Number=Sing	47	reparandum	_	KID=797-7
-45	antico	antico	X	_	_	47	amod	_	ExtUPOS=ADJ|Interrupted=Yes|KID=797-8
+45	antico	antico	ADJ	_	Gender=Masc|Number=Sing	47	amod	_	ExtUPOS=ADJ|Interrupted=Yes|KID=797-8
 46	discendente	discendente	X	_	_	47	reparandum	_	ExtUPOS=NOUN|Interrupted=Yes|KID=797-9
 47	discendente	discendente	NOUN	_	Number=Sing	40	acl:relcl	_	KID=797-10
-48	di	di	X	_	_	50	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=797-11
-49	di	di	X	_	_	50	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=797-12
+48	di	di	ADP	_	_	50	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=797-11
+49	di	di	ADP	_	_	50	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=797-12
 50	di	di	ADP	_	_	52	case	_	KID=797-13
 51	questo	questo	DET	_	Gender=Masc|Number=Sing|PronType=Dem	52	det	_	KID=797-14
 52	alfabeto	alfabeto	NOUN	_	Gender=Masc|Number=Sing	47	nmod	_	KID=797-15
@@ -6725,17 +6738,17 @@
 15	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	16	expl	_	KID=807-1
 16	facevano	fare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	37	advcl	_	KID=807-2
 17	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	KID=807-3
-18	loro	loro	DET	_	Poss=Yes|PronType=Prs	19	det:poss	_	KID=807-4
+18	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	19	amod	_	KID=807-4
 19	bagni	bagno	NOUN	_	Gender=Masc|Number=Plur	16	obj	_	KID=807-5
 20-21	nell'	_	_	_	_	_	_	_	KID=807-6|SpaceAfter=No
 20	in	in	ADP	_	_	22	case	_	KID=807-6a
 21	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	KID=807-6b
 22	incenso	incenso	NOUN	_	Gender=Masc|Number=Sing	19	nmod	_	End=2064.648|KID=807-7
 23	e	e	CCONJ	_	_	25	cc	_	Begin=2064.958|KID=808-0
-24	scrive~	scrive~	X	_	_	25	reparandum	_	Interrupted=Yes|KID=808-1
+24	scrive~	x	X	_	_	25	reparandum	_	Interrupted=Yes|KID=808-1
 25	parlavano	parlare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	16	conj	_	KID=808-2
 26	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	_	KID=808-3
-27	loro	loro	DET	_	Poss=Yes|PronType=Prs	28	det:poss	_	KID=808-4
+27	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	28	amod	_	KID=808-4
 28	lingue	lingua	NOUN	_	Gender=Fem|Number=Plur	25	obj	_	KID=808-5
 29	sudarabiche	sudarabico	ADJ	_	_	28	amod	_	End=2067.101|KID=808-6
 30-31	nel	_	_	_	_	_	_	_	Begin=2067.485|KID=809-0
@@ -6817,7 +6830,7 @@
 3	arabian	arabian	NOUN	_	_	1	amod	_	Intonation=Falling|KID=817-4
 4	nordarabico	nordarabico	NOUN	_	_	1	conj:reform	_	KID=817-5
 5	antico	antico	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	End=2092.672|Intonation=Falling|KID=817-6
-6	okay	okay	INTJ	_	_	1	discourse:tag	_	Begin=2092.737|End=2093.033|Intonation=WeaklyRising|KID=818-0
+6	okay	ok	INTJ	_	_	1	discourse:tag	_	Begin=2092.737|End=2093.033|Intonation=WeaklyRising|KID=818-0
 
 # sent_id = TOD1005bis_819_820
 # text = nordarabico antico non vuol dire niente
@@ -6849,14 +6862,14 @@
 13	che	che	PRON	_	PronType=Rel	15	nsubj:pass	_	Begin=2101.594|KID=823-0
 14	venivano	venire	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	15	aux:pass	_	KID=823-1
 15	scritte	scrivere	VERB	_	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	12	acl:relcl	_	End=2103.187|KID=823-2|PaceSlow=Yes
-16	in	in	X	_	_	18	reparandum	_	Begin=2103.376|ExtUPOS=ADP|Interrupted=Yes|KID=824-0
-17	in	in	X	_	_	18	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=824-1
+16	in	in	ADP	_	_	18	reparandum	_	Begin=2103.376|ExtUPOS=ADP|Interrupted=Yes|KID=824-0
+17	in	in	ADP	_	_	18	reparandum	_	ExtUPOS=ADP|Interrupted=Yes|KID=824-1
 18-19	nell'	_	_	_	_	_	_	_	KID=824-2|SpaceAfter=No
 18	in	in	ADP	_	_	20	case	_	KID=824-2a
 19	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	20	det	_	KID=824-2b
 20	area	area	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	KID=824-3
 21	enorme	enorme	ADJ	_	Number=Sing	20	amod	_	End=2105.139|KID=824-4|Prolonged=Yes
-22	de~	de~	X	_	_	23	reparandum	_	Begin=2105.491|Interrupted=Yes|KID=825-0
+22	de~	x	X	_	_	23	reparandum	_	Begin=2105.491|Interrupted=Yes|KID=825-0
 23	di	di	ADP	_	_	24	case	_	KID=825-1
 24	quella	quello	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	20	nmod	_	KID=825-2
 25	che	che	PRON	_	PronType=Rel	32	nsubj	_	KID=825-3
@@ -6868,7 +6881,7 @@
 31	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	KID=825-9|SpaceAfter=No
 32	arabia	Arabia	PROPN	_	_	24	acl:relcl	_	KID=825-10
 33	saudita	Saudita	PROPN	_	_	32	amod	_	End=2107.693|KID=825-11
-34	okay	okay	INTJ	_	_	4	discourse:tag	_	Begin=2107.81|End=2108.267|Intonation=WeaklyRising|KID=826-0
+34	okay	ok	INTJ	_	_	4	discourse:tag	_	Begin=2107.81|End=2108.267|Intonation=WeaklyRising|KID=826-0
 
 # sent_id = TOD1005bis_827a
 # text = erano imparentate tra loro
@@ -6924,15 +6937,15 @@
 5	archeologi	archeologo	NOUN	_	Gender=Masc|Number=Plur	7	nsubj	_	KID=831-4
 6	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	KID=831-5
 7	detto	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=831-6
-8	vabbé	vabbé	INTJ	_	_	31	discourse	_	KID=831-7
-9	t~	t~	X	_	_	10	reparandum	_	Interrupted=Yes|KID=831-8
+8	vabbé	vabbè	INTJ	_	_	31	discourse	_	KID=831-7
+9	t~	x	X	_	_	10	reparandum	_	Interrupted=Yes|KID=831-8
 10	tutto	tutto	DET	_	Gender=Masc|Number=Sing|PronType=Tot	11	det	_	KID=831-9
 11	quello	quello	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	31	dislocated	_	KID=831-10
 12	che	che	PRON	_	PronType=Rel	13	nsubj	_	KID=831-11
 13	sta	stare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	KID=831-12|Reported=Yes
 14	a	a	ADP	_	_	15	case	_	KID=831-13
 15	nord	nord	NOUN	_	Gender=Masc	13	obl	_	KID=831-14
-16	de~	de~	X	_	_	19	reparandum	_	Interrupted=Yes|KID=831-15
+16	de~	x	X	_	_	19	reparandum	_	Interrupted=Yes|KID=831-15
 17	de	X	X	_	_	19	reparandum	_	End=2123.441|KID=831-16
 18	di	di	ADP	_	_	19	reparandum	_	Begin=2123.61|KID=832-0
 19	di	di	ADP	_	_	20	case	_	KID=832-1
@@ -6949,13 +6962,13 @@
 30	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	obj	_	KID=832-12
 31	chiamiamo	chiamare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	ccomp:reported	_	KID=832-13|Reported=Yes
 32	nordarabico	nordarabico	ADJ	_	_	31	xcomp	_	End=2126.45|Intonation=Falling|KID=832-14
-33	okay	okay	INTJ	_	_	7	discourse:tag	_	Begin=2126.505|End=2126.825|Intonation=WeaklyRising|KID=833-0
+33	okay	ok	INTJ	_	_	7	discourse:tag	_	Begin=2126.505|End=2126.825|Intonation=WeaklyRising|KID=833-0
 
 # sent_id = TOD1005bis_834_835_836
 # text = quindi non è una una definizione di parentela linguistica è semplicemente queste cose le abbiamo trovate lì okay
 # text_conversationanalysis = quindi non è una~ una definizione di parentela linguistica è semplicemente | queste cose le abbiamo trovate lì | okay
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	6	cc	_	Begin=2126.88|KID=834-0
+1	quindi	quindi	ADV	_	_	6	advmod	_	Begin=2126.88|KID=834-0
 2	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=834-1
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	KID=834-2
 4	una	una	X	_	_	5	reparandum	_	ExtLemma=uno|ExtUPOS=DET|Interrupted=Yes|KID=834-3
@@ -6972,15 +6985,15 @@
 15	abbiamo	avere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	16	aux	_	KID=835-3
 16	trovate	trovare	VERB	_	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	10	ccomp	_	KID=835-4
 17	lì	lì	ADV	_	_	16	advmod	_	End=2132.548|KID=835-5
-18	okay	okay	INTJ	_	_	6	discourse:tag	_	Begin=2133.07|End=2133.503|KID=836-0
+18	okay	ok	INTJ	_	_	6	discourse:tag	_	Begin=2133.07|End=2133.503|KID=836-0
 
 # sent_id = TOD1005bis_837_838
 # text = e quindi comunque c'erano dei centri urbani delle piccole città stato dove si parlavano queste lingue nordarabiche e sudarabiche
 # text_conversationanalysis = e quindi comunque c' erano dei centri urbani delle piccole città stato dove si | parlavano queste lingue: nordarabiche e sudarabiche
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	5	cc	_	Begin=2133.643|KID=837-0
-2	quindi	quindi	CCONJ	_	_	5	cc	_	KID=837-1
-3	comunque	comunque	CCONJ	_	_	5	cc	_	KID=837-2
+2	quindi	quindi	ADV	_	_	5	advmod	_	KID=837-1
+3	comunque	comunque	ADV	_	_	5	advmod	_	KID=837-2
 4	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	5	expl	_	KID=837-3|SpaceAfter=No
 5	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=837-4
 6	dei	del	DET	_	Gender=Masc|Number=Plur|PronType=Ind	7	det	_	KID=837-5
@@ -7157,8 +7170,8 @@
 # speaker_id = TO017
 1	cioè	cioè	CCONJ	_	_	5	cc	_	Begin=2191.329|KID=861-0
 2	fondamentalmente	fondamentalmente	ADV	_	_	5	advmod	_	KID=861-1
-3	loro	essi	PRON	_	_	5	nsubj	_	KID=861-2
-4	anda~	anda~	X	_	_	5	reparandum	_	Interrupted=Yes|KID=861-3
+3	loro	loro	PRON	_	_	5	nsubj	_	KID=861-2
+4	anda~	x	X	_	_	5	reparandum	_	Interrupted=Yes|KID=861-3
 5	stavano	stare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=861-4
 6	in	in	ADP	_	_	7	case	_	KID=861-5
 7	giro	giro	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	KID=861-6
@@ -7244,7 +7257,7 @@
 21	speriamo	sperare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	conj	_	KID=871-1
 22	che	che	SCONJ	_	_	26	mark	_	KID=871-2
 23	dio	Dio	PROPN	_	_	26	nsubj	_	KID=871-3
-24	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	26	iobj	_	KID=871-4
+24	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	26	iobj	_	KID=871-4
 25	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	26	det	_	KID=871-5
 26	mandi	mandare	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	ccomp	_	KID=871-6
 27	buona	buono	ADJ	_	Gender=Fem|Number=Sing	26	xcomp	_	End=2220.321|Intonation=Falling|KID=871-7
@@ -7299,14 +7312,14 @@
 14	tramandava	tramandare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	ccomp	_	KID=876-2|PaceSlow=Yes
 15	come	come	ADP	_	_	17	case	_	KID=876-3
 16	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	KID=876-4
-17	specie	specie	X	_	_	14	obl	_	ExtUPOS=NOUN|Interrupted=Yes|KID=876-5
+17	specie	specie	NOUN	_	Gender=Fem	14	obl	_	ExtUPOS=NOUN|Interrupted=Yes|KID=876-5
 18	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	cop	_	KID=876-6
 19	forse	forse	ADV	_	_	21	advmod	_	KID=876-7
 20	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	21	det	_	KID=876-8
 21	specie	specie	NOUN	_	Gender=Fem	17	parataxis:restart	_	KID=876-9
 22	di	di	ADP	_	_	23	case	_	KID=876-10
 23	rituale	rituale	NOUN	_	Gender=Masc|Number=Sing	21	nmod	_	End=2234.487|Intonation=WeaklyRising|KID=876-11
-24	okay	okay	INTJ	_	_	21	discourse:tag	_	Begin=2234.62|KID=877-0
+24	okay	ok	INTJ	_	_	21	discourse:tag	_	Begin=2234.62|KID=877-0
 
 # sent_id = TOD1005bis_877b_878
 # text = nel senso loro avevano imparato a scrivere dalle comunità sedentarie che stavano intorno
@@ -7347,7 +7360,7 @@
 11	a	a	ADP	_	_	12	case	_	KID=879-10
 12	fine	fine	NOUN	_	Number=Sing	10	obl	_	KID=879-11
 13	scaramantico	scaramantico	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	KID=879-12|PaceSlow=Yes
-14	okay	okay	INTJ	_	_	3	discourse:tag	_	KID=879-13
+14	okay	ok	INTJ	_	_	3	discourse:tag	_	KID=879-13
 
 # sent_id = TOD1005bis_879b_880_881
 # text = appunto c'era questa invocazione di un qualche dio allora di sicuro non ne~ non era usato per la contabilità o o cose di questo tipo
@@ -7361,19 +7374,19 @@
 6	di	di	ADP	_	_	9	case	_	KID=880-1
 7	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	KID=880-2
 8	qualche	qualche	DET	_	PronType=Ind	9	det	_	KID=880-3
-9	dio	dio	NOUN	_	Gender=Masc|Number=Sing	5	nmod	_	End=2246.988|Intonation=WeaklyRising|KID=880-4
+9	dio	Dio	PROPN	_	_	5	nmod	_	End=2246.988|Intonation=WeaklyRising|KID=880-4
 10	allora	allora	ADV	_	_	17	discourse	_	Begin=2247.381|KID=881-0
 11	di	di	ADP	_	_	12	case	_	KID=881-1
 12	sicuro	sicuro	ADJ	_	Gender=Masc|Number=Sing	17	obl	_	KID=881-2
-13	non	non	X	_	_	15	reparandum	_	ExtUPOS=ADV|Interrupted=Yes|KID=881-3
-14	ne~	ne~	X	_	_	15	reparandum	_	Interrupted=Yes|KID=881-4
+13	non	non	ADV	_	PronType=Neg	15	reparandum	_	ExtUPOS=ADV|Interrupted=Yes|KID=881-3
+14	ne~	x	X	_	_	15	reparandum	_	Interrupted=Yes|KID=881-4
 15	non	non	ADV	_	PronType=Neg	17	advmod	_	KID=881-5
 16	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	aux	_	KID=881-6
 17	usato	usare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	KID=881-7
 18	per	per	ADP	_	_	20	case	_	KID=881-8
 19	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	KID=881-9
 20	contabilità	contabilità	NOUN	_	Gender=Fem	17	obl	_	KID=881-10|Prolonged=Yes
-21	o	o	X	_	_	22	reparandum	_	ExtUPOS=CCONJ|Interrupted=Yes|KID=881-11
+21	o	o	CCONJ	_	_	22	reparandum	_	ExtUPOS=CCONJ|Interrupted=Yes|KID=881-11
 22	o	o	CCONJ	_	_	23	cc	_	KID=881-12
 23	cose	cosa	NOUN	_	Gender=Fem|Number=Plur	20	conj	_	KID=881-13
 24	di	di	ADP	_	_	26	case	_	KID=881-14
@@ -7393,7 +7406,7 @@
 # text_conversationanalysis = se ce l' aveva aveva una funzione magico religiosa e, | passatempo. | m:h?
 # speaker_id = TO017
 1	se	se	SCONJ	_	_	4	mark	_	KID=882-3
-2	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=882-4
+2	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=882-4
 3	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	4	obj	_	KID=882-5|SpaceAfter=No
 4	aveva	avere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	advcl	_	KID=882-6
 5	aveva	avere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=882-7
@@ -7456,7 +7469,7 @@
 # text_conversationanalysis = m:::h | comunque appunto non sembra che (.) avesse | e::::h | una particolare rilevanza:: | pratica. | per loro. | lo scrivere
 # speaker_id = TO017
 1	mh	mh	INTJ	_	_	5	discourse:filler	_	Begin=2270.859|End=2271.488|KID=888-0|Prolonged=Yes
-2	comunque	comunque	CCONJ	_	_	5	cc	_	Begin=2271.546|KID=889-0
+2	comunque	comunque	ADV	_	_	5	advmod	_	Begin=2271.546|KID=889-0
 3	appunto	appunto	ADV	_	_	5	discourse	_	KID=889-1
 4	non	non	ADV	_	PronType=Neg	5	advmod	_	KID=889-2
 5	sembra	sembrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=889-3
@@ -7476,7 +7489,7 @@
 # text = però
 # text_conversationanalysis = però
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	0	root	_	Begin=2281.054|End=2281.454|KID=895-0
+1	però	però	ADV	_	_	0	root	_	Begin=2281.054|End=2281.454|KID=895-0
 
 # sent_id = TOD1005bis_896_897_898_899_900_901_902
 # text = la buona notizia per noi è che tutta la penisola araba fino al nord della siria è disseminata nel nord della siria magari no ma nel sud della siria è disseminata di sassi su cui qualcuno ha scritto qualcosa okay
@@ -7513,7 +7526,7 @@
 25	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	KID=900-2b
 26	siria	Siria	PROPN	_	_	23	nmod	_	KID=900-3|PaceFast=Yes
 27	magari	magari	ADV	_	_	28	advmod	_	KID=900-4
-28	no	no	INTJ	_	_	20	parataxis:parenth	_	KID=900-5
+28	no	no	ADV	_	PronType=Neg	20	parataxis:parenth	_	KID=900-5
 29	ma	ma	CCONJ	_	_	32	cc	_	KID=900-6
 30-31	nel	_	_	_	_	_	_	_	KID=900-7
 30	in	in	ADP	_	_	32	case	_	KID=900-7a
@@ -7533,7 +7546,7 @@
 43	ha	avere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	44	aux	_	KID=901-7
 44	scritto	scrivere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	39	acl:relcl	_	KID=901-8
 45	qualcosa	qualcosa	PRON	_	PronType=Ind	44	obj	_	End=2297.926|Intonation=Falling|KID=901-9
-46	okay	okay	INTJ	_	_	37	discourse:tag	_	Begin=2298.207|End=2298.625|Intonation=WeaklyRising|KID=902-0
+46	okay	ok	INTJ	_	_	37	discourse:tag	_	Begin=2298.207|End=2298.625|Intonation=WeaklyRising|KID=902-0
 
 # sent_id = TOD1005bis_903_904
 # text = se voi andate in giordania e date un calcio a un sasso si gi~ il sasso si gira e dietro trovate qualcuno che ha scritto qualcosa
@@ -7552,7 +7565,7 @@
 11	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	KID=903-10
 12	sasso	sasso	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	End=2301.254|Intonation=WeaklyRising|KID=903-11|Prolonged=Yes
 13	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	14	expl	_	Begin=2301.558|KID=904-0
-14	gi~	gi~	X	_	_	18	reparandum	_	Interrupted=Yes|KID=904-1
+14	gi~	x	X	_	_	18	reparandum	_	Interrupted=Yes|KID=904-1
 15	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	KID=904-2
 16	sasso	sasso	NOUN	_	Gender=Masc|Number=Sing	18	nsubj	_	KID=904-3
 17	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	18	expl	_	KID=904-4
@@ -7626,7 +7639,7 @@
 3	di	di	ADP	_	_	5	case	_	KID=906-2a
 4	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=906-2b
 5	lingua	lingua	NOUN	_	Gender=Fem|Number=Sing	2	nmod	_	KID=906-3
-6	araba	araba	ADJ	_	_	5	amod	_	KID=906-4
+6	araba	arabo	ADJ	_	_	5	amod	_	KID=906-4
 7	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	End=2316.609|Intonation=WeaklyRising|KID=906-5
 8	mh	mh	INTJ	_	_	12	discourse:filler	_	Begin=2316.877|End=2317.442|KID=907-0|Prolonged=Yes
 9	continua	continuo	ADJ	_	Gender=Fem|Number=Sing	11	reparandum	_	Begin=2317.932|KID=908-0|PaceSlow=Yes
@@ -7650,7 +7663,7 @@
 # text = quindi quella che vi racconto io qua è la versione che secondo me è la versione più verosimile ma ce ne potrebbero essere delle altre
 # text_conversationanalysis = quindi | quella che vi racconto io qua è la versione che >secondo me< è la versione più verosimile <m:a> ce ne potrebbero essere delle altre,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	10	cc	_	Begin=2324.594|End=2325.241|KID=909-0
+1	quindi	quindi	ADV	_	_	10	advmod	_	Begin=2324.594|End=2325.241|KID=909-0
 2	quella	quello	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	10	nsubj	_	Begin=2325.52|KID=910-0
 3	che	che	PRON	_	PronType=Rel	5	obj	_	KID=910-1
 4	vi	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	5	iobj	_	KID=910-2
@@ -7669,7 +7682,7 @@
 17	più	più	ADV	_	_	18	advmod	_	KID=910-15
 18	verosimile	verosimile	ADJ	_	Number=Sing	16	amod	_	KID=910-16
 19	ma	ma	CCONJ	_	_	23	cc	_	KID=910-17|PaceSlow=Yes|Prolonged=Yes
-20	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	23	expl	_	KID=910-18
+20	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	23	expl	_	KID=910-18
 21	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	23	expl	_	KID=910-19
 22	potrebbero	potere	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux	_	KID=910-20
 23	essere	essere	VERB	_	VerbForm=Inf	10	conj	_	KID=910-21
@@ -7681,7 +7694,7 @@
 # text_conversationanalysis = e comunque ogni due per tre qualcuno trova un sasso e dice guardate ho trovato questa cosa e questo rivoluziona completamente la storia di tutte le lingue semitiche così come noi la conosciamo.
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	8	cc	_	Begin=2331.198|KID=911-0
-2	comunque	comunque	CCONJ	_	_	8	cc	_	KID=911-1
+2	comunque	comunque	ADV	_	_	8	advmod	_	KID=911-1
 3	ogni	ogni	DET	_	PronType=Ind	4	det	_	KID=911-2
 4	due	due	NUM	_	NumType=Card	8	obl	_	KID=911-3
 5	per	per	ADP	_	_	6	case	_	KID=911-4
@@ -7718,17 +7731,17 @@
 # text = quindi allo stato presente le nostre circostanze le nostre conoscenze sono queste
 # text_conversationanalysis = quindi | allo stato presente le nostre circostanze~ le nostre conoscenze sono queste.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	13	cc	_	Begin=2340.005|End=2340.358|KID=912-0
+1	quindi	quindi	ADV	_	_	13	advmod	_	Begin=2340.005|End=2340.358|KID=912-0
 2-3	allo	_	_	_	_	_	_	_	Begin=2340.46|KID=913-0
 2	a	a	ADP	_	_	4	case	_	KID=913-0a
 3	lo	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	KID=913-0b
 4	stato	stato	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	KID=913-1
 5	presente	presente	ADJ	_	Number=Sing	4	amod	_	KID=913-2
 6	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	_	KID=913-3
-7	nostre	nostro	DET	_	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	8	det:poss	_	KID=913-4
+7	nostre	nostro	ADJ	_	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	8	amod	_	KID=913-4
 8	circostanze	circostanza	NOUN	_	Gender=Fem|Number=Plur	11	reparandum	_	KID=913-5
 9	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	KID=913-6
-10	nostre	nostro	DET	_	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	11	det:poss	_	KID=913-7
+10	nostre	nostro	ADJ	_	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	11	amod	_	KID=913-7
 11	conoscenze	conoscenza	NOUN	_	Gender=Fem|Number=Plur	13	nsubj	_	KID=913-8
 12	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	KID=913-9
 13	queste	questo	PRON	_	Gender=Fem|Number=Plur|PronType=Dem	0	root	_	End=2343.437|Intonation=Falling|KID=913-10
@@ -7754,7 +7767,7 @@
 14	qualsiasi	qualsiasi	DET	_	PronType=Ind	15	det	_	KID=915-1
 15	cosa	cosa	NOUN	_	Gender=Fem|Number=Sing	13	obj	_	End=2347.705|KID=915-2
 16	e	e	CCONJ	_	_	19	cc	_	Begin=2348.419|KID=916-0
-17	quindi	quindi	CCONJ	_	_	19	cc	_	KID=916-1
+17	quindi	quindi	ADV	_	_	19	advmod	_	KID=916-1
 18	noi	noi	PRON	_	Number=Plur|Person=1|PronType=Prs	19	nsubj	_	KID=916-2
 19	abbiamo	avere	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	KID=916-3
 20	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	KID=916-4
@@ -7832,7 +7845,7 @@
 # text = okay
 # text_conversationanalysis = okay.
 # speaker_id = TO017
-1	okay	okay	INTJ	_	_	0	root	_	Begin=2373.414|End=2373.926|Intonation=Falling|KID=923-0
+1	okay	ok	INTJ	_	_	0	root	_	Begin=2373.414|End=2373.926|Intonation=Falling|KID=923-0
 
 # sent_id = TOD1005bis_924_925_926_927_928_929_930_931_932_933_934_935_936_937_938_939
 # text = in particolare in particolare nell'area che sta tra la giordania e la siria mh quell'area lì diciamo sud della siria giordania forse ovest dell'iraq negev is~ deserto israeliano e nord dell'arabia saudita si trovano un sacco di iscrizioni in due lingue
@@ -7872,7 +7885,7 @@
 29	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	30	det	_	KID=935-1b
 30	iraq	Iraq	PROPN	_	_	27	nmod	_	End=2393.487|Intonation=WeaklyRising|KID=935-2|PaceSlow=Yes
 31	negev	Negev	PROPN	_	_	21	conj	_	Begin=2394.26|KID=936-0
-32	is~	is~	X	_	_	33	reparandum	_	ExtLemma=israeliano|ExtUPOS=ADJ|Interrupted=Yes|KID=936-1
+32	is~	x	X	_	_	33	reparandum	_	ExtLemma=israeliano|ExtUPOS=ADJ|Interrupted=Yes|KID=936-1
 33	deserto	deserto	NOUN	_	Gender=Masc|Number=Sing	31	appos	_	KID=936-2
 34	israeliano	israeliano	ADJ	_	Gender=Masc|Number=Sing	33	amod	_	KID=936-3
 35	e	e	CCONJ	_	_	36	cc	_	KID=936-4
@@ -7910,8 +7923,8 @@
 4	hanno	avere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=941-3
 5	nessun	nessuno	DET	_	PronType=Ind	6	det	_	KID=941-4
 6	significato	significato	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	KID=941-5
-7	okay	okay	INTJ	_	_	4	discourse:tag	_	Intonation=WeaklyRising|KID=941-6
-8	gli	il	PRON	_	_	9	iobj	_	KID=941-7
+7	okay	ok	INTJ	_	_	4	discourse:tag	_	Intonation=WeaklyRising|KID=941-6
+8	gli	gli	PRON	_	_	9	iobj	_	KID=941-7
 9	danno	dare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	KID=941-8
 10	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	KID=941-9
 11	nome	nome	NOUN	_	Gender=Masc|Number=Sing	9	obj	_	KID=941-10
@@ -7947,7 +7960,7 @@
 # text = però c'è una lingua che hanno chiamato safa~ safaitico perché l'han ritrovata vicino un posto che si chiama safa così a caso e un'altra che si chiama ismaico
 # text_conversationanalysis = però | c' è una lingua che hanno chiamato safa~ <safaritico>, | perché >l' han ritrovata vicino un (posto) che si chiama< safa, | così a caso, | e un' altra che si chiama, | ismaico,
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	3	cc	_	Begin=2415.62|End=2416.003|KID=944-0
+1	però	però	ADV	_	_	3	advmod	_	Begin=2415.62|End=2416.003|KID=944-0
 2	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	Begin=2417.555|KID=945-0|SpaceAfter=No
 3	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=945-1
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=945-2
@@ -7955,7 +7968,7 @@
 6	che	che	PRON	_	PronType=Rel	8	obj	_	KID=945-4
 7	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	KID=945-5
 8	chiamato	chiamare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	acl:relcl	_	KID=945-6
-9	safa~	safa~	X	_	_	10	reparandum	_	Interrupted=Yes|KID=945-7
+9	safa~	x	X	_	_	10	reparandum	_	Interrupted=Yes|KID=945-7
 10	safaitico	safaitico	NOUN	_	_	8	xcomp	_	End=2421.017|Intonation=WeaklyRising|KID=945-8|PaceSlow=Yes
 11	perché	perché	SCONJ	_	_	14	mark	_	Begin=2421.371|KID=946-0
 12	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	14	obj	_	KID=946-1|PaceFast=Yes|SpaceAfter=No
@@ -8011,7 +8024,7 @@
 26	queste	questo	PRON	_	Gender=Fem|Number=Plur|PronType=Dem	29	nsubj	_	Begin=2439.753|KID=953-0
 27	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	KID=953-1
 28	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	_	KID=953-2
-29	p~	p~	X	_	_	31	reparandum	_	Interrupted=Yes|KID=953-3
+29	p~	x	X	_	_	31	reparandum	_	Interrupted=Yes|KID=953-3
 30	questi	questo	PRON	_	Gender=Masc|Number=Plur|PronType=Dem	34	nsubj	_	KID=953-4
 31	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	KID=953-5
 32	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	34	det	_	KID=953-6
@@ -8059,7 +8072,7 @@
 30	lingue	lingua	NOUN	_	Gender=Fem|Number=Plur	32	nsubj	_	KID=957-14
 31	non	non	ADV	_	PronType=Neg	32	advmod	_	KID=957-15
 32	hanno	avere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	conj	_	End=2452.737|Intonation=Falling|KID=957-16
-33	okay	okay	INTJ	_	_	17	discourse:tag	_	Begin=2453.174|End=2453.668|Intonation=WeaklyRising|KID=958-0
+33	okay	ok	INTJ	_	_	17	discourse:tag	_	Begin=2453.174|End=2453.668|Intonation=WeaklyRising|KID=958-0
 
 # sent_id = TOD1005bis_959_960
 # text = problema a che periodo risalgono
@@ -8143,9 +8156,9 @@
 26	di	di	ADP	_	_	28	case	_	KID=968-1a
 27	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	_	KID=968-1b
 28	romani	romano	ADJ	_	Gender=Masc|Number=Plur	23	conj	_	Intonation=WeaklyRising|KID=968-2
-29	okay	okay	NOUN	_	_	23	discourse:tag	_	End=2479.694|Intonation=WeaklyRising|KID=968-3
+29	okay	ok	INTJ	_	_	23	discourse:tag	_	End=2479.694|Intonation=WeaklyRising|KID=968-3
 30	e	e	CCONJ	_	_	32	cc	_	Begin=2479.774|KID=969-0
-31	quindi	quindi	CCONJ	_	_	32	cc	_	KID=969-1
+31	quindi	quindi	ADV	_	_	32	advmod	_	KID=969-1
 32	riusciamo	riuscire	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	10	conj	_	KID=969-2
 33	a	a	ADP	_	_	34	mark	_	KID=969-3
 34-35	farci	_	_	_	_	_	_	_	KID=969-4
@@ -8155,7 +8168,7 @@
 37	idea	idea	NOUN	_	Gender=Fem|Number=Sing	34	obj	_	KID=969-6
 38	di	di	ADP	_	_	40	case	_	KID=969-7
 39	quando	quando	ADV	_	_	40	advmod	_	KID=969-8
-40	sono	sono	X	_	_	44	reparandum	_	ExtLemma=essere|ExtUPOS=AUX|Interrupted=Yes|KID=969-9
+40	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	44	reparandum	_	ExtLemma=essere|ExtUPOS=AUX|Interrupted=Yes|KID=969-9
 41	di	di	ADP	_	_	44	case	_	KID=969-10
 42	quando	quando	ADV	_	_	44	advmod	_	KID=969-11
 43	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	44	aux	_	KID=969-12
@@ -8173,7 +8186,7 @@
 6	più	più	ADV	_	_	7	advmod	_	KID=970-6
 7	vecchie	vecchio	ADJ	_	Gender=Fem|Number=Plur	4	nsubj:pass	_	End=2486.551|Intonation=WeaklyRising|KID=970-7
 8-9	al	_	_	_	_	_	_	_	KID=971-0
-8	a	a	ADV	_	_	11	case	_	Begin=2488.937|KID=971-0a
+8	a	a	ADP	_	_	11	case	_	Begin=2488.937|KID=971-0a
 9	il	il	DET	_	_	11	det	_	Begin=2488.937|KID=971-0b
 10	primo	primo	NUM	_	Gender=Masc|Number=Sing|NumType=Ord	11	nummod	_	KID=971-1
 11	secolo	secolo	NOUN	_	_	4	obl	_	End=2490.39|Intonation=WeaklyRising|KID=971-2
@@ -8195,7 +8208,7 @@
 # text = però la verità è che non lo sappiamo potrebbero essercene alcune molto più vecchie potrebbero essercene alcune molto più recenti okay quindi la datazione è eh è incerta
 # text_conversationanalysis = però la verità è che non lo sappiamo (po)trebbero essercene alcune molto più vecchie potrebbero essercene alcune molto più recenti. | okay, | quindi la datazione, | è, | e::::::h | è incerta.
 # speaker_id = TO017
-1	però	però	CCONJ	_	_	4	cc	_	Begin=2498.676|KID=975-0
+1	però	però	ADV	_	_	4	advmod	_	Begin=2498.676|KID=975-0
 2	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	KID=975-1
 3	verità	verità	NOUN	_	Gender=Fem	4	nsubj	_	KID=975-2
 4	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=975-3
@@ -8206,7 +8219,7 @@
 9	potrebbero	potere	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	KID=975-8
 10-12	essercene	_	_	_	_	_	_	_	KID=975-9
 10	esser	essere	VERB	_	VerbForm=Inf	8	conj	_	KID=975-9a
-11	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	10	expl	_	KID=975-9b
+11	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	10	expl	_	KID=975-9b
 12	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	10	obl	_	KID=975-9c
 13	alcune	alcuno	PRON	_	Gender=Fem|Number=Plur|PronType=Ind	10	nsubj	_	KID=975-10
 14	molto	molto	ADV	_	_	16	advmod	_	KID=975-11
@@ -8215,14 +8228,14 @@
 17	potrebbero	potere	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	KID=975-14
 18-20	essercene	_	_	_	_	_	_	_	KID=975-15
 18	esser	essere	VERB	_	VerbForm=Inf	8	conj	_	KID=975-15a
-19	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	18	expl	_	KID=975-15b
+19	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	18	expl	_	KID=975-15b
 20	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	18	obl	_	KID=975-15c
 21	alcune	alcuno	PRON	_	Gender=Fem|Number=Plur|PronType=Ind	18	nsubj	_	KID=975-16
 22	molto	molto	ADV	_	_	23	advmod	_	KID=975-17
 23	più	più	ADV	_	_	24	advmod	_	KID=975-18
 24	recenti	recente	ADJ	_	Number=Plur	21	amod	_	End=2504.138|Intonation=Falling|KID=975-19
-25	okay	okay	INTJ	_	_	8	discourse:tag	_	Begin=2504.245|End=2504.574|Intonation=WeaklyRising|KID=976-0
-26	quindi	quindi	CCONJ	_	_	32	cc	_	Begin=2504.776|KID=977-0
+25	okay	ok	INTJ	_	_	8	discourse:tag	_	Begin=2504.245|End=2504.574|Intonation=WeaklyRising|KID=976-0
+26	quindi	quindi	ADV	_	_	32	advmod	_	Begin=2504.776|KID=977-0
 27	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	KID=977-1
 28	datazione	datazione	NOUN	_	Gender=Fem|Number=Sing	32	nsubj	_	End=2505.841|Intonation=WeaklyRising|KID=977-2
 29	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	reparandum	_	Begin=2506.258|End=2506.605|Intonation=WeaklyRising|KID=978-0
@@ -8234,7 +8247,7 @@
 # text = ce n'è una in particolare che è più vecchia che si pensa
 # text_conversationanalysis = ce n' è una in particolare che è più vecchia. | e si <pensa>
 # speaker_id = TO017
-1	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	Begin=2510.271|KID=981-0
+1	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	Begin=2510.271|KID=981-0
 2	n'	ne	PRON	_	Clitic=Yes|PronType=Prs	3	expl	_	KID=981-1|SpaceAfter=No
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=981-2
 4	una	uno	PRON	_	_	3	nsubj	_	KID=981-3
@@ -8252,7 +8265,7 @@
 # text = il~ e questa è la datazione media e in genere sembra che siano databili in questo periodo qua
 # text_conversationanalysis = il~ (e) questa è la datazione media. | e in genere sembra che siano >datati di questo periodo qua<.
 # speaker_id = TO017
-1	il~	il~	X	_	_	6	dep	_	Begin=2514.384|Interrupted=Yes|KID=983-0
+1	il~	x	X	_	_	6	dep	_	Begin=2514.384|Interrupted=Yes|KID=983-0
 2	e	e	CCONJ	_	_	6	cc	_	KID=983-1
 3	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	6	nsubj	_	KID=983-2
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	KID=983-3
@@ -8276,7 +8289,7 @@
 # text_conversationanalysis = ma ce n' è una molto pù vecchia che è stata trovata,
 # speaker_id = TO017
 1	ma	ma	CCONJ	_	_	4	cc	_	Begin=2519.04|KID=985-0
-2	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=985-1
+2	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=985-1
 3	n'	ne	PRON	_	Clitic=Yes|PronType=Prs	4	expl	_	KID=985-2|SpaceAfter=No
 4	é	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=985-3
 5	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	nsubj	_	KID=985-4
@@ -8295,7 +8308,7 @@
 1	non	non	ADV	_	PronType=Neg	2	advmod	_	Begin=2522.38|KID=986-0|Volume=low
 2	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=986-1|Volume=low
 3	se	se	SCONJ	_	_	6	mark	_	KID=986-2|Volume=low
-4	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=986-3|Volume=low
+4	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=986-3|Volume=low
 5	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	6	obj	_	KID=986-4|SpaceAfter=No|Volume=low
 6	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	advcl	_	KID=986-5|Volume=low
 7	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	KID=986-6|Volume=low
@@ -8305,7 +8318,7 @@
 # text = ce l'ho la slide di questa
 # text_conversationanalysis = °ce l' ho la slide° | <°di ques:::°>
 # speaker_id = TO017
-1	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	Begin=2523.85|KID=987-0|Volume=low
+1	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	Begin=2523.85|KID=987-0|Volume=low
 2	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	3	obj	_	KID=987-1|SpaceAfter=No|Volume=low
 3	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=987-2|Volume=low
 4	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=987-3|Volume=low
@@ -8363,7 +8376,7 @@
 8	slide	slide	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	KID=994-5
 9	di	di	ADP	_	_	10	case	_	KID=994-6
 10	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	8	nmod	_	Intonation=Falling|KID=994-7
-11	però	però	CCONJ	_	_	13	cc	_	KID=994-8
+11	però	però	ADV	_	_	13	advmod	_	KID=994-8
 12	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	13	expl	_	KID=994-9|SpaceAfter=No
 13	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	KID=994-10
 14	un'	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	KID=994-11|SpaceAfter=No
@@ -8458,7 +8471,7 @@
 21	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	KID=1007-2b
 22	epoca	epoca	NOUN	_	Gender=Fem|Number=Sing	19	obl	_	KID=1007-3
 23	e	e	CCONJ	_	_	29	cc	_	KID=1007-4
-24	quindi	quindi	CCONJ	_	_	29	cc	_	KID=1007-5
+24	quindi	quindi	ADV	_	_	29	advmod	_	KID=1007-5
 25	più	più	ADV	_	_	29	advmod	_	KID=1007-6
 26	o	o	CCONJ	_	_	27	cc	_	KID=1007-7
 27	meno	meno	ADV	_	_	25	conj	_	KID=1007-8
@@ -8471,9 +8484,9 @@
 # text = quindi questa potre~ questa è stata trovata molto recentemente
 # text_conversationanalysis = quindi <questa> potre~ questa è stata trovata molto (.) recentemente
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=2589.131|KID=1010-0
+1	quindi	quindi	ADV	_	_	3	advmod	_	Begin=2589.131|KID=1010-0
 2	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	3	nsubj	_	KID=1010-1|PaceSlow=Yes
-3	potre~	potre~	X	_	_	0	root	_	Interrupted=Yes|KID=1010-2
+3	potre~	x	X	_	_	0	root	_	Interrupted=Yes|KID=1010-2
 4	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	7	nsubj:pass	_	KID=1010-3
 5	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	KID=1010-4
 6	stata	essere	AUX	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	7	aux:pass	_	KID=1010-5
@@ -8539,19 +8552,19 @@
 40	in	in	ADP	_	_	42	case	_	KID=1015-0a
 41	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	_	KID=1015-0b
 42	storia	storia	NOUN	_	Gender=Fem|Number=Sing	39	obl	_	End=2607.505|Intonation=Falling|KID=1015-1
-43	okay	okay	INTJ	_	_	17	discourse:tag	_	Begin=2608.19|End=2608.704|Intonation=WeaklyRising|KID=1016-0
+43	okay	ok	INTJ	_	_	17	discourse:tag	_	Begin=2608.19|End=2608.704|Intonation=WeaklyRising|KID=1016-0
 
 # sent_id = TOD1005bis_1017
 # text = quindi
 # text_conversationanalysis = quindi.
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	0	root	_	Begin=2611.261|End=2611.773|Intonation=Falling|KID=1017-0
+1	quindi	quindi	ADV	_	_	0	root	_	Begin=2611.261|End=2611.773|Intonation=Falling|KID=1017-0
 
 # sent_id = TOD1005bis_1018
 # text = quindi è possibile che in questa zona all'epoca ci fossero delle persone che parlavano arabo o comunque qualcosa di riconoscibile come arabo
 # text_conversationanalysis = quindi è possibile (.) che <in questa zona> all' epoca ci fossero delle persone che parlavano arabo o comunque qualcosa di riconoscibile come arabo?
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=2622.541|KID=1018-0
+1	quindi	quindi	ADV	_	_	3	advmod	_	Begin=2622.541|KID=1018-0
 2	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	KID=1018-1
 3	possibile	possibile	ADJ	_	Number=Sing	0	root	_	KID=1018-2|PauseAfter=Yes
 4	che	che	SCONJ	_	_	12	mark	_	KID=1018-4
@@ -8570,7 +8583,7 @@
 16	parlavano	parlare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	14	acl:relcl	_	KID=1018-15
 17	arabo	arabo	NOUN	_	Gender=Masc|Number=Sing	16	obj	_	KID=1018-16
 18	o	o	CCONJ	_	_	20	cc	_	KID=1018-17
-19	comunque	comunque	CCONJ	_	_	20	advmod	_	KID=1018-18
+19	comunque	comunque	ADV	_	_	20	advmod	_	KID=1018-18
 20	qualcosa	qualcosa	PRON	_	PronType=Ind	17	conj	_	KID=1018-19
 21	di	di	ADP	_	_	22	case	_	KID=1018-20
 22	riconoscibile	riconoscibile	ADJ	_	Number=Sing	20	nmod	_	KID=1018-21
@@ -8614,7 +8627,7 @@
 14	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	11	ccomp	_	KID=1025-1
 15	degli	del	DET	_	_	16	det	_	KID=1025-2
 16	arabi	arabo	NOUN	_	Gender=Masc|Number=Plur	14	nsubj	_	KID=1025-3
-17	lui	egli	PRON	_	_	18	nsubj	_	KID=1025-4
+17	lui	lui	PRON	_	_	18	nsubj	_	KID=1025-4
 18	dice	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	parataxis:parenth	_	KID=1025-5
 19	degli	del	DET	_	_	20	det	_	KID=1025-6
 20	arabi	arabo	NOUN	_	Gender=Masc|Number=Plur	18	obj	_	End=2648.294|Intonation=WeaklyRising|KID=1025-7
@@ -8839,7 +8852,7 @@
 9	parola	parola	NOUN	_	Gender=Fem|Number=Sing	4	acl	_	KID=1052-8
 10	araba	arabo	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	End=2723.126|Intonation=WeaklyRising|KID=1052-9
 11	ilat	Ilat	PROPN	_	_	9	appos	_	Begin=2724.057|End=2724.557|KID=1053-0
-12	okay	okay	INTJ	_	_	4	discourse:tag	_	Begin=2724.851|End=2725.41|Intonation=WeaklyRising|KID=1054-0
+12	okay	ok	INTJ	_	_	4	discourse:tag	_	Begin=2724.851|End=2725.41|Intonation=WeaklyRising|KID=1054-0
 
 # sent_id = TOD1005bis_1055
 # text = e questa ti
@@ -8854,13 +8867,13 @@
 # text_conversationanalysis = femminile | okay,
 # speaker_id = TO017
 1	femminile	femminile	ADJ	_	Number=Sing	0	root	_	Begin=2727.912|End=2728.477|KID=1056-0
-2	okay	okay	INTJ	_	_	1	discourse:tag	_	Begin=2728.617|End=2728.985|Intonation=WeaklyRising|KID=1057-0
+2	okay	ok	INTJ	_	_	1	discourse:tag	_	Begin=2728.617|End=2728.985|Intonation=WeaklyRising|KID=1057-0
 
 # sent_id = TOD1005bis_1058_1059_1060
 # text = quindi questa sembra proprio una parola araba eh
 # text_conversationanalysis = quindi | <questa> sembra proprio una parola araba | e:h,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	Begin=2729.232|End=2729.602|KID=1058-0
+1	quindi	quindi	ADV	_	_	3	advmod	_	Begin=2729.232|End=2729.602|KID=1058-0
 2	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	3	nsubj	_	Begin=2729.673|KID=1059-0|PaceSlow=Yes
 3	sembra	sembrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=1059-1
 4	proprio	proprio	ADV	_	_	3	advmod	_	KID=1059-2
@@ -8876,7 +8889,7 @@
 1	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	2	expl	_	Begin=2732.575|KID=1061-0|SpaceAfter=No
 2	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=1061-1
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=1061-2
-4	suo	suo	DET	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	6	det:poss	_	KID=1061-3
+4	suo	suo	ADJ	_	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	6	amod	_	KID=1061-3
 5	bell'	bello	ADJ	_	Number=Sing	6	amod	_	KID=1061-4|SpaceAfter=No
 6	articolo	articolo	NOUN	_	Gender=Masc|Number=Sing	2	nsubj	_	KID=1061-5
 7	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=1061-6|SpaceAfter=No
@@ -8897,9 +8910,9 @@
 22	semitica	semitico	ADJ	_	Gender=Fem|Number=Sing	20	conj	_	KID=1063-2
 23	per	per	ADP	_	_	24	mark	_	KID=1063-3
 24	dire	dire	VERB	_	VerbForm=Inf	19	acl	_	KID=1063-4
-25	dio	dio	NOUN	_	Gender=Masc|Number=Sing	24	obj	_	KID=1063-5
+25	dio	Dio	PROPN	_	_	24	obj	_	KID=1063-5
 26	divinità	divinità	NOUN	_	Gender=Fem	25	conj:reform	_	End=2740.914|Intonation=Falling|KID=1063-6
-27	okay	okay	INTJ	_	_	17	discourse:tag	_	Begin=2741.277|End=2741.761|Intonation=WeaklyRising|KID=1064-0
+27	okay	ok	INTJ	_	_	17	discourse:tag	_	Begin=2741.277|End=2741.761|Intonation=WeaklyRising|KID=1064-0
 
 # sent_id = TOD1005bis_1065_1066_1067_1068_1069
 # text = e a qua~ ah scusate ho dimenticato la hamza che però comunque non si segnava in alfabeto greco
@@ -8907,7 +8920,7 @@
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	7	cc	_	Begin=2745.029|KID=1065-0
 2	a	a	ADP	_	_	3	case	_	KID=1065-1
-3	qua~	qua~	X	_	_	7	reparandum	_	ExtLemma=X|ExtUPOS=ADV|Interrupted=Yes|KID=1065-2
+3	qua~	x	X	_	_	7	reparandum	_	ExtLemma=X|ExtUPOS=ADV|Interrupted=Yes|KID=1065-2
 4	ah	ah	INTJ	_	_	7	discourse	_	KID=1065-3
 5	scusate	scusare	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	7	discourse	_	KID=1065-4
 6	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	KID=1065-5
@@ -8915,8 +8928,8 @@
 8	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	End=2747.147|Intonation=WeaklyRising|KID=1065-7
 9	hamza	hamza	X	_	_	7	obj	_	Begin=2747.238|KID=1066-0
 10	che	che	PRON	_	PronType=Rel	15	nsubj:pass	_	KID=1066-1
-11	però	però	CCONJ	_	_	15	advmod	_	KID=1066-2
-12	comunque	comunque	CCONJ	_	_	15	discourse	_	End=2748.755|KID=1066-3
+11	però	però	ADV	_	_	15	advmod	_	KID=1066-2
+12	comunque	comunque	ADV	_	_	15	discourse	_	End=2748.755|KID=1066-3
 13	non	non	ADV	_	PronType=Neg	15	advmod	_	Begin=2749.028|KID=1067-0
 14	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	15	expl:pass	_	KID=1067-1
 15	segnava	segnare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	acl:relcl	_	End=2750.14|Intonation=WeaklyRising|KID=1067-2
@@ -8927,7 +8940,7 @@
 # sent_id = TOD1005bis_1070a
 # text = quindi questa potrebbe essere
 # text_conversationanalysis = quindi questa potrebbe ess~
-1	quindi	quindi	CCONJ	_	_	4	cc	_	Begin=2753.257|KID=1070-0
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=2753.257|KID=1070-0
 2	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	4	nsubj	_	KID=1070-1
 3	potrebbe	potere	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	KID=1070-2
 4	essere	essere	X	_	_	0	root	_	ExtUPOS=VERB|Interrupted=Yes|KID=1070-3
@@ -8936,7 +8949,7 @@
 # text = quindi erodoto sembra confermare quest'idea che nella zona all'epoca eh ci fossero eh mh arabi che poi parlavano arabo anche perché lo troviamo come abbiamo visto negli scritti assiri negli scritti greci e più tardi romani
 # text_conversationanalysis = quindi erodoto sembra confermare quest' idea che nella zona all' epoca eh ci fossero, | e::::h mh | arabi (.) che poi >parlavano< arabo anche perché lo troviamo come abbiamo visto negli scritti ass:iri, | negli scritti, | greci e più tardi romani
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	3	cc	_	KID=1070-4
+1	quindi	quindi	ADV	_	_	3	advmod	_	KID=1070-4
 2	erodoto	Erodoto	PROPN	_	_	3	nsubj	_	KID=1070-5
 3	sembra	sembrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=1070-6
 4	confermare	confermare	VERB	_	VerbForm=Inf	3	xcomp	_	KID=1070-7
@@ -8987,7 +9000,7 @@
 # text = quindi riassumendo questa mappa è la mappa delle aree fertili dell'antichità l'avete studiato alle elementari fino alla nausea credo la mezzaluna fertile okay
 # text_conversationanalysis = quindi riassumendo | questa mappa | è la mappa delle aree fertili dell' antichità. | l' avete studiato alle elementari fino alla nausea credo la mezzaluna fertile (.) okay,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	7	cc	_	Begin=2774.168|KID=1075-0
+1	quindi	quindi	ADV	_	_	7	advmod	_	Begin=2774.168|KID=1075-0
 2	riassumendo	riassumere	VERB	_	VerbForm=Ger	7	advcl	_	End=2775.681|KID=1075-1
 3	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	Begin=2777.021|KID=1076-0
 4	mappa	mappa	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	End=2778.004|KID=1076-1
@@ -9019,7 +9032,7 @@
 26	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	KID=1078-9
 27	mezzaluna	mezzaluna	NOUN	_	Gender=Fem|Number=Sing	10	appos	_	KID=1078-10
 28	fertile	fertile	ADJ	_	Number=Sing	27	amod	_	KID=1078-11|PauseAfter=Yes
-29	okay	okay	INTJ	_	_	7	discourse:tag	_	End=2785.334|Intonation=WeaklyRising|KID=1078-13
+29	okay	ok	INTJ	_	_	7	discourse:tag	_	End=2785.334|Intonation=WeaklyRising|KID=1078-13
 
 # sent_id = TOD1005bis_1079_1080_1081
 # text = c'erano il regno assiro il regno sumero babilonese okay
@@ -9034,7 +9047,7 @@
 7	regno	regno	NOUN	_	Gender=Masc|Number=Sing	4	conj	_	KID=1080-1
 8	sumero	sumero	ADJ	_	_	7	amod	_	Intonation=WeaklyRising|KID=1080-2
 9	babilonese	babilonese	ADJ	_	_	4	conj	_	End=2790.087|Intonation=WeaklyRising|KID=1080-3
-10	okay	okay	INTJ	_	_	2	discourse:tag	_	Begin=2790.36|End=2790.937|Intonation=WeaklyRising|KID=1081-0
+10	okay	ok	INTJ	_	_	2	discourse:tag	_	Begin=2790.36|End=2790.937|Intonation=WeaklyRising|KID=1081-0
 
 # sent_id = TOD1005bis_1082_1083
 # text = tutto dove vedete in verde c'erano delle grandi civiltà sedentarie okay
@@ -9051,7 +9064,7 @@
 9	grandi	grande	ADJ	_	Number=Plur	10	amod	_	KID=1082-8|PaceSlow=Yes
 10	civiltà	civiltà	NOUN	_	Gender=Fem	7	nsubj	_	KID=1082-9|PaceSlow=Yes
 11	sedentarie	sedentario	ADJ	_	Gender=Fem|Number=Plur	10	amod	_	End=2797.999|Intonation=Falling|KID=1082-10|PaceSlow=Yes
-12	okay	okay	INTJ	_	_	7	discourse:tag	_	Begin=2798.176|End=2798.628|Intonation=WeaklyRising|KID=1083-0
+12	okay	ok	INTJ	_	_	7	discourse:tag	_	Begin=2798.176|End=2798.628|Intonation=WeaklyRising|KID=1083-0
 
 # sent_id = TOD1005bis_1084_1085
 # text = dove non è verde era arido
@@ -9098,7 +9111,7 @@
 # text = allora dove abbiamo visto che le troviamo
 # text_conversationanalysis = >allora dove< abbiamo visto (.) che. | le troviamo
 # speaker_id = TO017
-1	allora	allora	CCONJ	_	_	4	discourse	_	Begin=2808.775|KID=1089-0|PaceFast=Yes
+1	allora	allora	ADV	_	_	4	discourse	_	Begin=2808.775|KID=1089-0|PaceFast=Yes
 2	dove	dove	ADV	_	_	4	advmod	_	KID=1089-1|PaceFast=Yes
 3	abbiamo	avere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	KID=1089-2
 4	visto	vedere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=1089-3|PauseAfter=Yes
@@ -9132,14 +9145,14 @@
 15	di	di	ADP	_	_	17	case	_	KID=1093-2a
 16	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	KID=1093-2b
 17	penisola	penisola	NOUN	_	Gender=Fem|Number=Sing	14	nmod	_	KID=1093-3
-18	araba	araba	ADJ	_	_	17	amod	_	End=2816.829|KID=1093-4
+18	araba	arabo	ADJ	_	_	17	amod	_	End=2816.829|KID=1093-4
 19	mh	mh	INTJ	_	_	3	discourse:tag	_	Begin=2817.417|End=2817.776|KID=1094-0|Prolonged=Yes
 
 # sent_id = TOD1005bis_1095_1096_1097_1098_1099
 # text = quindi sul confine delle zone civi~ delle zone sedentarie delle zone urbanizzate dell'antichità noi troviamo le iscrizioni scritte da queste persone che tutti chiamavano arabi gli assiri li chiamavano arabi i greci li chiamavano arabi i romani li chiamavano arabi
 # text_conversationanalysis = quindi | sul confine delle zone civi~ delle zone, | s:edentarie delle zone:, urbanizzate dell' antichità, | noi troviamo le iscrizioni scritte da queste persone che tutti chiamavano arabi, | gli assiri li chiamavano arabi, i greci li chiamavano arabi, i romani li chiamavano arabi,
 # speaker_id = TO017
-1	quindi	quindi	CCONJ	_	_	21	cc	_	Begin=2818.823|End=2819.217|KID=1095-0
+1	quindi	quindi	ADV	_	_	21	advmod	_	Begin=2818.823|End=2819.217|KID=1095-0
 2-3	sul	_	_	_	_	_	_	_	Begin=2819.67|KID=1096-0
 2	su	su	ADP	_	_	4	case	_	KID=1096-0a
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	KID=1096-0b
@@ -9148,7 +9161,7 @@
 5	di	di	ADP	_	_	7	case	_	KID=1096-2a
 6	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	_	KID=1096-2b
 7	zone	zona	NOUN	_	Gender=Fem|Number=Plur	11	reparandum	_	KID=1096-3
-8	civi~	civi~	X	_	_	7	amod	_	Interrupted=Yes|KID=1096-4
+8	civi~	x	X	_	_	7	amod	_	Interrupted=Yes|KID=1096-4
 9-10	delle	_	_	_	_	_	_	_	KID=1096-5
 9	di	di	ADP	_	_	11	case	_	KID=1096-5a
 10	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	KID=1096-5b
@@ -9202,14 +9215,14 @@
 5	non	non	ADV	_	PronType=Neg	7	advmod	_	KID=1100-4
 6	avessero	avere	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	7	aux	_	KID=1100-5
 7	chiamato	chiamare	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	advcl	_	KID=1100-6
-8	loro	loro	DET	_	Poss=Yes|PronType=Prs	7	obj	_	KID=1100-7
+8	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	7	obj	_	KID=1100-7
 9	stessi	stesso	DET	_	PronType=Dem	8	amod	_	KID=1100-8
 10	arabi	arabo	NOUN	_	Gender=Masc|Number=Plur	7	xcomp	_	End=2839.1|Intonation=WeaklyRising|KID=1100-9
 11	non	non	ADV	_	PronType=Neg	12	advmod	_	Begin=2839.835|KID=1101-0
 12	avremmo	avere	VERB	_	Mood=Cnd|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=1101-1
 13	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	14	det	_	KID=1101-2
 14	uniformità	uniformità	NOUN	_	Gender=Fem	12	obj	_	End=2841.629|KID=1101-3
-15	okay	okay	INTJ	_	_	12	discourse:tag	_	Begin=2841.758|End=2842.235|Intonation=WeaklyRising|KID=1102-0
+15	okay	ok	INTJ	_	_	12	discourse:tag	_	Begin=2841.758|End=2842.235|Intonation=WeaklyRising|KID=1102-0
 
 # sent_id = TOD1005bis_1103_1104_1105a
 # text = i greci avrebbero avuto una loro parola e e i romani una gli assiri un'altra
@@ -9220,7 +9233,7 @@
 3	avrebbero	avere	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	KID=1103-2
 4	avuto	avere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=1103-3
 5	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=1103-4
-6	loro	loro	DET	_	Poss=Yes|PronType=Prs	7	det:poss	_	KID=1103-5
+6	loro	loro	ADJ	_	Poss=Yes|PronType=Prs	7	amod	_	KID=1103-5
 7	parola	parola	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	End=2844.025|Intonation=WeaklyRising|KID=1103-6
 8	e	e	CCONJ	_	_	9	reparandum	_	Begin=2844.2|KID=1104-0
 9	e	e	CCONJ	_	_	11	cc	_	KID=1104-1
@@ -9269,7 +9282,7 @@
 30	che	che	PRON	_	PronType=Rel	32	nsubj	_	Begin=2858.77|KID=1111-0
 31	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	32	aux	_	KID=1111-1
 32	araba	arabo	ADJ	_	Gender=Fem|Number=Sing	29	acl:relcl	_	End=2859.582|KID=1111-2
-33	okay	okay	INTJ	_	_	25	discourse:tag	_	Begin=2860.029|End=2860.411|Intonation=WeaklyRising|KID=1112-0
+33	okay	ok	INTJ	_	_	25	discourse:tag	_	Begin=2860.029|End=2860.411|Intonation=WeaklyRising|KID=1112-0
 
 # sent_id = TOD1005bis_1113
 # text = abbiamo la testimonianza di erodoto abbiamo tutta le scritture safai~ le le l'epigrafia safaitica ismaica
@@ -9284,7 +9297,7 @@
 7	tutta	tutto	DET	_	Gender=Fem|Number=Sing|PronType=Tot	14	det:predet	_	KID=1113-6
 8	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	KID=1113-7
 9	scritture	scrittura	NOUN	_	Gender=Fem|Number=Plur	14	reparandum	_	KID=1113-8
-10	safai~	safai~	X	_	_	9	amod	_	Interrupted=Yes|KID=1113-9
+10	safai~	x	X	_	_	9	amod	_	Interrupted=Yes|KID=1113-9
 11	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	reparandum	_	KID=1113-10
 12	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	reparandum	_	KID=1113-11
 13	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	KID=1113-12|SpaceAfter=No
@@ -9370,7 +9383,7 @@
 22	di	di	ADP	_	_	24	case	_	KID=1125-0a
 23	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	KID=1125-0b
 24	antichità	antichità	NOUN	_	Gender=Fem	20	nmod	_	Begin=2894.576|End=2895.217|Intonation=Falling|KID=1126-0
-25	okay	okay	INTJ	_	_	3	discourse:tag	_	Begin=2895.682|End=2896.144|Intonation=WeaklyRising|KID=1127-0
+25	okay	ok	INTJ	_	_	3	discourse:tag	_	Begin=2895.682|End=2896.144|Intonation=WeaklyRising|KID=1127-0
 
 # sent_id = TOD1005bis_1128_1129_1130
 # text = quelle che oggi sono siria giordania sinai egiziano e nord della penisola araba
@@ -9441,7 +9454,7 @@
 # text_conversationanalysis = e allo:ra, | ci possiamo fermare qui e se abbiamo raggiunto questo punto fondamentale,
 # speaker_id = TO017
 1	e	e	CCONJ	_	_	5	cc	_	Begin=2916.342|KID=1134-0
-2	allora	allora	CCONJ	_	_	5	discourse	_	End=2917.342|Intonation=WeaklyRising|KID=1134-1|Prolonged=Yes
+2	allora	allora	ADV	_	_	5	discourse	_	End=2917.342|Intonation=WeaklyRising|KID=1134-1|Prolonged=Yes
 3	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	5	expl	_	Begin=2918.386|KID=1135-0
 4	possiamo	potere	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=1135-1
 5	fermare	fermare	VERB	_	VerbForm=Inf	0	root	_	KID=1135-2

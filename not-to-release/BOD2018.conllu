@@ -90,7 +90,7 @@
 11	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	KID=7-1
 12	mia	mio	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	KID=7-2
 13	famiglia	famiglia	NOUN	_	Gender=Fem|Number=Sing	7	acl:relcl	_	End=22.63|Intonation=WeaklyRising|KID=7-3
-14	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	15	det:poss	_	Begin=23.11|KID=9-0|OverlappingGroup=0
+14	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	15	amod	_	Begin=23.11|KID=9-0|OverlappingGroup=0
 15	nonna	nonno	NOUN	_	Gender=Fem|Number=Sing	13	conj	_	End=23.93|Intonation=WeaklyRising|KID=9-1
 16	mh	mh	INTJ	_	_	13	discourse:filler	_	Begin=24.725|KID=10-0
 17	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	KID=10-1
@@ -107,7 +107,7 @@
 27	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	29	det	_	KID=10-10b
 28	miei	mio	ADJ	_	_	29	amod	_	KID=10-11
 29	cugini	cugino	NOUN	_	Gender=Masc|Number=Plur	25	nmod	_	KID=10-12
-30	quindi	quindi	CCONJ	_	_	32	cc	_	KID=10-13
+30	quindi	quindi	ADV	_	_	32	advmod	_	KID=10-13
 31	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	32	expl	_	KID=10-14
 32	sono	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	KID=10-15
 33	cinque	cinque	NUM	_	NumType=Card	34	nummod	_	KID=10-16
@@ -309,7 +309,7 @@
 16	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	17	expl	_	Begin=73.436|KID=24-0|SpaceAfter=No
 17	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	reparandum	_	KID=24-1|Prolonged=Yes
 18	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	reparandum	_	KID=24-2
-19	so~	so~	X	_	_	18	dep	_	ExtLemma=solo|ExtUPOS=ADV|Interrupted=Yes|KID=24-3
+19	so~	x	X	_	_	18	dep	_	ExtLemma=solo|ExtUPOS=ADV|Interrupted=Yes|KID=24-3
 20	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	21	expl	_	KID=24-4|SpaceAfter=No
 21	era	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=24-5
 22	solo	solo	ADV	_	_	21	advmod	_	KID=24-6
@@ -332,7 +332,7 @@
 2	dopo	dopo	ADV	_	_	4	advmod	_	KID=24-15
 3	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	KID=24-16
 4	costruito	costruire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=24-17
-5	delle	delle	DET	_	_	6	det	_	KID=24-18
+5	delle	del	DET	_	_	6	det	_	KID=24-18
 6	villette	villa	NOUN	_	_	4	obj	_	KID=24-19
 7	sopra	sopra	ADP	_	_	8	case	_	KID=24-20
 8	casa	casa	NOUN	_	Gender=Fem|Number=Sing	4	obl	_	KID=24-21
@@ -396,7 +396,7 @@
 11	e	e	CCONJ	_	_	16	cc	_	Begin=99.277|KID=29-0
 12	in	in	ADP	_	_	13	case	_	KID=29-1
 13	realtà	realtà	NOUN	_	Gender=Fem	16	obl	_	KID=29-2
-14	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	16	expl	_	KID=29-3
+14	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	16	expl	_	KID=29-3
 15	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	16	iobj	_	KID=29-4
 16	son	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	parataxis	_	KID=29-5
 17	due	due	NUM	_	NumType=Card	16	nsubj	_	End=100.75|Intonation=WeaklyRising|KID=29-6|Prolonged=Yes
@@ -429,7 +429,7 @@
 43	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	44	det	_	KID=31-13|Prolonged=Yes
 44	parte	parte	NOUN	_	Gender=Fem|Number=Sing	41	orphan	_	KID=31-14
 45	da	da	ADP	_	_	47	case	_	KID=31-15
-46	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	47	det:poss	_	KID=31-16
+46	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	47	amod	_	KID=31-16
 47	nonna	nonno	NOUN	_	Gender=Fem|Number=Sing	44	obl:agent	_	KID=31-17
 48	e	e	CCONJ	_	_	52	cc	_	KID=31-18
 49-50	dai	_	_	_	_	_	_	_	KID=31-19
@@ -446,16 +446,16 @@
 59	famiglia	famiglia	NOUN	_	Gender=Fem|Number=Sing	55	obl:agent	_	End=115.32|Intonation=WeaklyRising|KID=31-28
 60	e	e	CCONJ	_	_	64	cc	_	Begin=115.761|KID=32-0|Prolonged=Yes
 61	intorno	intorno	ADV	_	_	64	advmod	_	KID=32-1
-62	comunque	comunque	CCONJ	_	_	64	advmod	_	KID=32-2
+62	comunque	comunque	ADV	_	_	64	advmod	_	KID=32-2
 63	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	64	expl	_	KID=32-3|SpaceAfter=No
 64	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	KID=32-4
 65	campagna	campagna	NOUN	_	Gender=Fem|Number=Sing	64	nsubj	_	End=119.07|Intonation=Falling|KID=32-5
-66	quindi	quindi	CCONJ	_	_	74	cc	_	Begin=119.576|KID=34-0|OverlappingGroup=3|Prolonged=Yes
+66	quindi	quindi	ADV	_	_	74	advmod	_	Begin=119.576|KID=34-0|OverlappingGroup=3|Prolonged=Yes
 67	ehm	ehm	INTJ	_	_	74	discourse:filler	_	KID=34-1|Prolonged=Yes
 68	per	per	ADP	_	_	69	case	_	KID=34-2
 69	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	74	obl	_	KID=34-3
 70	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	71	cop	_	KID=34-4
-71	immer~	immer~	X	_	_	74	reparandum	_	ExtLemma=immerso|ExtUPOS=ADJ|Interrupted=Yes|KID=34-5
+71	immer~	x	X	_	_	74	reparandum	_	ExtLemma=immerso|ExtUPOS=ADJ|Interrupted=Yes|KID=34-5
 72	cioè	cioè	CCONJ	_	_	74	discourse	_	KID=34-6
 73	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	74	cop	_	KID=34-7
 74	immersa	immerso	ADJ	_	Gender=Fem|Number=Sing	64	conj	_	KID=34-8
@@ -539,7 +539,7 @@
 20	famiglia	famiglia	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	KID=37-18|Prolonged=Yes
 21	non	non	ADV	_	PronType=Neg	23	advmod	_	KID=37-19
 22	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	KID=37-20
-23	paren~	paren~	X	_	_	28	reparandum	_	Interrupted=Yes|KID=37-21
+23	paren~	x	X	_	_	28	reparandum	_	Interrupted=Yes|KID=37-21
 24	cioè	cioè	CCONJ	_	_	28	cc	_	KID=37-22
 25	non	non	ADV	_	PronType=Neg	28	advmod	_	KID=37-23|Prolonged=Yes
 26	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	KID=37-24
@@ -549,9 +549,9 @@
 30	primo	primo	NUM	_	_	31	nummod	_	KID=37-28
 31	grado	grado	NOUN	_	Gender=Masc|Number=Sing	28	nmod	_	KID=37-29
 32	ma	ma	CCONJ	_	_	38	cc	_	KID=37-30
-33	comunque	comunque	CCONJ	_	_	38	advmod	_	KID=37-31
+33	comunque	comunque	ADV	_	_	38	advmod	_	KID=37-31
 34	di	di	ADP	_	_	35	case	_	KID=37-32
-35	secron~	secron~	X	_	_	38	reparandum	_	ExtLemma=secondo|ExtUPOS=NUM|Interrupted=Yes|KID=37-33
+35	secron~	x	X	_	_	38	reparandum	_	ExtLemma=secondo|ExtUPOS=NUM|Interrupted=Yes|KID=37-33
 36	di	di	ADP	_	_	38	case	_	KID=37-34
 37	secondo	secondo	NUM	_	_	38	nummod	_	KID=37-35
 38	grado	grado	NOUN	_	Gender=Masc|Number=Sing	31	conj	_	KID=37-36
@@ -611,8 +611,8 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	okay	ok	INTJ	_	_	7	discourse	_	Backchannel=BOD2018_39_40::16|Begin=164.9|KID=41-0
-2	però	però	CCONJ	_	_	7	advmod	_	KID=41-1
-3	comunque	comunque	CCONJ	_	_	7	advmod	_	KID=41-2|Prolonged=Yes
+2	però	però	ADV	_	_	7	advmod	_	KID=41-1
+3	comunque	comunque	ADV	_	_	7	advmod	_	KID=41-2|Prolonged=Yes
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	End=166.7|Intonation=WeaklyRising|KID=41-3|Prolonged=Yes
 5	cioè	cioè	CCONJ	_	_	7	discourse	_	Begin=166.99|KID=42-0
 6	un'	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=42-1|SpaceAfter=No
@@ -629,7 +629,7 @@
 2	sì	sì	ADV	_	_	1	conj	_	KID=43-1|OverlappingGroup=4
 3	sì	sì	ADV	_	_	1	conj	_	KID=43-2|OverlappingGroup=4
 4	sì	sì	ADV	_	_	1	conj	_	KID=43-3|OverlappingGroup=4
-5	certo	certo	ADV	_	_	1	conj	_	End=169.83|KID=43-4|OverlappingGroup=4|Prolonged=Yes
+5	certo	certo	ADJ	_	Gender=Masc|Number=Sing	1	conj	_	End=169.83|KID=43-4|OverlappingGroup=4|Prolonged=Yes
 
 # sent_id = BOD2018_44
 # text = cioè non stia~ cioè non festeggiamo feste insieme non stiamo molto insieme in generale però se ci incontriamo fuori da casa ci salutiamo ci chiediamo come stiamo e
@@ -638,7 +638,7 @@
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	3	cc	_	Begin=170.135|KID=44-0
 2	non	non	ADV	_	PronType=Neg	3	advmod	_	KID=44-1
-3	stia~	stia~	X	_	_	6	reparandum	_	Interrupted=Yes|KID=44-2
+3	stia~	x	X	_	_	6	reparandum	_	Interrupted=Yes|KID=44-2
 4	cioè	cioè	CCONJ	_	_	6	cc	_	KID=44-3
 5	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=44-4
 6	festeggiamo	festeggiare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=44-5|Prolonged=Yes
@@ -650,7 +650,7 @@
 12	insieme	insieme	ADV	_	_	10	advmod	_	KID=44-11
 13	in	in	ADP	_	_	14	case	_	KID=44-12
 14	generale	generale	NOUN	_	_	10	obl	_	KID=44-13
-15	però	però	CCONJ	_	_	23	cc	_	KID=44-14
+15	però	però	ADV	_	_	23	advmod	_	KID=44-14
 16	se	se	SCONJ	_	_	18	mark	_	KID=44-15
 17	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	18	expl	_	KID=44-16
 18	incontriamo	incontrare	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	23	advcl	_	KID=44-17|Prolonged=Yes
@@ -752,7 +752,7 @@
 25	riscalda	riscaldare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	conj	_	KID=50-11
 26	prima	prima	ADV	_	_	25	advmod	_	KID=50-12
 27	e	e	CCONJ	_	_	31	cc	_	End=205.17|Intonation=WeaklyRising|KID=50-13|Prolonged=Yes
-28	quindi	quindi	CCONJ	_	_	31	cc	_	Begin=205.993|KID=51-0
+28	quindi	quindi	ADV	_	_	31	advmod	_	Begin=205.993|KID=51-0
 29	anche	anche	ADV	_	_	31	advmod	_	KID=51-1
 30	in	in	ADP	_	_	31	case	_	KID=51-2
 31	inverno	inverno	NOUN	_	Gender=Masc|Number=Sing	26	conj	_	KID=51-3|Prolonged=Yes
@@ -814,7 +814,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	7	cc	_	Begin=224.028|KID=56-0|Prolonged=Yes
-2	però	però	CCONJ	_	_	7	discourse	_	KID=56-1
+2	però	però	ADV	_	_	7	discourse	_	KID=56-1
 3	in	in	ADP	_	_	4	case	_	KID=56-2
 4	realtà	realtà	NOUN	_	Gender=Fem	7	obl	_	KID=56-3
 5	non	non	ADV	_	PronType=Neg	7	advmod	_	KID=56-4
@@ -833,7 +833,7 @@
 18	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	conj	_	KID=57-1
 19	in	in	ADP	_	_	20	case	_	KID=57-2
 20	realtà	realtà	NOUN	_	Gender=Fem	18	obl	_	KID=57-3
-21	un~	un~	X	_	_	22	reparandum	_	ExtLemma=uno|ExtUPOS=DET|Interrupted=Yes|KID=57-4
+21	un~	x	X	_	_	22	reparandum	_	ExtLemma=uno|ExtUPOS=DET|Interrupted=Yes|KID=57-4
 22	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	23	det	_	KID=57-5
 23	stanza	stanza	NOUN	_	Gender=Fem|Number=Sing	18	obj	_	KID=57-6
 24	preferita	preferito	ADJ	_	Gender=Fem|Number=Sing	23	acl	_	End=232.62|Intonation=WeaklyRising|KID=57-7|OverlappingGroup=8|Prolonged=Yes
@@ -848,7 +848,7 @@
 3	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	4	iobj	_	KID=58-2|Volume=Low
 4	sa	sapere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=58-3|Volume=Low
 5	che	che	SCONJ	_	_	8	mark	_	KID=58-4|Volume=Low
-6	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=58-5|Volume=Low
+6	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=58-5|Volume=Low
 7	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	8	obj	_	KID=58-6|SpaceAfter=No|Volume=Low
 8	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	ccomp	_	End=233.66|Intonation=Falling|KID=58-7|Volume=Low
 9	anche	anche	ADV	_	_	10	advmod	_	Begin=234.49|KID=59-0
@@ -871,11 +871,11 @@
 26	rifatta	rifare	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	17	advcl	_	KID=60-3
 27	da	da	ADP	_	_	28	case	_	KID=60-4
 28	poco	poco	ADV	_	_	26	advmod	_	KID=60-5
-29	quindi	quindi	CCONJ	_	_	32	mark	_	KID=60-6
+29	quindi	quindi	ADV	_	_	32	advmod	_	KID=60-6
 30	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	KID=60-7
 31	molto	molto	ADV	_	_	32	advmod	_	KID=60-8
 32	moderna	moderno	ADJ	_	Gender=Fem|Number=Sing	26	advcl	_	KID=60-9|Prolonged=Yes
-33	invece	invece	CCONJ	_	_	37	cc	_	KID=60-10
+33	invece	invece	ADV	_	_	37	advmod	_	KID=60-10
 34	prima	prima	ADV	_	_	37	advmod	_	KID=60-11
 35	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	37	cop	_	KID=60-12
 36	tutta	tutto	ADV	_	_	37	advmod	_	KID=60-13
@@ -922,10 +922,10 @@
 21	pure	pure	ADV	_	_	20	advmod	_	KID=62-10
 22	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	KID=62-11
 23	divanetto	divano	NOUN	_	_	20	nsubj	_	End=251.31|Intonation=WeaklyRising|KID=62-12
-24	però	però	CCONJ	_	_	29	cc	_	Begin=253.0|KID=64-0
+24	però	però	ADV	_	_	29	advmod	_	Begin=253.0|KID=64-0
 25	adesso	adesso	ADV	_	_	29	advmod	_	KID=64-1
 26	non	non	ADV	_	PronType=Neg	29	advmod	_	KID=64-2
-27	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	29	expl	_	KID=64-3
+27	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	29	expl	_	KID=64-3
 28	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	29	obj	_	KID=64-4|SpaceAfter=No
 29	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	conj	_	End=253.81|KID=64-5
 
@@ -992,7 +992,7 @@
 12	[TOWN_NAME]	@nomepaese	PROPN	_	_	14	nsubj	_	Anonymized=Yes|KID=68-8
 13	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	KID=68-9
 14	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	10	parataxis	_	End=271.13|Intonation=Falling|KID=68-10
-15	quindi	quindi	CCONJ	_	_	18	mark	_	Begin=271.485|KID=69-0
+15	quindi	quindi	ADV	_	_	18	advmod	_	Begin=271.485|KID=69-0
 16	appena	appena	ADV	_	_	18	advmod	_	KID=69-1
 17	ti	ti	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	18	expl	_	KID=69-2
 18	sposti	spostare	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	advcl	_	KID=69-3
@@ -1054,7 +1054,7 @@
 5	in	in	ADP	_	_	7	case	_	KID=71-4
 6	quella	quello	DET	_	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	KID=71-5
 7	zona	zona	NOUN	_	Gender=Fem|Number=Sing	3	obl	_	KID=71-6
-8	quindi	quindi	CCONJ	_	_	11	mark	_	KID=71-7
+8	quindi	quindi	ADV	_	_	11	advmod	_	KID=71-7
 9	per	per	ADP	_	_	10	case	_	KID=71-8|OverlappingGroup=9
 10	forza	forza	NOUN	_	Gender=Fem|Number=Sing	11	obl	_	KID=71-9
 11	vai	andare	NOUN	_	_	3	advcl	_	KID=71-10
@@ -1068,8 +1068,8 @@
 # conversation_id = BOD2018
 1	okay	ok	INTJ	_	_	8	discourse	_	Begin=288.702|End=289.302|KID=72-0|OverlappingGroup=9
 2	per	per	ADP	_	_	3	case	_	Begin=289.727|KID=73-0|OverlappingGroup=10
-3	for~	for~	X	_	_	6	reparandum	_	Interrupted=Yes|KID=73-1|OverlappingGroup=10
-4	quindi	quindi	CCONJ	_	_	8	discourse	_	KID=73-2|OverlappingGroup=10
+3	for~	x	X	_	_	6	reparandum	_	Interrupted=Yes|KID=73-1|OverlappingGroup=10
+4	quindi	quindi	ADV	_	_	8	discourse	_	KID=73-2|OverlappingGroup=10
 5	per	per	ADP	_	_	6	case	_	KID=73-3|OverlappingGroup=10
 6	forza	forza	NOUN	_	Gender=Fem|Number=Sing	8	obl	_	KID=73-4|OverlappingGroup=10
 7	devi	dovere	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	8	aux	_	KID=73-5
@@ -1125,7 +1125,7 @@
 37	poi	poi	ADV	_	_	43	advmod	_	KID=75-28
 38	di	di	ADP	_	_	39	case	_	KID=75-29
 39	sera	sera	NOUN	_	Gender=Fem|Number=Sing	43	obl	_	KID=75-30
-40	comunque	comunque	CCONJ	_	_	43	discourse	_	KID=75-31|Prolonged=Yes
+40	comunque	comunque	ADV	_	_	43	discourse	_	KID=75-31|Prolonged=Yes
 41	son	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	43	cop	_	KID=75-32
 42	delle	del	DET	_	Gender=Fem|Number=Plur|PronType=Ind	43	det	_	KID=75-33
 43	strade	strada	NOUN	_	Gender=Fem|Number=Plur	35	advcl	_	KID=75-34|Prolonged=Yes
@@ -1143,7 +1143,7 @@
 4	a	a	ADP	_	_	5	case	_	KID=76-3
 5	piedi	piede	NOUN	_	Gender=Masc|Number=Plur	3	obl	_	End=310.64|Intonation=Falling|KID=76-4
 6	e	e	CCONJ	_	_	9	cc	_	Begin=311.545|KID=77-0|Prolonged=Yes
-7	quindi	quindi	CCONJ	_	_	9	advmod	_	KID=77-1
+7	quindi	quindi	ADV	_	_	9	advmod	_	KID=77-1
 8	sì	sì	ADV	_	_	9	discourse	_	KID=77-2
 9	prendo	prendere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	KID=77-3
 10	sempre	sempre	ADV	_	_	9	advmod	_	KID=77-4
@@ -1180,7 +1180,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	eh	eh	INTJ	_	_	4	discourse	_	Begin=322.603|KID=80-0
-2	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=80-1
+2	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=80-1
 3	li	li	PRON	_	Clitic=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	obj	_	KID=80-2
 4	avete	avere	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	KID=80-3
 5	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	_	KID=80-4
@@ -1192,7 +1192,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=323.625|KID=81-0|OverlappingGroup=12|Prolonged=Yes
-2	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=81-1
+2	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=81-1
 3	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	4	iobj	_	KID=81-2
 4	sono	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	KID=81-3
 5	pochi	poco	ADJ	_	Gender=Masc|Number=Plur	4	advmod	_	KID=81-4|Prolonged=Yes
@@ -1206,7 +1206,7 @@
 13	mezz'	mezzo	ADJ	_	Number=Sing	14	amod	_	KID=81-12|SpaceAfter=No
 14	ora	ora	NOUN	_	Gender=Fem|Number=Sing	11	conj	_	KID=81-13|Prolonged=Yes
 15	così	così	ADV	_	_	7	discourse	_	KID=81-14
-16	quindi	quindi	CCONJ	_	_	22	mark	_	KID=81-15
+16	quindi	quindi	ADV	_	_	22	advmod	_	KID=81-15
 17	in	in	ADP	_	_	18	case	_	KID=81-16
 18	realtà	realtà	NOUN	_	Gender=Fem	22	obl	_	KID=81-17
 19	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	KID=81-18
@@ -1235,7 +1235,7 @@
 9	ero	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	11	cop	_	KID=82-8
 10	più	più	ADV	_	_	11	advmod	_	KID=82-9
 11	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	4	advcl	_	KID=82-10|Prolonged=Yes
-12	però	però	CCONJ	_	_	15	cc	_	KID=82-11|Prolonged=Yes
+12	però	però	ADV	_	_	15	advmod	_	KID=82-11|Prolonged=Yes
 13	cioè	cioè	CCONJ	_	_	15	discourse	_	KID=82-12
 14	generalmente	generalmente	ADV	_	_	15	advmod	_	KID=82-13
 15	preferisco	preferire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	KID=82-14
@@ -1280,7 +1280,7 @@
 29	a	a	ADP	_	_	30	case	_	KID=83-26
 30	casa	casa	NOUN	_	Gender=Fem|Number=Sing	34	obl	_	KID=83-27
 31	non	non	ADV	_	PronType=Neg	34	advmod	_	KID=83-28
-32	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	34	expl	_	KID=83-29
+32	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	34	expl	_	KID=83-29
 33	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	34	obj	_	KID=83-30|SpaceAfter=No
 34	avevo	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	17	conj	_	KID=83-31
 35	non	non	ADV	_	PronType=Neg	36	advmod	_	KID=83-32
@@ -1293,7 +1293,7 @@
 # text_conversationanalysis = quindi: sì sono molto legata alla macchina e agli spostamenti in [macchina] ((ride))
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	5	advmod	_	Begin=347.15|KID=84-0|Prolonged=Yes
+1	quindi	quindi	ADV	_	_	5	advmod	_	Begin=347.15|KID=84-0|Prolonged=Yes
 2	sì	sì	ADV	_	_	5	discourse	_	KID=84-1
 3	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	_	KID=84-2
 4	molto	molto	ADV	_	_	5	advmod	_	KID=84-3
@@ -1315,10 +1315,10 @@
 # text_conversationanalysis = [si: anch' io] | infatti anch' io sto un po' fuori dal centro:, cioè io abito in questa frazione: e anche solo per arrivare nel paese vero e proprio, | se dovessi anda' a piedi ci metterei tipo: mezz' ora, | e: quindi prendo sempre la macchina
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	si	sì	INTJ	_	_	0	root	_	Begin=350.42|KID=85-0|OverlappingGroup=13|Prolonged=Yes
+1	si	sì	ADV	_	_	0	root	_	Begin=350.42|KID=85-0|OverlappingGroup=13|Prolonged=Yes
 2	anch'	anche	ADV	_	_	3	advmod	_	KID=85-1|OverlappingGroup=13|SpaceAfter=No
 3	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	1	conj	_	End=351.07|KID=85-2|OverlappingGroup=13
-4	infatti	infatti	CCONJ	_	_	7	advmod	_	Begin=351.93|KID=86-0
+4	infatti	infatti	ADV	_	_	7	advmod	_	Begin=351.93|KID=86-0
 5	anch'	anche	ADV	_	_	6	advmod	_	KID=86-1|SpaceAfter=No
 6	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	KID=86-2
 7	sto	stare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	conj	_	KID=86-3
@@ -1358,7 +1358,7 @@
 39	mezz'	mezzo	ADJ	_	Number=Sing	40	amod	_	KID=87-8|SpaceAfter=No
 40	ora	ora	NOUN	_	Gender=Fem|Number=Sing	37	obl	_	End=361.74|Intonation=WeaklyRising|KID=87-9
 41	e	e	CCONJ	_	_	43	cc	_	Begin=362.775|KID=89-0|Prolonged=Yes
-42	quindi	quindi	CCONJ	_	_	43	cc	_	KID=89-1
+42	quindi	quindi	ADV	_	_	43	advmod	_	KID=89-1
 43	prendo	prendere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	37	conj	_	KID=89-2
 44	sempre	sempre	ADV	_	_	43	advmod	_	KID=89-3
 45	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	46	det	_	KID=89-4
@@ -1408,7 +1408,7 @@
 9	motorino	motorino	NOUN	_	Gender=Masc|Number=Sing	7	obj	_	KID=90-8
 10	quando	quando	SCONJ	_	_	11	mark	_	KID=90-9
 11	ero	essere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	16	reparandum	_	KID=90-10|Prolonged=Yes
-12	cioè	cioere	CCONJ	_	_	16	discourse	_	KID=90-11
+12	cioè	cioè	CCONJ	_	_	16	discourse	_	KID=90-11
 13-14	dai	_	_	_	_	_	_	_	KID=90-12
 13	da	da	ADP	_	_	16	case	_	KID=90-12a
 14	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	KID=90-12b
@@ -1444,7 +1444,7 @@
 # text_conversationanalysis = quindi::: mh:: | cioè preferisco: spostarmi per i cavoli miei senza:: stare [(sempre agli) altri].
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	4	discourse	_	Begin=376.97|KID=92-0|Prolonged=Yes
+1	quindi	quindi	ADV	_	_	4	discourse	_	Begin=376.97|KID=92-0|Prolonged=Yes
 2	mh	mh	INTJ	_	_	4	discourse:filler	_	End=379.27|KID=92-1|Prolonged=Yes
 3	cioè	cioè	CCONJ	_	_	4	discourse	_	Begin=379.9|KID=93-0
 4	preferisco	preferire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=93-1|Prolonged=Yes
@@ -1490,7 +1490,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	ah	ah	INTJ	_	_	0	root	_	Begin=387.1|KID=95-0|OverlappingGroup=16
-2	ecco	ecco	INTJ	_	_	1	discourse	_	KID=95-1
+2	ecco	ecco	ADV	_	_	1	discourse	_	KID=95-1
 3	vedi	vedere	VERB	_	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	discourse	_	End=388.52|Intonation=Rising|KID=95-2
 
 # sent_id = BOD2018_96
@@ -1511,7 +1511,7 @@
 # text_conversationanalysis = ma:do' ((ride))
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	mado'	mado'	INTJ	_	_	0	root	_	Begin=390.365|End=391.03|KID=97-0|Truncated=Yes
+1	mado'	Madonna	PROPN	_	_	0	root	_	Begin=390.365|End=391.03|KID=97-0|Truncated=Yes
 
 # sent_id = BOD2018_98
 # text = che poi [TOWN_NAME] è fatta tut~ cioè tutta in salita son scomode le strade
@@ -1523,7 +1523,7 @@
 3	[TOWN_NAME]	@nomepaese	PROPN	_	_	5	nsubj	_	Anonymized=Yes|KID=98-2
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	KID=98-3
 5	fatta	fare	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=98-4
-6	tut~	tut~	X	_	_	8	reparandum	_	ExtLemma=tutto|ExtUPOS=ADJ|Interrupted=Yes|KID=98-5
+6	tut~	x	X	_	_	8	reparandum	_	ExtLemma=tutto|ExtUPOS=ADJ|Interrupted=Yes|KID=98-5
 7	cioè	cioè	CCONJ	_	_	8	discourse	_	KID=98-6
 8	tutta	tutto	ADJ	_	Gender=Fem|Number=Sing	10	advmod	_	KID=98-7
 9	in	in	ADP	_	_	10	case	_	KID=98-8
@@ -1558,7 +1558,7 @@
 10	salita	salita	NOUN	_	Gender=Fem|Number=Sing	4	ccomp	_	KID=100-9
 11	e	e	CCONJ	_	_	12	cc	_	KID=100-10
 12	discesa	discesa	NOUN	_	Gender=Fem|Number=Sing	10	conj	_	End=400.89|Intonation=Falling|KID=100-11
-13	però	però	CCONJ	_	_	22	cc	_	Begin=401.215|KID=101-0|Prolonged=Yes
+13	però	però	ADV	_	_	22	advmod	_	Begin=401.215|KID=101-0|Prolonged=Yes
 14	fuori	fuori	ADV	_	_	22	advmod	_	KID=101-1|Prolonged=Yes
 15	tutta	tutto	DET	_	Gender=Fem|Number=Sing|PronType=Tot	17	det:predet	_	KID=101-2
 16	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	KID=101-3
@@ -1589,12 +1589,12 @@
 4	in	in	ADP	_	_	5	case	_	KID=103-3
 5	bici	bici	NOUN	_	Gender=Fem	3	obl	_	KID=103-4|Prolonged=Yes
 6	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	KID=103-5
-7	diver~	diver~	X	_	_	11	reparandum	_	Interrupted=Yes|KID=103-6
+7	diver~	x	X	_	_	11	reparandum	_	Interrupted=Yes|KID=103-6
 8	cioè	cioè	CCONJ	_	_	11	discourse	_	KID=103-7|Prolonged=Yes
 9	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	KID=103-8
 10	più	più	ADV	_	_	11	advmod	_	KID=103-9
 11	difficile	difficile	ADJ	_	Number=Sing	0	root	_	End=411.88|Intonation=Falling|KID=103-10
-12	però	però	CCONJ	_	_	21	cc	_	Begin=412.45|KID=104-0|Prolonged=Yes
+12	però	però	ADV	_	_	21	advmod	_	Begin=412.45|KID=104-0|Prolonged=Yes
 13	in	in	ADP	_	_	14	case	_	KID=104-1
 14	motorino	motorino	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	Intonation=WeaklyRising|KID=104-2|Prolonged=Yes
 15	in	in	ADP	_	_	16	case	_	KID=104-3
@@ -1605,7 +1605,7 @@
 20	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	21	expl	_	KID=104-8
 21	fan	fare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	KID=104-9|Truncated=Yes
 22	tranquillamente	tranquillamente	ADV	_	_	21	advmod	_	KID=104-10
-23	ecco	ecco	INTJ	_	_	21	discourse	_	KID=104-11|Prolonged=Yes
+23	ecco	ecco	ADV	_	_	21	discourse	_	KID=104-11|Prolonged=Yes
 24	cioè	cioè	CCONJ	_	_	21	discourse	_	End=416.9|KID=104-12
 25	in	in	ADP	_	_	26	case	_	Begin=417.44|KID=105-0
 26	bici	bici	NOUN	_	Gender=Fem	30	obl	_	KID=105-1
@@ -1620,7 +1620,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	4	cc	_	Begin=420.035|KID=106-0
-2	invece	invece	CCONJ	_	_	4	advmod	_	KID=106-1
+2	invece	invece	ADV	_	_	4	advmod	_	KID=106-1
 3	adesso	adesso	ADV	_	_	4	advmod	_	KID=106-2|Prolonged=Yes
 4	stai	stare	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	KID=106-3
 5	a	a	ADP	_	_	6	case	_	KID=106-4
@@ -1753,7 +1753,7 @@
 9	coinquiline	coinquile	NOUN	_	_	7	obj	_	KID=119-8
 10	in	in	ADP	_	_	11	case	_	KID=119-9
 11	realtà	realtà	NOUN	_	Gender=Fem	7	obl	_	End=449.3|Intonation=WeaklyRising|KID=119-10
-12	però	però	CCONJ	_	_	21	cc	_	Begin=450.19|KID=120-0|Prolonged=Yes
+12	però	però	ADV	_	_	21	advmod	_	Begin=450.19|KID=120-0|Prolonged=Yes
 13	anche	anche	ADV	_	ExtPos=SCONJ	17	mark	_	KID=120-1|Prolonged=Yes
 14	se	se	SCONJ	_	_	13	fixed	_	KID=120-2
 15	ero	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	17	cop	_	KID=120-3
@@ -1792,7 +1792,7 @@
 48	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	49	cop	_	KID=122-10
 49	familiare	familiare	ADJ	_	Number=Sing	43	conj	_	KID=122-11|Prolonged=Yes
 50	e	e	CCONJ	_	_	53	cc	_	KID=122-12
-51	comunque	comunque	CCONJ	_	_	53	advmod	_	KID=122-13
+51	comunque	comunque	ADV	_	_	53	advmod	_	KID=122-13
 52	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	53	expl	_	KID=122-14|SpaceAfter=No
 53	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	49	conj	_	KID=122-15
 54	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	55	det	_	KID=122-16
@@ -1824,7 +1824,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	okay	ok	INTJ	_	_	7	discourse	_	Backchannel=BOD2018_123b::5|Begin=474.43|KID=124-0
-2	quindi	quindi	CCONJ	_	_	7	discourse	_	KID=124-1
+2	quindi	quindi	ADV	_	_	7	discourse	_	KID=124-1
 3	eran	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	7	cop	_	KID=124-2|Truncated=Yes
 4	sala	sala	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	KID=124-3
 5	e	e	CCONJ	_	_	6	cc	_	KID=124-4
@@ -1867,18 +1867,18 @@
 # text_conversationanalysis = quindi in realtà era piccolina però: era: ristrutturata da qualche anno quindi:: era una bella casa abbastanza nuova almeno internamente:, esternamente no perché era gli edifici degli anni settanta che hanno costruito in centro.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	5	cc	_	Begin=483.025|KID=126-0
+1	quindi	quindi	ADV	_	_	5	advmod	_	Begin=483.025|KID=126-0
 2	in	in	ADP	_	_	3	case	_	KID=126-1
 3	realtà	realtà	NOUN	_	Gender=Fem	5	obl	_	KID=126-2
 4	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	KID=126-3
 5	piccolina	piccolo	ADJ	_	_	0	root	_	KID=126-4
-6	però	però	CCONJ	_	_	8	mark	_	KID=126-5|Prolonged=Yes
+6	però	però	ADV	_	_	8	advmod	_	KID=126-5|Prolonged=Yes
 7	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	aux:pass	_	KID=126-6|Prolonged=Yes
 8	ristrutturata	ristrutturare	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	5	conj	_	KID=126-7
 9	da	da	ADP	_	_	11	case	_	KID=126-8
 10	qualche	qualche	DET	_	PronType=Ind	11	det	_	KID=126-9
 11	anno	anno	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	KID=126-10
-12	quindi	quindi	CCONJ	_	_	16	cc	_	KID=126-11|Prolonged=Yes
+12	quindi	quindi	ADV	_	_	16	advmod	_	KID=126-11|Prolonged=Yes
 13	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	16	cop	_	KID=126-12
 14	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	KID=126-13
 15	bella	bello	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	KID=126-14
@@ -1990,7 +1990,7 @@
 8	via	via	NOUN	_	_	14	nsubj	_	KID=134-7
 9	[PLACE_NAME]	@nomeluogo	PROPN	_	_	8	nmod	_	Anonymized=Yes|KID=134-8
 10	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	KID=134-9
-11	una	una	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	reparandum	_	KID=134-10|Prolonged=Yes
+11	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	reparandum	_	KID=134-10|Prolonged=Yes
 12	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	KID=134-11
 13	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	KID=134-12
 14	via	via	NOUN	_	_	0	root	_	KID=134-13
@@ -2009,12 +2009,12 @@
 # text_conversationanalysis = cioè: le vie sto:riche sono: | dai zambo:ni:, [ca]stiglio:ne, san vitale, insomma cioè quello è il centro: piazza maggiore così.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	cioè	cioè	ADV	_	_	7	cc	_	Begin=521.025|KID=135-0|Prolonged=Yes
+1	cioè	cioè	CCONJ	_	_	7	cc	_	Begin=521.025|KID=135-0|Prolonged=Yes
 2	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	3	det	_	KID=135-1
 3	vie	vie	NOUN	_	_	7	nsubj	_	KID=135-2
 4	storiche	storico	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	KID=135-3|Prolonged=Yes
 5	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	End=523.12|KID=135-4|Prolonged=Yes
-6	dai	dai	VERB	_	_	7	discourse	_	KID=136-0
+6	dai	dare	VERB	_	_	7	discourse	_	KID=136-0
 7	zamboni	Zamboni	PROPN	_	_	0	root	_	Intonation=WeaklyRising|KID=136-1|Prolonged=Yes
 8	castiglione	Castiglione	PROPN	_	_	7	conj	_	Intonation=WeaklyRising|KID=136-2|OverlappingGroup=22|Prolonged=Yes
 9	san	San	PROPN	_	_	7	conj	_	KID=136-3
@@ -2085,7 +2085,7 @@
 1	poi	poi	ADV	_	_	6	advmod	_	Begin=542.48|KID=141-0|Prolonged=Yes
 2	ehm	ehm	INTJ	_	_	6	discourse:filler	_	End=543.77|KID=141-1|Prolonged=Yes
 3	e	e	CCONJ	_	_	6	cc	_	Begin=544.8|KID=142-0
-4	quindi	quindi	CCONJ	_	_	6	discourse	_	KID=142-1
+4	quindi	quindi	ADV	_	_	6	discourse	_	KID=142-1
 5	hai	avere	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	aux	_	KID=142-2
 6	vissuto	vivere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=142-3
 7	sempre	sempre	ADV	_	_	6	advmod	_	KID=142-4
@@ -2115,7 +2115,7 @@
 14	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	16	expl	_	KID=144-4|SpaceAfter=No
 15	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux	_	KID=144-5
 16	stato	essere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	conj	_	KID=144-6
-17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	KID=144-7
+17	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	KID=144-7
 18	periodo	periodo	NOUN	_	Gender=Masc|Number=Sing	16	nsubj	_	KID=144-8
 19	in	in	ADP	_	_	20	case	_	KID=144-9
 20	cui	cui	PRON	_	PronType=Rel	22	obl	_	KID=144-10|Prolonged=Yes
@@ -2138,7 +2138,7 @@
 6	son	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	KID=145-5|Truncated=Yes
 7	tutte	tutto	PRON	_	Gender=Fem|Number=Plur|PronType=Ind	8	nsubj	_	KID=145-6
 8	singole	singolo	ADJ	_	Gender=Fem|Number=Plur	0	root	_	KID=145-7
-9	quindi	quindi	CCONJ	_	_	12	advmod	_	KID=145-8
+9	quindi	quindi	ADV	_	_	12	advmod	_	KID=145-8
 10	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	KID=145-9
 11	più	più	ADV	_	_	12	advmod	_	KID=145-10
 12	facile	facile	ADJ	_	Number=Sing	8	advcl	_	End=564.93|KID=145-11|Prolonged=Yes
@@ -2149,12 +2149,12 @@
 17	anche	anche	ADV	_	_	19	advmod	_	KID=147-4
 18	degli	del	DET	_	_	19	det	_	KID=147-5
 19	uomini	uomo	NOUN	_	Gender=Masc|Number=Plur	16	nsubj	_	Intonation=WeaklyRising|KID=147-6
-20	mentre	mentre	CCONJ	_	_	32	cc	_	KID=147-7
+20	mentre	mentre	SCONJ	_	_	32	mark	_	KID=147-7
 21-22	nell'	_	_	_	_	_	_	_	KID=147-8|SpaceAfter=No
 21	in	in	ADP	_	_	23	case	_	KID=147-8a
 22	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	23	det	_	KID=147-8b
 23	altra	altro	PRON	_	Gender=Fem|Number=Sing|PronType=Ind	32	obl	_	KID=147-9
-24	comunque	comunque	CCONJ	_	_	28	advmod	_	KID=147-10
+24	comunque	comunque	ADV	_	_	28	advmod	_	KID=147-10
 25	essendo	essere	AUX	_	VerbForm=Ger	28	cop	_	KID=147-11
 26	in	in	ADP	_	_	28	case	_	KID=147-12
 27	due	due	NUM	_	NumType=Card	28	nummod	_	KID=147-13
@@ -2258,7 +2258,7 @@
 9	centro	centro	NOUN	_	Gender=Masc|Number=Sing	7	obj	_	KID=153-8
 10	di	di	ADP	_	_	11	case	_	KID=153-9
 11	bologna	Bologna	PROPN	_	_	9	nmod	_	KID=153-10
-12	quindi	quindi	CCONJ	_	_	20	mark	_	KID=153-11|Prolonged=Yes
+12	quindi	quindi	ADV	_	_	20	advmod	_	KID=153-11|Prolonged=Yes
 13	fosse	essere	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	20	advcl	_	KID=153-12
 14	per	per	ADP	_	_	15	case	_	KID=153-13
 15	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	13	obl	_	KID=153-14
@@ -2272,7 +2272,7 @@
 23	perché	perché	SCONJ	_	_	41	mark	_	Begin=599.69|KID=154-0|Prolonged=Yes
 24	questa	questo	DET	_	Gender=Fem|Number=Sing|PronType=Dem	25	det	_	KID=154-1
 25	casa	casa	NOUN	_	Gender=Fem|Number=Sing	28	dislocated	_	KID=154-2
-26	comunque	comunque	CCONJ	_	_	28	advmod	_	KID=154-3
+26	comunque	comunque	ADV	_	_	28	advmod	_	KID=154-3
 27	essendo	essere	AUX	_	VerbForm=Ger	28	cop	_	KID=154-4
 28	zona	zona	NOUN	_	Gender=Fem|Number=Sing	41	advcl	_	KID=154-5
 29	[PLACE_NAME]	@nomeluogo	PROPN	_	_	28	nmod	_	Anonymized=Yes|KID=154-6
@@ -2283,7 +2283,7 @@
 34	centro	centro	NOUN	_	Gender=Masc|Number=Sing	32	obl	_	KID=154-11|Prolonged=Yes
 35	ti	ti	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	36	expl	_	KID=154-12
 36	muovi	muovere	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	41	reparandum	_	KID=154-13
-37	generalmen~	generalmen~	X	_	_	36	dep	_	ExtLemma=generalmente|ExtUPOS=ADV|Interrupted=Yes|KID=154-14
+37	generalmen~	x	X	_	_	36	dep	_	ExtLemma=generalmente|ExtUPOS=ADV|Interrupted=Yes|KID=154-14
 38	cioè	cioè	CCONJ	_	_	41	discourse	_	KID=154-15
 39	ti	ti	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	41	expl	_	KID=154-16
 40	devi	dovere	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	41	aux	_	KID=154-17
@@ -2300,7 +2300,7 @@
 51	in	in	ADP	_	_	52	case	_	KID=154-28
 52	bicicletta	bicicletta	NOUN	_	Gender=Fem|Number=Sing	46	conj	_	KID=154-29
 53	ma	ma	CCONJ	_	_	60	cc	_	KID=154-30
-54	comunque	comunque	CCONJ	_	_	60	advmod	_	KID=154-31
+54	comunque	comunque	ADV	_	_	60	advmod	_	KID=154-31
 55	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	56	det	_	KID=154-32
 56	tempi	tempo	NOUN	_	Gender=Masc|Number=Plur	60	nsubj	_	KID=154-33
 57	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	60	cop	_	KID=154-34
@@ -2314,7 +2314,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	3	cc	_	Begin=614.61|KID=155-0|Prolonged=Yes
-2	quindi	quindi	CCONJ	_	_	3	advmod	_	KID=155-1
+2	quindi	quindi	ADV	_	_	3	advmod	_	KID=155-1
 3	capita	capitare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=155-2
 4	spesso	spesso	ADV	_	_	3	advmod	_	KID=155-3
 5	che	che	SCONJ	_	_	26	mark	_	KID=155-4
@@ -2346,7 +2346,7 @@
 # text_conversationanalysis = mentre prima comunque studiando ingegneri:a io:, | ogni volta che tornavo a casa mi:: mi: cioè passavo per il centro:: e:: e il sol fatto di vede:re il centro anche dieci minuti al giorno comunque mi metteva di buonumore
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	mentre	mentre	CCONJ	_	_	16	advmod	_	Begin=626.22|KID=156-0
+1	mentre	mentre	SCONJ	_	_	16	mark	_	Begin=626.22|KID=156-0
 2	prima	prima	ADV	_	_	16	advmod	_	KID=156-1
 3	comunque	comunque	ADV	_	_	4	advmod	_	KID=156-2
 4	studiando	studiare	VERB	_	VerbForm=Ger	16	advcl	_	KID=156-3
@@ -2381,7 +2381,7 @@
 32	a	a	ADP	_	_	34	case	_	KID=157-25a
 33	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	KID=157-25b
 34	giorno	giorno	NOUN	_	Gender=Masc|Number=Sing	31	nmod	_	KID=157-26
-35	comunque	comunque	CCONJ	_	_	37	advmod	_	KID=157-27
+35	comunque	comunque	ADV	_	_	37	advmod	_	KID=157-27
 36	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	37	expl	_	KID=157-28
 37	metteva	mettere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	16	conj	_	KID=157-29
 38	di	di	ADP	_	_	39	case	_	KID=157-30
@@ -2413,7 +2413,7 @@
 19	molte	molto	ADV	_	_	21	advmod	_	KID=159-8
 20	più	più	ADV	_	_	21	advmod	_	KID=159-9
 21	stanze	stanza	NOUN	_	Gender=Fem|Number=Plur	18	nsubj	_	KID=159-10
-22	quindi	quindi	CCONJ	_	_	26	mark	_	KID=159-11
+22	quindi	quindi	ADV	_	_	26	advmod	_	KID=159-11
 23	ognuno	ognuno	PRON	_	PronType=Ind	26	nsubj	_	KID=159-12
 24	in	in	ADP	_	_	25	case	_	KID=159-13
 25	realtà	realtà	NOUN	_	Gender=Fem	26	obl	_	KID=159-14
@@ -2426,7 +2426,7 @@
 32	e	e	CCONJ	_	_	37	cc	_	Begin=654.37|KID=160-0|Prolonged=Yes
 33	che	che	SCONJ	_	_	37	mark	_	KID=160-1
 34	mh	mh	INTJ	_	_	37	discourse:filler	_	KID=160-2|Prolonged=Yes
-35	comunque	comunque	CCONJ	_	_	37	advmod	_	KID=160-3
+35	comunque	comunque	ADV	_	_	37	advmod	_	KID=160-3
 36	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	37	nsubj	_	KID=160-4
 37	apprezzo	apprezzare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	26	advcl	_	KID=160-5
 38	tanto	tanto	ADV	_	_	37	advmod	_	End=658.9|Intonation=WeaklyRising|KID=160-6|Prolonged=Yes
@@ -2471,7 +2471,7 @@
 10	stata	essere	AUX	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	11	aux:pass	_	KID=162-9
 11	ristrutturata	ristrutturare	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	5	conj	_	KID=162-10
 12	mai	mai	ADV	_	_	11	advmod	_	Intonation=WeaklyRising|KID=162-11|Prolonged=Yes
-13	quindi	quindi	CCONJ	_	_	22	advmod	_	End=669.85|KID=162-12|Prolonged=Yes
+13	quindi	quindi	ADV	_	_	22	advmod	_	End=669.85|KID=162-12|Prolonged=Yes
 14	ehm	ehm	INTJ	_	_	22	discourse:filler	_	Begin=670.32|KID=163-0|Prolonged=Yes
 15	a	a	ADP	_	_	16	case	_	KID=163-1
 16	livello	livello	NOUN	_	Gender=Masc|Number=Sing	22	obl	_	KID=163-2
@@ -2483,7 +2483,7 @@
 22	bella	bello	ADJ	_	Gender=Fem|Number=Sing	5	advcl	_	KID=163-8
 23	ma	ma	CCONJ	_	_	29	cc	_	KID=163-9|Prolonged=Yes
 24	mh	mh	INTJ	_	_	29	discourse:filler	_	End=673.33|KID=163-10|Prolonged=Yes
-25	però	però	CCONJ	_	_	29	advmod	_	Begin=674.03|KID=164-0
+25	però	però	ADV	_	_	29	advmod	_	Begin=674.03|KID=164-0
 26	anche	anche	ADV	_	_	28	advmod	_	KID=164-1
 27	in	in	ADP	_	_	28	case	_	KID=164-2
 28	questa	questo	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	29	obl	_	KID=164-3
@@ -2548,7 +2548,7 @@
 # text_conversationanalysis = a:nzi i primi giorni:, | era stra:no:: che non avessi nessu:no con cui parla' prima di (addormentamme) cioè proprio mi faceva un sacco strano.
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	anzi	anzi	CCONJ	_	_	4	case	_	KID=169-7|Prolonged=Yes
+1	anzi	anzi	ADV	_	_	4	advmod	_	KID=169-7|Prolonged=Yes
 2	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	KID=169-8
 3	primi	primo	NUM	_	_	4	nummod	_	KID=169-9
 4	giorni	giorno	NOUN	_	Gender=Masc|Number=Plur	6	obl	_	End=686.01|Intonation=WeaklyRising|KID=169-10|Prolonged=Yes
@@ -2614,7 +2614,7 @@
 21	anni	anno	NOUN	_	Gender=Masc|Number=Plur	29	reparandum	_	KID=172-20|PaceSlow=Yes|Prolonged=Yes
 22	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	_	KID=172-21
 23	miei	mio	ADJ	_	_	24	amod	_	KID=172-22
-24	pri~	pri~	X	_	_	29	reparandum	_	Interrupted=Yes|KID=172-23
+24	pri~	x	X	_	_	29	reparandum	_	Interrupted=Yes|KID=172-23
 25	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	29	det	_	KID=172-24
 26	miei	mio	ADJ	_	_	29	amod	_	KID=172-25
 27	primi	primo	NUM	_	_	28	nummod	_	KID=172-26
@@ -2647,7 +2647,7 @@
 3	poi	poi	ADV	_	_	6	advmod	_	KID=174-2
 4	sarà	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	6	cop	_	KID=174-3
 5	di	di	ADP	_	_	6	case	_	KID=174-4
-6	fa~	fa~	X	_	_	8	reparandum	_	Interrupted=Yes|KID=174-5
+6	fa~	x	X	_	_	8	reparandum	_	Interrupted=Yes|KID=174-5
 7	cioè	cioè	CCONJ	_	_	11	discourse	_	KID=174-6|Prolonged=Yes
 8	sta	stare	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=174-7
 9	anche	anche	ADV	_	_	8	advmod	_	KID=174-8
@@ -2670,13 +2670,13 @@
 26	spesso	spesso	ADV	_	_	25	advmod	_	KID=174-25
 27	a	a	ADP	_	_	28	case	_	KID=174-26
 28	casa	casa	NOUN	_	Gender=Fem|Number=Sing	25	obl	_	Intonation=WeaklyRising|KID=174-27|Prolonged=Yes
-29	quindi	quindi	CCONJ	_	_	37	mark	_	KID=174-28
-30	comunque	comunque	CCONJ	_	_	37	discourse	_	KID=174-29|OverlappingGroup=24
+29	quindi	quindi	ADV	_	_	37	advmod	_	KID=174-28
+30	comunque	comunque	ADV	_	_	37	discourse	_	KID=174-29|OverlappingGroup=24
 31	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	KID=174-30
 32	weekend	weekend	NOUN	_	_	37	obl	_	KID=174-31
 33	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	KID=174-32
 34	camera	camera	NOUN	_	Gender=Fem|Number=Sing	37	dislocated	_	KID=174-33
-35	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	37	expl	_	KID=174-34
+35	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	37	expl	_	KID=174-34
 36	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	37	obj	_	KID=174-35|SpaceAfter=No
 37	avevo	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	25	advcl	_	KID=174-36
 38	circa	circa	ADV	_	_	37	advmod	_	KID=174-37
@@ -2690,7 +2690,7 @@
 45	anche	anche	ADV	_	_	47	advmod	_	KID=176-4
 46	dei	del	DET	_	Gender=Masc|Number=Plur|PronType=Ind	47	det	_	KID=176-5
 47	momenti	momento	NOUN	_	Gender=Masc|Number=Plur	43	obj	_	KID=176-6
-48	miei	mio	DET	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	47	amod	_	KID=176-7|Prolonged=Yes
+48	miei	mio	ADJ	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	47	amod	_	KID=176-7|Prolonged=Yes
 49	non	non	ADV	_	PronType=Neg	50	advmod	_	KID=176-8
 50	facevo	fare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	37	conj	_	KID=176-9|Prolonged=Yes
 51	difficoltà	difficoltà	NOUN	_	Gender=Fem	50	obj	_	End=725.56|Intonation=Falling|KID=176-10
@@ -2707,7 +2707,7 @@
 # text_conversationanalysis = però: sì diciamo che crescendo: hai bisogno di avere: uno spazio più: privato::,
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	3	cc	_	Begin=726.802|KID=177-0|Prolonged=Yes
+1	però	però	ADV	_	_	3	advmod	_	Begin=726.802|KID=177-0|Prolonged=Yes
 2	sì	sì	ADV	_	_	3	discourse	_	KID=177-1
 3	diciamo	dire	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=177-2
 4	che	che	SCONJ	_	_	6	mark	_	KID=177-3
@@ -2755,7 +2755,7 @@
 # text_conversationanalysis = [si].
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	sì	si	INTJ	_	_	0	root	_	Backchannel=BOD2018_178_180::11|Begin=736.83|Clitic=Yes|End=737.34|Intonation=Falling|KID=179-0|OverlappingGroup=25
+1	sì	sì	ADV	_	_	0	root	_	Backchannel=BOD2018_178_180::11|Begin=736.83|Clitic=Yes|End=737.34|Intonation=Falling|KID=179-0|OverlappingGroup=25
 
 # sent_id = BOD2018_181
 # text = sì che bella l'università tutti insieme
@@ -2816,7 +2816,7 @@
 1	non	non	ADV	_	PronType=Neg	2	advmod	_	Begin=750.036|KID=185-0|PaceFast=Yes
 2	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=185-1|PaceFast=Yes
 3	se	se	SCONJ	_	_	7	mark	_	KID=185-2|PaceFast=Yes
-4	te	te	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	7	obl	_	KID=185-3|PaceFast=Yes
+4	te	ti	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	7	obl	_	KID=185-3|PaceFast=Yes
 5	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	7	obj	_	KID=185-4|PaceFast=Yes|SpaceAfter=No
 6	avevo	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	7	aux	_	KID=185-5|PaceFast=Yes
 7	detto	dire	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	ccomp	_	KID=185-6|PaceFast=Yes
@@ -2833,7 +2833,7 @@
 17	fine	fine	NOUN	_	Number=Sing	14	obl	_	KID=185-15
 18	che	che	SCONJ	_	_	22	mark	_	KID=185-16
 19	non	non	ADV	_	PronType=Neg	22	advmod	_	KID=185-17
-20	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	22	iobj	_	KID=185-18
+20	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	22	iobj	_	KID=185-18
 21	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	22	obj	_	KID=185-19
 22	facevo	fare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	14	advcl	_	KID=185-20
 23	più	più	ADV	_	_	22	advmod	_	KID=185-21|PaceSlow=Yes
@@ -2855,10 +2855,10 @@
 8	cucina	cucinare	NOUN	_	_	6	conj	_	End=760.04|Intonation=WeaklyRising|KID=186-7|Prolonged=Yes
 9	che	che	PRON	_	PronType=Rel	13	nsubj	_	Begin=760.46|KID=187-0
 10	praticamente	praticamente	ADV	_	_	12	advmod	_	KID=187-1
-11	no~	no~	X	_	_	12	reparandum	_	Interrupted=Yes|KID=187-2
+11	no~	x	X	_	_	12	reparandum	_	Interrupted=Yes|KID=187-2
 12	non	non	ADV	_	PronType=Neg	13	advmod	_	KID=187-3
 13	avevano	avere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	6	acl:relcl	_	KID=187-4
-14	un~	un~	X	_	_	15	reparandum	_	ExtLemma=uno|ExtUPOS=DET|Interrupted=Yes|KID=187-5
+14	un~	x	X	_	_	15	reparandum	_	ExtLemma=uno|ExtUPOS=DET|Interrupted=Yes|KID=187-5
 15	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	KID=187-6
 16	porta	porta	NOUN	_	Gender=Fem|Number=Sing	13	obj	_	KID=187-7|Prolonged=Yes
 17	divisoria	divisorio	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	KID=187-8
@@ -2880,7 +2880,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	5	cc	_	KID=187-20
-2	quindi	quindi	CCONJ	_	_	5	mark	_	End=767.62|Intonation=WeaklyRising|KID=187-21
+2	quindi	quindi	ADV	_	_	5	advmod	_	End=767.62|Intonation=WeaklyRising|KID=187-21
 3	fondamentalmente	fondamentalmente	ADV	_	_	5	advmod	_	Begin=768.01|KID=188-0
 4	non	non	ADV	_	PronType=Neg	5	advmod	_	KID=188-1
 5	stavi	stare	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	KID=188-2
@@ -2991,7 +2991,7 @@
 3	ma	ma	CCONJ	_	_	5	cc	_	KID=194-2
 4	anch'	anche	ADV	_	_	5	advmod	_	KID=194-3|SpaceAfter=No
 5	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	1	conj	_	KID=194-4|Prolonged=Yes
-6	però	però	CCONJ	_	_	10	cc	_	KID=194-5
+6	però	però	ADV	_	_	10	advmod	_	KID=194-5
 7	era	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	cop	_	KID=194-6
 8	proprio	proprio	ADV	_	_	10	advmod	_	KID=194-7
 9	l'	il	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	KID=194-8|SpaceAfter=No
@@ -3016,7 +3016,7 @@
 5	sola	solo	ADJ	_	Gender=Fem|Number=Sing	3	obl	_	KID=195-4|OverlappingGroup=31|Prolonged=Yes
 6	di	di	ADP	_	_	8	mark	_	KID=195-5|OverlappingGroup=31
 7	non	non	ADV	_	PronType=Neg	8	advmod	_	KID=195-6|OverlappingGroup=31
-8	parla~	parla~	X	_	_	1	conj	_	Interrupted=Yes|KID=195-7
+8	parla~	x	X	_	_	1	conj	_	Interrupted=Yes|KID=195-7
 9	di	di	ADP	_	_	11	mark	_	KID=195-8
 10	non	non	ADV	_	PronType=Neg	11	advmod	_	KID=195-9
 11	vedere	vedere	VERB	_	VerbForm=Inf	1	conj	_	KID=195-10
@@ -3089,7 +3089,7 @@
 33	da	da	ADP	_	_	34	case	_	KID=200-11
 34	solo	solo	ADJ	_	Gender=Masc|Number=Sing	31	amod	_	KID=200-12
 35	o	o	CCONJ	_	_	37	cc	_	KID=200-13
-36	comunque	comunque	CCONJ	_	_	37	advmod	_	KID=200-14
+36	comunque	comunque	ADV	_	_	37	advmod	_	KID=200-14
 37	stai	stare	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	31	conj	_	KID=200-15
 38	co'	con	ADP	_	_	40	case	_	KID=200-16|Truncated=Yes
 39	poca	poco	DET	_	PronType=Ind	40	det	_	KID=200-17
@@ -3282,8 +3282,8 @@
 # text_conversationanalysis = però ti~ è piccolino: è racchiu:so in mezzo alle case, | e è molto carino cioè ci portano i cani::, e: anche i bimbi ci sono i giochi per bambini così.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	4	cc	_	Begin=849.372|KID=215-0
-2	ti~	ti~	X	_	_	4	reparandum	_	Interrupted=Yes|KID=215-1
+1	però	però	ADV	_	_	4	advmod	_	Begin=849.372|KID=215-0
+2	ti~	x	X	_	_	4	reparandum	_	Interrupted=Yes|KID=215-1
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	KID=215-2
 4	piccolino	piccolo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	KID=215-3|Prolonged=Yes
 5	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	KID=215-4
@@ -3320,7 +3320,7 @@
 # text_conversationanalysis = quindi se tipo ci vai la sera:: alle nove di sera in estate, | è difficile che trovi qualcuno magari no?
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	5	discourse	_	KID=216-20
+1	quindi	quindi	ADV	_	_	5	discourse	_	KID=216-20
 2	se	se	SCONJ	_	_	5	mark	_	KID=216-21
 3	tipo	tipo	NOUN	_	Gender=Masc|Number=Sing	5	nsubj	_	KID=216-22
 4	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	5	iobj	_	KID=216-23
@@ -3377,7 +3377,7 @@
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=869.403|KID=220-0
 2	ma	ma	CCONJ	_	_	5	cc	_	KID=220-1
-3	infatti	infatti	CCONJ	_	_	5	advmod	_	Intonation=WeaklyRising|KID=220-2
+3	infatti	infatti	ADV	_	_	5	advmod	_	Intonation=WeaklyRising|KID=220-2
 4	già	già	ADV	_	_	5	advmod	_	KID=220-3|Prolonged=Yes
 5	uscendo	uscire	VERB	_	VerbForm=Ger	10	advcl	_	KID=220-4
 6-7	dalle	_	_	_	_	_	_	_	KID=220-5
@@ -3407,7 +3407,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	4	discourse	_	Begin=876.34|KID=224-0
-2	infatti	infatti	CCONJ	_	_	4	advmod	_	KID=224-1
+2	infatti	infatti	ADV	_	_	4	advmod	_	KID=224-1
 3	per	per	ADP	_	_	4	case	_	KID=224-2
 4	quello	quello	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	0	root	_	End=877.83|Intonation=WeaklyRising|KID=224-3|OverlappingGroup=38|Prolonged=Yes
 
@@ -3455,7 +3455,7 @@
 14	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	reparandum	_	KID=228-13
 15	non	non	ADV	_	PronType=Neg	16	advmod	_	KID=228-14
 16	studenti	studente	NOUN	_	Gender=Masc|Number=Plur	13	conj	_	KID=228-15
-17	quindi	quindi	CCONJ	_	_	16	cc	_	End=888.22|Intonation=WeaklyRising|KID=228-16|Prolonged=Yes
+17	quindi	quindi	ADV	_	_	16	advmod	_	End=888.22|Intonation=WeaklyRising|KID=228-16|Prolonged=Yes
 
 # sent_id = BOD2018_229
 # text = sì
@@ -3488,7 +3488,7 @@
 1	generalmente	generalmente	ADV	_	_	3	advmod	_	KID=230-10|Prolonged=Yes
 2	non	non	ADV	_	PronType=Neg	3	advmod	_	KID=230-11|OverlappingGroup=43
 3	conosco	conoscere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=230-12
-4	person~	person~	X	_	_	5	reparandum	_	Interrupted=Yes|KID=230-13
+4	person~	x	X	_	_	5	reparandum	_	Interrupted=Yes|KID=230-13
 5	famiglie	famiglia	NOUN	_	Gender=Fem|Number=Plur	3	obj	_	KID=230-14|Prolonged=Yes
 6	che	che	SCONJ	_	_	8	reparandum	_	KID=230-15
 7	bolognesi	bolognese	ADJ	_	Number=Plur	5	appos	_	KID=230-16
@@ -3509,7 +3509,7 @@
 # text_conversationanalysis = comunque se abitan son rimaste nelle zone più sto:riche tipo::, | castigl[ione::],
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	comunque	comunque	CCONJ	_	_	5	discourse	_	Begin=897.496|KID=232-0
+1	comunque	comunque	ADV	_	_	5	discourse	_	Begin=897.496|KID=232-0
 2	se	se	SCONJ	_	_	5	mark	_	KID=232-1
 3	abitan	abitare	ADV	_	_	5	advmod	_	KID=232-2|Truncated=Yes
 4	son	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	KID=232-3|Truncated=Yes
@@ -3553,7 +3553,7 @@
 8-9	nel	_	_	_	_	_	_	_	KID=236-7
 8	in	in	ADP	_	_	10	case	_	KID=236-7a
 9	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	KID=236-7b
-10	futu~	futu~	X	_	_	15	reparandum	_	Interrupted=Yes|KID=236-8
+10	futu~	x	X	_	_	15	reparandum	_	Interrupted=Yes|KID=236-8
 11	cioè	cioè	CCONJ	_	_	15	cc	_	End=908.36|Intonation=WeaklyRising|KID=236-9
 12	se	se	SCONJ	_	_	15	mark	_	Begin=909.017|KID=237-0
 13	da	da	ADP	_	_	14	case	_	KID=237-1
@@ -3622,7 +3622,7 @@
 # text_conversationanalysis = però: non so se abiterei in città. | o perlomeno se abiterei a bologna. | [cioè:]
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	3	cc	_	Begin=927.342|KID=239-0|Prolonged=Yes
+1	però	però	ADV	_	_	3	advmod	_	Begin=927.342|KID=239-0|Prolonged=Yes
 2	non	non	ADV	_	PronType=Neg	3	advmod	_	KID=239-1
 3	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=239-2
 4	se	se	SCONJ	_	_	5	mark	_	KID=239-3
@@ -3656,7 +3656,7 @@
 12	città	città	NOUN	_	Gender=Fem	10	appos	_	KID=241-11
 13	metropolitana	metropolitano	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	KID=241-12|Prolonged=Yes
 14	in	in	ADP	_	_	15	case	_	KID=241-13
-15	gene~	gene~	X	_	_	4	obl	_	End=938.31|Interrupted=Yes|KID=241-14|OverlappingGroup=46
+15	gene~	x	X	_	_	4	obl	_	End=938.31|Interrupted=Yes|KID=241-14|OverlappingGroup=46
 
 # sent_id = BOD2018_243
 # text = città metropolitana
@@ -3712,7 +3712,7 @@
 # text_conversationanalysis = cioè nel senso per quanto mi piaccia la tranquillità: e la serenità: non mi piacerebbe abitare lontano da tutto. | perché:: son sempre stata una persona molto:::, | socievole: cioè mi piace stare con le persone
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	cioè	cioè	ADV	_	_	8	discourse	_	Begin=946.06|KID=248-0
+1	cioè	cioè	CCONJ	_	_	8	discourse	_	Begin=946.06|KID=248-0
 2-3	nel	_	_	_	_	_	_	_	KID=248-1
 2	in	in	ADP	_	_	4	case	_	KID=248-1a
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	KID=248-1b
@@ -3768,7 +3768,7 @@
 # text_conversationanalysis = però: mi piace tantissimo uscire a farmi una passeggiata: e: incontrare delle persone. | cioè farci due chiacchiere magari: così.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	3	advmod	_	Begin=962.98|KID=251-0|Prolonged=Yes
+1	però	però	ADV	_	_	3	advmod	_	Begin=962.98|KID=251-0|Prolonged=Yes
 2	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	3	expl	_	KID=251-1
 3	piace	piacere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=251-2
 4	tantissimo	tantissimo	ADV	_	_	3	advmod	_	KID=251-3
@@ -3800,9 +3800,9 @@
 1	che	che	SCONJ	_	_	8	mark	_	Begin=972.145|KID=253-0
 2	poi	poi	ADV	_	_	8	advmod	_	KID=253-1
 3	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	KID=253-2
-4	miei	mio	DET	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	5	amod	_	KID=253-3
+4	miei	mio	ADJ	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	5	amod	_	KID=253-3
 5	spazi	spazio	NOUN	_	Gender=Masc|Number=Plur	8	dislocated	_	KID=253-4
-6	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	8	obl	_	KID=253-5
+6	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	8	obl	_	KID=253-5
 7	li	li	PRON	_	Clitic=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	8	obj	_	KID=253-6
 8	ritaglio	ritagliare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=253-7|Prolonged=Yes
 9	a	a	ADP	_	_	10	case	_	KID=253-8
@@ -3902,11 +3902,11 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	3	discourse	_	Begin=1000.277|KID=258-0
-2	lei	egli	PRON	_	_	3	nsubj	_	KID=258-1|Prolonged=Yes
+2	lei	lei	PRON	_	_	3	nsubj	_	KID=258-1|Prolonged=Yes
 3	sta	stare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=258-2
 4	in	in	ADP	_	_	5	case	_	KID=258-3
 5	campagna	campagna	NOUN	_	Gender=Fem|Number=Sing	3	obl	_	KID=258-4
-6	però	però	CCONJ	_	_	27	cc	_	KID=258-5
+6	però	però	ADV	_	_	27	advmod	_	KID=258-5
 7	in	in	ADP	_	_	8	case	_	KID=258-6
 8	realtà	realtà	NOUN	_	Gender=Fem	10	obl	_	KID=258-7
 9	se	se	SCONJ	_	_	10	mark	_	KID=258-8
@@ -3971,7 +3971,7 @@
 # text_conversationanalysis = però: come zo:na: più o meno è limitrofa: a: un centro un po' più gra:nde, | però è comunque resta comunque abbastanza [isolata] per sta' tranqu[illa]
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	8	cc	_	Begin=1016.448|KID=262-0|Prolonged=Yes
+1	però	però	ADV	_	_	8	advmod	_	Begin=1016.448|KID=262-0|Prolonged=Yes
 2	come	come	ADP	_	_	3	case	_	KID=262-1
 3	zona	zonare	NOUN	_	_	8	obl	_	KID=262-2|Prolonged=Yes
 4	più	più	ADV	_	_	8	advmod	_	KID=262-3
@@ -3986,11 +3986,11 @@
 13	po'	po'	NOUN	_	_	14	nmod	_	KID=262-12
 14	più	più	ADV	_	_	15	advmod	_	KID=262-13
 15	grande	grande	ADJ	_	_	11	amod	_	End=1021.01|KID=262-14
-16	però	però	CCONJ	_	_	19	cc	_	Begin=1021.408|KID=263-0
+16	però	però	ADV	_	_	19	advmod	_	Begin=1021.408|KID=263-0
 17	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	reparandum	_	KID=263-1
-18	comunque	comunque	CCONJ	_	_	17	advmod	_	KID=263-2
+18	comunque	comunque	ADV	_	_	17	advmod	_	KID=263-2
 19	resta	restare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	KID=263-3
-20	comunque	comunque	CCONJ	_	_	19	advmod	_	KID=263-4
+20	comunque	comunque	ADV	_	_	19	advmod	_	KID=263-4
 21	abbastanza	abbastanza	ADV	_	_	22	advmod	_	KID=263-5
 22	isolata	isolato	ADJ	_	Gender=Fem|Number=Sing	19	xcomp	_	KID=263-6|OverlappingGroup=49
 23	per	per	ADP	_	_	24	mark	_	KID=263-7
@@ -4045,7 +4045,7 @@
 12	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	KID=267-11
 13	città	città	NOUN	_	Gender=Fem	6	conj	_	KID=267-12|Prolonged=Yes
 14	molto	molto	ADV	_	_	15	advmod	_	KID=267-13|Prolonged=Yes
-15	traffic~	traffic~	X	_	_	13	amod	_	Interrupted=Yes|KID=267-14
+15	traffic~	x	X	_	_	13	amod	_	Interrupted=Yes|KID=267-14
 
 # sent_id = BOD2018_267b_268_269
 # text = cioè comunque sia per quanto sia piccola bologna perché rispetto a milano roma così è molto piccola però per stare in tranquillità ti devi spostare in perif~ in periferia tipo san lazzaro che comunque mh cioè comincia a esser distante perché son venti minuti di macchina
@@ -4053,7 +4053,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	7	cc	_	KID=267-15
-2	comunque	comunque	CCONJ	_	_	3	mark	_	KID=267-16
+2	comunque	comunque	ADV	_	_	3	advmod	_	KID=267-16
 3	sia	essere	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	discourse	_	End=1036.74|Intonation=WeaklyRising|KID=267-17
 4	per	per	ADP	_	ExtPos=SCONJ	7	case	_	Begin=1037.299|KID=268-0
 5	quanto	quanto	ADV	_	_	4	fixed	_	KID=268-1
@@ -4069,7 +4069,7 @@
 15	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	KID=268-11
 16	molto	molto	ADV	_	_	17	advmod	_	KID=268-12
 17	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	7	advcl	_	KID=268-13
-18	però	però	CCONJ	_	_	25	cc	_	KID=268-14
+18	però	però	ADV	_	_	25	advmod	_	KID=268-14
 19	per	per	ADP	_	_	20	mark	_	KID=268-15
 20	stare	stare	VERB	_	VerbForm=Inf	25	advcl	_	KID=268-16
 21	in	in	ADP	_	_	22	case	_	KID=268-17
@@ -4078,14 +4078,14 @@
 24	devi	dovere	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	25	aux	_	KID=268-20
 25	spostare	spostare	VERB	_	VerbForm=Inf	0	root	_	KID=268-21
 26	in	in	ADP	_	_	27	case	_	KID=268-22
-27	perif~	perif~	X	_	_	29	reparandum	_	Interrupted=Yes|KID=268-23
+27	perif~	x	X	_	_	29	reparandum	_	Interrupted=Yes|KID=268-23
 28	in	in	ADP	_	_	29	case	_	KID=268-24
 29	periferia	periferia	NOUN	_	Gender=Fem|Number=Sing	25	obl	_	KID=268-25
 30	tipo	tipo	NOUN	_	Gender=Masc|Number=Sing	31	discourse	_	KID=268-26
 31	san	San	PROPN	_	_	25	obl	_	KID=268-27
 32	lazzaro	Lazzaro	PROPN	_	_	31	flat:name	_	End=1049.52|Intonation=WeaklyRising|KID=268-28|Prolonged=Yes
 33	che	che	SCONJ	_	_	37	nsubj	_	Begin=1050.02|KID=269-0
-34	comunque	comunque	CCONJ	_	_	37	advmod	_	KID=269-1
+34	comunque	comunque	ADV	_	_	37	advmod	_	KID=269-1
 35	mh	mh	INTJ	_	_	37	discourse	_	KID=269-2
 36	cioè	cioè	CCONJ	_	_	37	advmod	_	KID=269-3
 37	comincia	cominciare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	acl:relcl	_	KID=269-4
@@ -4180,7 +4180,7 @@
 4	come	come	ADP	_	_	5	case	_	KID=273-3
 5	bologna	Bologna	PROPN	_	_	3	nmod	_	KID=273-4|Prolonged=Yes
 6	che	che	SCONJ	_	_	10	nsubj	_	KID=273-5
-7	comunque	comunque	CCONJ	_	_	10	advmod	_	KID=273-6
+7	comunque	comunque	ADV	_	_	10	advmod	_	KID=273-6
 8	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	KID=273-7
 9	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	KID=273-8
 10	città	città	NOUN	_	Gender=Fem	3	acl:relcl	_	KID=273-9
@@ -4201,7 +4201,7 @@
 1	cioè	cioè	CCONJ	_	_	6	cc	_	Begin=1074.185|KID=275-0
 2	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	6	nsubj	_	KID=275-1
 3	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=275-2
-4	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	6	expl	_	KID=275-3
+4	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	6	expl	_	KID=275-3
 5	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	KID=275-4
 6	immagino	immaginare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=275-5
 7	da	da	ADP	_	_	8	case	_	KID=275-6
@@ -4239,7 +4239,7 @@
 36	che	che	SCONJ	_	_	38	nsubj	_	KID=278-2
 37	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	38	cop	_	KID=278-3
 38	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	35	acl:relcl	_	KID=278-4
-39	però	però	CCONJ	_	_	44	cc	_	End=1084.88|Intonation=WeaklyRising|KID=278-5
+39	però	però	ADV	_	_	44	advmod	_	End=1084.88|Intonation=WeaklyRising|KID=278-5
 40	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	44	cop	_	Begin=1085.422|KID=279-0
 41	molto	molto	ADV	_	_	44	advmod	_	KID=279-1
 42	più	più	ADV	_	_	44	advmod	_	KID=279-2|Prolonged=Yes
@@ -4260,7 +4260,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	4	cc	_	KID=279-5
-2	comunque	comunque	CCONJ	_	_	4	advmod	_	KID=279-6
+2	comunque	comunque	ADV	_	_	4	advmod	_	KID=279-6
 3	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=279-7
 4	stanno	stare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=279-8
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	KID=279-9
@@ -4273,12 +4273,12 @@
 12	non	non	ADV	_	PronType=Neg	14	advmod	_	KID=279-16
 13	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	14	expl	_	KID=279-17
 14	stanno	stare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	KID=279-18
-15	cioè	cioè	ADV	_	_	24	cc	_	KID=279-19
+15	cioè	cioè	CCONJ	_	_	24	cc	_	KID=279-19
 16	in	in	ADP	_	_	17	case	_	KID=279-20
 17	via	via	NOUN	_	_	24	obl	_	KID=279-21
 18	zamboni	Zamboni	PROPN	_	_	17	nmod	_	KID=279-22
 19	non	non	ADV	_	PronType=Neg	24	advmod	_	KID=279-23
-20	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	24	expl	_	KID=279-24
+20	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	24	expl	_	KID=279-24
 21	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	24	obj	_	KID=279-25|SpaceAfter=No
 22	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	24	aux	_	KID=279-26
 23	mai	mai	ADV	_	_	24	advmod	_	KID=279-27
@@ -4303,7 +4303,7 @@
 1	eh	eh	INTJ	_	_	10	discourse	_	Begin=1094.115|KID=281-0
 2	per	per	ADP	_	_	3	mark	_	KID=281-1
 3	dire	dire	VERB	_	VerbForm=Inf	10	advcl	_	KID=281-2
-4	però	però	CCONJ	_	_	10	advmod	_	KID=281-3
+4	però	però	ADV	_	_	10	advmod	_	KID=281-3
 5-6	allo	_	_	_	_	_	_	_	KID=281-4
 5	a	a	ADP	_	_	8	case	_	KID=281-4a
 6	lo	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=281-4b
@@ -4317,7 +4317,7 @@
 14	per	per	ADP	_	_	18	case	_	KID=281-12
 15	tutta	tutto	DET	_	Gender=Fem|Number=Sing|PronType=Tot	18	det	_	KID=281-13
 16	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	KID=281-14
-17	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	18	amod	_	KID=281-15
+17	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	18	amod	_	KID=281-15
 18	vita	vita	NOUN	_	Gender=Fem|Number=Sing	10	obl	_	KID=281-16
 19	ma	ma	CCONJ	_	_	23	cc	_	KID=281-17|Prolonged=Yes
 20	neanche	neanche	ADV	_	PronType=Neg	23	advmod	_	KID=281-18
@@ -4342,7 +4342,7 @@
 # text_conversationanalysis = vabbè al di là non offre niente @nomepaese non mh
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	vabbè	vabbere	INTJ	_	_	7	discourse	_	Begin=1104.146|KID=284-0
+1	vabbè	vabbè	INTJ	_	_	7	discourse	_	Begin=1104.146|KID=284-0
 2-3	al	_	_	_	_	_	_	_	KID=284-1
 2	a	a	ADP	_	_	5	case	_	KID=284-1a
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=284-1b
@@ -4361,7 +4361,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	3	cc	_	KID=284-10
-2	comunque	comunque	CCONJ	_	_	3	discourse	_	KID=284-11
+2	comunque	comunque	ADV	_	_	3	discourse	_	KID=284-11
 3	continuano	continuare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=284-12
 4	a	a	ADP	_	_	5	mark	_	KID=284-13
 5-6	lavorarci	_	_	_	_	_	_	_	KID=284-14
@@ -4413,9 +4413,9 @@
 48	e	e	CCONJ	_	_	49	cc	_	KID=285-10|Prolonged=Yes
 49	costruisci	costruire	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	44	conj	_	KID=285-11
 50	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	52	det	_	KID=285-12
-51	tua	tuo	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	52	amod	_	KID=285-13
+51	tua	tuo	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	52	amod	_	KID=285-13
 52	attività	attività	NOUN	_	Gender=Fem	49	obj	_	End=1124.65|KID=285-14
-53	però	però	CCONJ	_	_	56	cc	_	Begin=1125.135|KID=286-0
+53	però	però	ADV	_	_	56	advmod	_	Begin=1125.135|KID=286-0
 54	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	55	reparandum	_	KID=286-1|Prolonged=Yes
 55	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	cop	_	KID=286-2
 56	difficile	difficile	ADJ	_	Number=Sing	44	conj	_	KID=286-3
@@ -4437,12 +4437,12 @@
 10	a	a	ADP	_	_	11	mark	_	KID=286-13
 11	lavorare	lavorare	VERB	_	VerbForm=Inf	9	xcomp	_	KID=286-14
 12	in	in	ADP	_	_	14	case	_	KID=286-15
-13	uno	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	KID=286-16
+13	uno	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	KID=286-16
 14	studio	studio	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	KID=286-17
 15	di	di	ADP	_	_	16	case	_	KID=286-18
 16	ingegneria	ingegneria	NOUN	_	Gender=Fem|Number=Sing	14	nmod	_	End=1131.76|Intonation=WeaklyRising|KID=286-19|Prolonged=Yes
 17	e	e	CCONJ	_	_	19	cc	_	Begin=1132.082|KID=287-0
-18	comunque	comunque	CCONJ	_	_	19	advmod	_	KID=287-1
+18	comunque	comunque	ADV	_	_	19	advmod	_	KID=287-1
 19	rinchiudere	rinchiudere	VERB	_	VerbForm=Inf	9	conj	_	KID=287-2
 20	tutta	tutto	DET	_	Gender=Fem|Number=Sing|PronType=Tot	23	det:predet	_	KID=287-3
 21	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	KID=287-4
@@ -4457,7 +4457,7 @@
 30	mai	mai	ADV	_	_	29	advmod	_	KID=287-13
 31	fare	fare	VERB	_	VerbForm=Inf	29	advcl	_	KID=287-14
 32	perché	perché	SCONJ	_	_	36	mark	_	End=1136.6|KID=287-15|Prolonged=Yes
-33	comunque	comunque	CCONJ	_	_	36	advmod	_	Begin=1137.041|KID=288-0|Prolonged=Yes
+33	comunque	comunque	ADV	_	_	36	advmod	_	Begin=1137.041|KID=288-0|Prolonged=Yes
 34	mh	mh	INTJ	_	_	36	discourse	_	KID=288-1
 35	ti	ti	PRON	_	Clitic=Yes|Number=Sing|Person=2|PronType=Prs	36	iobj	_	KID=288-2
 36	offre	offrire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	advcl	_	KID=288-3
@@ -4504,7 +4504,7 @@
 11	uscivo	uscire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	9	ccomp	_	KID=289-10
 12	con	con	ADP	_	_	14	case	_	KID=289-11
 13	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	_	KID=289-12
-14	miei	miei	PRON	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	11	obl	_	KID=289-13
+14	miei	mio	PRON	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	11	obl	_	KID=289-13
 15	in	in	ADP	_	_	16	case	_	KID=289-14
 16	centro	centro	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	KID=289-15
 17	a	a	ADP	_	_	18	case	_	KID=289-16
@@ -4570,7 +4570,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=1167.712|KID=296-0
-2	però	però	CCONJ	_	_	6	cc	_	KID=296-1|Prolonged=Yes
+2	però	però	ADV	_	_	6	advmod	_	KID=296-1|Prolonged=Yes
 3	cioè	cioè	CCONJ	_	_	6	cc	_	KID=296-2
 4	magari	magari	ADV	_	_	6	advmod	_	KID=296-3
 5	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=296-4
@@ -4619,7 +4619,7 @@
 # text_conversationanalysis = però @nomepaese secondo me per quanto sia anche una città universitaria:: non offre nulla.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	13	cc	_	Begin=1186.912|KID=297-0
+1	però	però	ADV	_	_	13	advmod	_	Begin=1186.912|KID=297-0
 2	[TOWN_NAME]	@nomepaese	PROPN	_	_	13	nsubj	_	Anonymized=Yes|KID=297-1
 3	secondo	secondo	ADP	_	_	4	case	_	KID=297-2
 4	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	13	obl	_	KID=297-3
@@ -4641,11 +4641,11 @@
 # conversation_id = BOD2018
 1	eh	eh	INTJ	_	_	5	discourse	_	Begin=1191.7|KID=298-0
 2	ma	ma	CCONJ	_	_	5	discourse	_	KID=298-1
-3	infatti	infatti	CCONJ	_	_	5	advmod	_	KID=298-2
+3	infatti	infatti	ADV	_	_	5	advmod	_	KID=298-2
 4	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	KID=298-3
 5	strano	strano	ADJ	_	Gender=Masc|Number=Sing	0	root	_	KID=298-4|Prolonged=Yes
 6	cioè	cioè	CCONJ	_	_	10	cc	_	KID=298-5
-7	comunque	comunque	CCONJ	_	_	10	advmod	_	KID=298-6
+7	comunque	comunque	ADV	_	_	10	advmod	_	KID=298-6
 8	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	KID=298-7
 9	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	KID=298-8
 10	polo	polo	NOUN	_	Number=Sing	5	conj:reform	_	KID=298-9
@@ -4714,7 +4714,7 @@
 # text_conversationanalysis = però:: da quando:: ero: adolesce:nte dai diciamo dai:: boh quattordici anni ho cominciato a uscire: fino: ad adesso, | che ne ho venticinque comunque non:, | cioè non trovo cioè non ho mai trovato dei:: dei grandi eventi: o:, | cioè possibilità di divertirmi:
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	5	advmod	_	Begin=1208.061|KID=303-0|Prolonged=Yes
+1	però	però	ADV	_	_	5	advmod	_	Begin=1208.061|KID=303-0|Prolonged=Yes
 2	da	da	ADP	_	ExtPos=SCONJ	5	mark	_	KID=303-1
 3	quando	quando	SCONJ	_	_	2	fixed	_	KID=303-2|Prolonged=Yes
 4	ero	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	5	cop	_	KID=303-3|Prolonged=Yes
@@ -4740,7 +4740,7 @@
 22	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	23	obl	_	KID=304-1
 23	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	20	acl:relcl	_	KID=304-2
 24	venticinque	venticinque	NUM	_	NumType=Card	23	obj	_	KID=304-3
-25	comunque	comunque	CCONJ	_	_	29	advmod	_	KID=304-4
+25	comunque	comunque	ADV	_	_	29	advmod	_	KID=304-4
 26	non	non	ADV	_	PronType=Neg	28	reparandum	_	End=1219.52|Intonation=WeaklyRising|KID=304-5|Prolonged=Yes
 27	cioè	cioè	CCONJ	_	_	29	discourse	_	Begin=1220.155|KID=305-0
 28	non	non	ADV	_	PronType=Neg	29	advmod	_	KID=305-1
@@ -4772,7 +4772,7 @@
 3	avevo	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	8	advcl	_	KID=306-6
 4	quattordici	quattordici	NUM	_	NumType=Card	5	nummod	_	KID=306-7
 5	anni	anno	NOUN	_	Gender=Masc|Number=Plur	3	obj	_	KID=306-8
-6	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=306-9
+6	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=306-9
 7	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	8	obl	_	KID=306-10
 8	erano	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	KID=306-11
 9	molti	molto	PRON	_	PronType=Ind	8	nsubj	_	KID=306-12
@@ -4834,7 +4834,7 @@
 36	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	conj	_	KID=310-13
 37	più	più	ADV	_	_	36	advmod	_	KID=310-14
 38	niente	niente	PRON	_	PronType=Ind	36	nsubj	_	End=1245.52|Intonation=Falling|KID=310-15
-39	quindi	quindi	CCONJ	_	_	36	cc	_	Begin=1246.06|KID=311-0|Prolonged=Yes
+39	quindi	quindi	ADV	_	_	36	advmod	_	Begin=1246.06|KID=311-0|Prolonged=Yes
 40	xx	x	X	_	_	4	dep	_	End=1246.87|KID=311-1|OverlappingGroup=62|Syllables=2|Unintelligible=Yes
 
 # sent_id = BOD2018_309
@@ -4869,7 +4869,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=1249.615|KID=313-0
-2	però	però	CCONJ	_	_	10	cc	_	KID=313-1
+2	però	però	ADV	_	_	10	advmod	_	KID=313-1
 3	bologna	Bologna	PROPN	_	_	6	nsubj	_	KID=313-2
 4	essendo	essere	AUX	_	VerbForm=Ger	6	cop	_	KID=313-3
 5	più	più	ADV	_	_	6	advmod	_	KID=313-4
@@ -4886,9 +4886,9 @@
 16	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	17	obl	_	KID=313-15
 17	risente	risentire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	conj	_	KID=313-16
 18	meno	meno	ADV	_	_	17	advmod	_	End=1255.26|Intonation=Falling|KID=313-17
-19	mentre	mentre	CCONJ	_	_	46	cc	_	Begin=1255.995|KID=314-0
+19	mentre	mentre	SCONJ	_	_	46	mark	_	Begin=1255.995|KID=314-0
 20	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	KID=314-1
-21	paesin~	paesin~	X	_	_	24	reparandum	_	Interrupted=Yes|KID=314-2
+21	paesin~	x	X	_	_	24	reparandum	_	Interrupted=Yes|KID=314-2
 22	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	KID=314-3|Prolonged=Yes
 23	piccolo	piccolo	ADJ	_	Gender=Masc|Number=Sing	24	amod	_	KID=314-4
 24	centro	centro	NOUN	_	Gender=Masc|Number=Sing	46	obl	_	KID=314-5
@@ -4935,7 +4935,7 @@
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	KID=316-2
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	KID=316-3
 5	città	città	NOUN	_	Gender=Fem	0	root	_	KID=316-4|Prolonged=Yes
-6	vic~	vic~	X	_	_	9	reparandum	_	Interrupted=Yes|KID=316-5
+6	vic~	x	X	_	_	9	reparandum	_	Interrupted=Yes|KID=316-5
 7	che	che	SCONJ	_	_	9	nsubj	_	KID=316-6
 8	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	KID=316-7
 9	vicino	vicino	ADV	_	_	5	acl:relcl	_	KID=316-8
@@ -4944,12 +4944,12 @@
 12	possibilità	possibilità	NOUN	_	Gender=Fem	9	obl	_	KID=316-11|Prolonged=Yes
 13	cioè	cioè	CCONJ	_	_	16	reparandum	_	KID=316-12
 14	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	KID=316-13
-15	vi~	vi~	X	_	_	18	reparandum	_	Interrupted=Yes|KID=316-14
+15	vi~	x	X	_	_	18	reparandum	_	Interrupted=Yes|KID=316-14
 16	cioè	cioè	CCONJ	_	_	33	cc	_	KID=316-15
 17	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	KID=316-16
 18	città	città	NOUN	_	Gender=Fem	33	nsubj	_	KID=316-17
 19	più	più	ADV	_	_	20	advmod	_	KID=316-18
-20	gran~	gran~	X	_	_	22	reparandum	_	Interrupted=Yes|KID=316-19
+20	gran~	x	X	_	_	22	reparandum	_	Interrupted=Yes|KID=316-19
 21	più	più	ADV	_	_	22	advmod	_	KID=316-20
 22	grande	grande	ADJ	_	_	18	amod	_	KID=316-21
 23	xxx	x	X	_	_	18	dep	_	KID=316-22|Syllables=3|Unintelligible=Yes
@@ -4964,7 +4964,7 @@
 32	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	cop	_	KID=316-31
 33	pesaro	Pesaro	PROPN	_	_	5	conj	_	End=1279.52|Intonation=Falling|KID=316-32|Prolonged=Yes
 34	ma	ma	CCONJ	_	_	37	cc	_	Begin=1280.008|KID=318-0
-35	comunque	comunque	CCONJ	_	_	36	mark	_	KID=318-1
+35	comunque	comunque	ADV	_	_	36	advmod	_	KID=318-1
 36	sia	essere	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	37	advcl	_	KID=318-2|Prolonged=Yes
 37	prendi	prendere	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	33	conj	_	KID=318-3
 38	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	39	det	_	KID=318-4
@@ -5006,7 +5006,7 @@
 12	avanti	avanti	ADV	_	_	11	advmod	_	KID=319-11
 13	e	e	CCONJ	_	_	14	cc	_	KID=319-12
 14	indietro	indietro	ADV	_	_	12	conj	_	KID=319-13
-15	comunque	comunque	CCONJ	_	_	11	advmod	_	KID=319-14|Prolonged=Yes
+15	comunque	comunque	ADV	_	_	11	advmod	_	KID=319-14|Prolonged=Yes
 16	per	per	ADP	_	_	17	case	_	KID=319-15
 17	questo	questo	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	11	obl	_	End=1288.74|KID=319-16|OverlappingGroup=63
 
@@ -5041,7 +5041,7 @@
 13	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	KID=321-12
 14	vecchia	vecchio	ADJ	_	Gender=Fem|Number=Sing	6	conj	_	End=1296.94|KID=321-13
 15	e	e	CCONJ	_	_	18	cc	_	Begin=1297.3|KID=322-0
-16	quindi	quindi	CCONJ	_	_	18	advmod	_	KID=322-1
+16	quindi	quindi	ADV	_	_	18	advmod	_	KID=322-1
 17	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	18	expl	_	KID=322-2
 18	metti	mettere	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	14	conj	_	KID=322-3
 19	tanto	tanto	DET	_	PronType=Ind	20	det	_	KID=322-4|Prolonged=Yes
@@ -5075,7 +5075,7 @@
 21	fare	fare	VERB	_	VerbForm=Inf	5	conj	_	KID=324-2
 22	unicamente	unicamente	ADV	_	_	23	advmod	_	KID=324-3
 23	quella	quello	PRON	_	Gender=Fem|Number=Sing|PronType=Dem	21	obj	_	KID=324-4
-24	quindi	quindi	CCONJ	_	_	26	cc	_	KID=324-5
+24	quindi	quindi	ADV	_	_	26	advmod	_	KID=324-5
 25	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	26	expl	_	KID=324-6|SpaceAfter=No
 26	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	conj	_	KID=324-7
 27	anche	anche	ADV	_	_	26	advmod	_	KID=324-8
@@ -5116,7 +5116,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	5	advmod	_	KID=328-1
-2	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	5	expl	_	KID=328-2
+2	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	5	expl	_	KID=328-2
 3	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	5	expl	_	KID=328-3
 4	sto	stare	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=328-4
 5	accorgendo	accorgere	VERB	_	VerbForm=Ger	0	root	_	KID=328-5
@@ -5125,9 +5125,9 @@
 8	michele	Michele	PROPN	_	_	5	obl	_	Anonymized=Yes|End=1316.35|Intonation=Falling|KID=328-8
 9	che	che	SCONJ	_	_	15	mark	_	Begin=1317.19|KID=329-0|Prolonged=Yes
 10	cioè	cioè	CCONJ	_	_	15	discourse	_	KID=329-1
-11	comunque	comunque	CCONJ	_	_	15	advmod	_	KID=329-2|Prolonged=Yes
+11	comunque	comunque	ADV	_	_	15	advmod	_	KID=329-2|Prolonged=Yes
 12	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	14	reparandum	_	KID=329-3|Prolonged=Yes
-13	cioè	cioere	ADV	_	_	15	discourse	_	KID=329-4
+13	cioè	cioè	CCONJ	_	_	15	discourse	_	KID=329-4
 14	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	15	expl	_	KID=329-5
 15	vive	vivere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	KID=329-6
 16	bene	bene	ADV	_	_	15	advmod	_	KID=329-7|Prolonged=Yes
@@ -5144,7 +5144,7 @@
 26	fatto	fatto	NOUN	_	Gender=Masc|Number=Sing	23	obl	_	KID=330-6
 27	che	che	SCONJ	_	_	28	nsubj	_	KID=330-7
 28	ha	avere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	ccomp	_	KID=330-8
-29	un'	un	DET	_	_	30	det	_	KID=330-9|SpaceAfter=No
+29	un'	uno	DET	_	_	30	det	_	KID=330-9|SpaceAfter=No
 30	amministrazione	amministrazione	NOUN	_	Gender=Fem|Number=Sing	28	obj	_	KID=330-10
 31	più	più	ADV	_	_	32	advmod	_	KID=330-11
 32	ricca	ricco	ADJ	_	Gender=Fem|Number=Sing	30	amod	_	End=1326.145|Intonation=Falling|KID=330-12
@@ -5167,7 +5167,7 @@
 # text_conversationanalysis = quindi: mh: | cioè investono tanto nel:: mh in eventi: cittadini:: anche per dire l' accensione delle luci natalizie: c' erano boh migliaia di persone in piazza. | e non si passa:va neanche [quindi]
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	4	discourse	_	Begin=1328.927|KID=333-0|Prolonged=Yes
+1	quindi	quindi	ADV	_	_	4	discourse	_	Begin=1328.927|KID=333-0|Prolonged=Yes
 2	mh	mh	INTJ	_	_	4	discourse:filler	_	End=1331.15|KID=333-1|Prolonged=Yes
 3	cioè	cioè	CCONJ	_	_	4	advmod	_	Begin=1331.477|KID=334-0
 4	investono	investire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=334-1
@@ -5202,7 +5202,7 @@
 31	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	32	expl	_	KID=335-2
 32	passava	passare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	22	conj	_	KID=335-3|Prolonged=Yes
 33	neanche	neanche	ADV	_	PronType=Neg	32	advmod	_	KID=335-4
-34	quindi	quindi	CCONJ	_	_	33	advmod	_	End=1344.05|KID=335-5|OverlappingGroup=65
+34	quindi	quindi	ADV	_	_	33	advmod	_	End=1344.05|KID=335-5|OverlappingGroup=65
 
 # sent_id = BOD2018_336
 # text = e a pesaro ci stanno delle università
@@ -5253,7 +5253,7 @@
 29	città	città	NOUN	_	Gender=Fem	27	nmod	_	KID=339-3
 30	non	non	ADV	_	PronType=Neg	31	advmod	_	KID=339-4
 31	ha	avere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	conj	_	KID=339-5
-32	un'	un	DET	_	_	33	det	_	KID=339-6|SpaceAfter=No
+32	un'	uno	DET	_	_	33	det	_	KID=339-6|SpaceAfter=No
 33	università	università	NOUN	_	Gender=Fem	31	obj	_	KID=339-7
 34	propria	proprio	ADJ	_	Gender=Fem|Number=Sing	33	amod	_	End=1357.64|Intonation=Falling|KID=339-8
 35	accoglie	accogliere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	conj	_	Begin=1358.337|KID=341-0|OverlappingGroup=66
@@ -5330,18 +5330,18 @@
 12	a	a	ADP	_	_	13	case	_	KID=347-6
 13	casa	casa	NOUN	_	Gender=Fem|Number=Sing	10	obl	_	End=1370.27|Intonation=WeaklyRising|KID=347-7|Prolonged=Yes
 14	e	e	CCONJ	_	_	17	cc	_	Begin=1371.038|KID=348-0|Prolonged=Yes
-15	quindi	quindi	CCONJ	_	_	17	advmod	_	KID=348-1
-16	comunque	comunque	CCONJ	_	_	17	advmod	_	KID=348-2|Prolonged=Yes
+15	quindi	quindi	ADV	_	_	17	advmod	_	KID=348-1
+16	comunque	comunque	ADV	_	_	17	advmod	_	KID=348-2|Prolonged=Yes
 17	ritornare	ritornare	VERB	_	VerbForm=Inf	10	conj	_	KID=348-3
 18	vicino	vicino	ADV	_	ExtPos=ADP	21	case	_	KID=348-4
 19-20	ai	_	_	_	_	_	_	_	KID=348-5
 19	a	a	ADP	_	_	18	fixed	_	KID=348-5a
 20	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	KID=348-5b
-21	miei	miei	PRON	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	17	obl	_	Intonation=WeaklyRising|KID=348-6|Prolonged=Yes
+21	miei	mio	PRON	_	Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs	17	obl	_	Intonation=WeaklyRising|KID=348-6|Prolonged=Yes
 22-23	alla	_	_	_	_	_	_	_	KID=348-7
 22	a	a	ADP	_	_	25	case	_	KID=348-7a
 23	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	KID=348-7b
-24	mia	mio	DET	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	25	amod	_	KID=348-8
+24	mia	mio	ADJ	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	25	amod	_	KID=348-8
 25	famiglia	famiglia	NOUN	_	Gender=Fem|Number=Sing	21	parataxis	_	End=1374.52|Intonation=WeaklyRising|KID=348-9
 26	ma	ma	CCONJ	_	_	39	cc	_	Begin=1375.273|KID=349-0
 27-28	allo	_	_	_	_	_	_	_	KID=349-1
@@ -5407,7 +5407,7 @@
 25	stesso	stesso	ADJ	_	Gender=Masc|Number=Sing	26	amod	_	KID=351-23
 26	tempo	tempo	NOUN	_	Gender=Masc|Number=Sing	31	obl	_	KID=351-24
 27	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	cop	_	KID=351-25
-28	comunque	comunque	CCONJ	_	_	31	advmod	_	KID=351-26
+28	comunque	comunque	ADV	_	_	31	advmod	_	KID=351-26
 29	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	31	det	_	KID=351-27
 30	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	KID=351-28
 31	città	città	NOUN	_	Gender=Fem	18	conj	_	KID=351-29|Prolonged=Yes
@@ -5446,9 +5446,9 @@
 5	abitanti	abitante	NOUN	_	Number=Plur	7	nsubj	_	KID=354-4
 6	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	7	expl	_	KID=354-5
 7	siano	essere	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	KID=354-6|Prolonged=Yes
-8	però	però	CCONJ	_	_	9	cc	_	End=1399.72|Intonation=WeaklyRising|KID=354-7
+8	però	però	ADV	_	_	9	advmod	_	End=1399.72|Intonation=WeaklyRising|KID=354-7
 9	centomila	centomila	NUM	_	NumType=Card	7	conj	_	Begin=1401.315|KID=356-0|OverlappingGroup=68|Prolonged=Yes
-10	perlom~	perlom~	X	_	_	9	dep	_	End=1402.57|ExtUPOS=ADV|Interrupted=Yes|KID=356-1|OverlappingGroup=68
+10	perlom~	x	X	_	_	9	dep	_	End=1402.57|ExtUPOS=ADV|Interrupted=Yes|KID=356-1|OverlappingGroup=68
 
 # sent_id = BOD2018_355a
 # text = non lo so no~
@@ -5458,7 +5458,7 @@
 1	non	non	ADV	_	PronType=Neg	3	advmod	_	Begin=1400.44|KID=355-0
 2	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	KID=355-1
 3	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=355-2
-4	no~	no~	X	_	_	3	parataxis	_	Interrupted=Yes|KID=355-3
+4	no~	x	X	_	_	3	parataxis	_	Interrupted=Yes|KID=355-3
 
 # sent_id = BOD2018_355b
 # text = non pensavo nemmeno fosse più grande di [TOWN_NAME]
@@ -5504,14 +5504,14 @@
 # conversation_id = BOD2018
 1	no	no	ADV	_	PronType=Neg	3	discourse	_	Begin=1406.61|KID=359-0
 2	a	a	ADP	_	_	3	case	_	KID=359-1
-3	livel~	livel~	X	_	_	0	root	_	End=1407.3|Interrupted=Yes|KID=359-2|OverlappingGroup=70
+3	livel~	x	X	_	_	0	root	_	End=1407.3|Interrupted=Yes|KID=359-2|OverlappingGroup=70
 
 # sent_id = BOD2018_360
 # text = quindi non c'ho proprio idea
 # text_conversationanalysis = [quindi non c' ho] proprio idea.
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	4	advmod	_	Begin=1406.75|KID=360-0|OverlappingGroup=70
+1	quindi	quindi	ADV	_	_	4	advmod	_	Begin=1406.75|KID=360-0|OverlappingGroup=70
 2	non	non	ADV	_	PronType=Neg	4	advmod	_	KID=360-1|OverlappingGroup=70
 3	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	4	expl	_	KID=360-2|OverlappingGroup=70|SpaceAfter=No
 4	ho	avere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=360-3|OverlappingGroup=70
@@ -5533,7 +5533,7 @@
 8	conta	contare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=361-7|Prolonged=Yes
 9	quindicimila	quindicimila	NUM	_	NumType=Card	10	nummod	_	KID=361-8
 10	abitanti	abitante	NOUN	_	Number=Plur	8	obj	_	End=1413.24|KID=361-9|Prolonged=Yes
-11	quindi	quindi	CCONJ	_	_	14	cc	_	Begin=1413.65|KID=363-0|OverlappingGroup=71|Prolonged=Yes
+11	quindi	quindi	ADV	_	_	14	advmod	_	Begin=1413.65|KID=363-0|OverlappingGroup=71|Prolonged=Yes
 12	sì	sì	ADV	_	_	14	discourse	_	KID=363-1
 13	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	14	obl	_	KID=363-2
 14	fa	fare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	KID=363-3
@@ -5543,7 +5543,7 @@
 18	studenti	studente	NOUN	_	Gender=Masc|Number=Plur	14	obl	_	KID=363-7
 19	universitari	universitario	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	End=1416.58|KID=363-8|OverlappingGroup=72
 20	e	e	CCONJ	_	_	22	cc	_	Begin=1417.28|KID=365-0|Prolonged=Yes
-21	quindi	quindi	CCONJ	_	_	22	advmod	_	KID=365-1
+21	quindi	quindi	ADV	_	_	22	advmod	_	KID=365-1
 22	sembra	sembrare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	KID=365-2|Prolonged=Yes
 23	sì	sì	ADV	_	_	22	discourse	_	KID=365-3|Prolonged=Yes
 
@@ -5573,13 +5573,13 @@
 3	realtà	realtà	NOUN	_	Gender=Fem	9	obl	_	KID=365-6
 4	di	di	ADP	_	_	5	case	_	KID=365-7
 5	[INHABITANTS_NAME]	@abitantipaese	ADJ	_	_	9	obl	_	Anonymized=Yes|KID=365-8
-6	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	9	iobj	_	KID=365-9
+6	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	9	iobj	_	KID=365-9
 7	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	9	obl	_	KID=365-10
 8	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	KID=365-11
 9	quindicimila	quindicimilare	NUM	_	_	0	root	_	KID=365-12|Prolonged=Yes
 10	e	e	CCONJ	_	_	14	cc	_	KID=365-13
 11	non	non	ADV	_	PronType=Neg	14	advmod	_	KID=365-14
-12	ce	ce	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	14	expl	_	KID=365-15
+12	ce	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	14	expl	_	KID=365-15
 13	ne	ne	PRON	_	Clitic=Yes|PronType=Prs	14	obl	_	KID=365-16
 14	son	essere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	KID=365-17
 15	più	più	ADV	_	_	14	advmod	_	KID=365-18
@@ -5631,7 +5631,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	e	e	CCONJ	_	_	4	cc	_	Begin=1438.23|KID=369-0
-2	quindi	quindi	CCONJ	_	_	4	advmod	_	KID=369-1
+2	quindi	quindi	ADV	_	_	4	advmod	_	KID=369-1
 3	sì	sì	ADV	_	_	4	advmod	_	KID=369-2|Prolonged=Yes
 4	abiterei	abitare	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=369-3
 5	a	a	ADP	_	_	6	case	_	KID=369-4
@@ -5654,7 +5654,7 @@
 # conversation_id = BOD2018
 1	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Begin=1440.04|KID=371-0|OverlappingGroup=73
 2	sto	stare	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	KID=371-1|OverlappingGroup=73
-3	p~	p~	X	_	_	5	reparandum	_	Interrupted=Yes|KID=371-2|OverlappingGroup=73
+3	p~	x	X	_	_	5	reparandum	_	Interrupted=Yes|KID=371-2|OverlappingGroup=73
 4	sto	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	KID=371-3|OverlappingGroup=73
 5	pensando	pensare	VERB	_	VerbForm=Ger	0	root	_	KID=371-4
 6-7	all'	_	_	_	_	_	_	_	KID=371-5|SpaceAfter=No
@@ -5744,7 +5744,7 @@
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	KID=375-19
 4	strano	strano	ADJ	_	Gender=Masc|Number=Sing	0	root	_	KID=375-20
 5	perché	perché	SCONJ	_	_	8	mark	_	KID=375-21
-6	comunque	comunque	CCONJ	_	_	8	advmod	_	KID=375-22
+6	comunque	comunque	ADV	_	_	8	advmod	_	KID=375-22
 7	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	8	expl	_	KID=375-23
 8	stanno	stare	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	KID=375-24
 9	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	KID=375-25
@@ -5832,7 +5832,7 @@
 3	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=382-2
 4	perché	perché	SCONJ	_	_	14	mark	_	KID=382-3
 5	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	14	nsubj	_	KID=382-4
-6	vabbè	vabbere	INTJ	_	_	14	discourse	_	KID=382-5
+6	vabbè	vabbè	INTJ	_	_	14	discourse	_	KID=382-5
 7	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	KID=382-6
 8	sud	sud	NOUN	_	_	14	obj	_	KID=382-7
 9-10	delle	_	_	_	_	_	_	_	KID=382-8
@@ -5850,7 +5850,7 @@
 # conversation_id = BOD2018
 1	son	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	aux	_	Begin=1483.121|KID=383-0|Truncated=Yes
 2	stata	essere	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	KID=383-1
-3	una	un	DET	_	_	4	det	_	KID=383-2
+3	una	uno	DET	_	_	4	det	_	KID=383-2
 4	volta	volta	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	KID=383-3|Prolonged=Yes
 5	ad	a	ADP	_	_	6	case	_	KID=383-4|Prolonged=Yes
 6	ascoli	Ascoli	PROPN	_	_	2	obl	_	KID=383-5
@@ -5865,7 +5865,7 @@
 # text_conversationanalysis = però forse è più lontano da casa tua è vero?
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	5	cc	_	Begin=1487.131|KID=384-0
+1	però	però	ADV	_	_	5	advmod	_	Begin=1487.131|KID=384-0
 2	forse	forse	ADV	_	_	5	advmod	_	KID=384-1
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	KID=384-2
 4	più	più	ADV	_	_	5	advmod	_	KID=384-3
@@ -5900,7 +5900,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	KID=385-12
-2	sta~	sta~	X	_	_	4	reparandum	_	Interrupted=Yes|KID=385-13
+2	sta~	x	X	_	_	4	reparandum	_	Interrupted=Yes|KID=385-13
 3	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	KID=385-14
 4	stavo	stare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	KID=385-15
 5	in	in	ADP	_	_	6	case	_	KID=385-16
@@ -5934,7 +5934,7 @@
 # text_conversationanalysis = però: a fermo non c' è niente. | cioè::: [xxx xxxxx]
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	6	cc	_	Begin=1499.91|KID=388-0|Prolonged=Yes
+1	però	però	ADV	_	_	6	advmod	_	Begin=1499.91|KID=388-0|Prolonged=Yes
 2	a	a	ADP	_	_	3	case	_	KID=388-1
 3	fermo	Fermo	PROPN	_	_	6	obl	_	KID=388-2
 4	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=388-3
@@ -5950,11 +5950,11 @@
 # text_conversationanalysis = [però anche fermo dovrebbe esser~
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	5	cc	_	Begin=1503.66|KID=390-0|OverlappingGroup=76
+1	però	però	ADV	_	_	5	advmod	_	Begin=1503.66|KID=390-0|OverlappingGroup=76
 2	anche	anche	ADV	_	_	3	advmod	_	KID=390-1|OverlappingGroup=76
 3	fermo	Fermo	PROPN	_	_	5	nsubj	_	KID=390-2|OverlappingGroup=76
 4	dovrebbe	dovere	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	KID=390-3|OverlappingGroup=76
-5	esser~	esser~	X	_	_	0	root	_	ExtUPOS=VERB|Interrupted=Yes|KID=390-4|OverlappingGroup=76
+5	esser~	x	X	_	_	0	root	_	ExtUPOS=VERB|Interrupted=Yes|KID=390-4|OverlappingGroup=76
 
 # sent_id = BOD2018_390b
 # text = ah no è camerino che c'ha università
@@ -6028,7 +6028,7 @@
 # text_conversationanalysis = però c' è poca gente.
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	3	cc	_	Begin=1519.207|KID=395-0
+1	però	però	ADV	_	_	3	advmod	_	Begin=1519.207|KID=395-0
 2	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	3	expl	_	KID=395-1|SpaceAfter=No
 3	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=395-2
 4	poca	poco	DET	_	PronType=Ind	5	det	_	KID=395-3
@@ -6040,7 +6040,7 @@
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	ma	ma	CCONJ	_	_	3	cc	_	Begin=1520.67|KID=396-0
-2	so~	so~	X	_	_	3	reparandum	_	ExtUPOS=VERB|Interrupted=Yes|KID=396-1
+2	so~	x	X	_	_	3	reparandum	_	ExtUPOS=VERB|Interrupted=Yes|KID=396-1
 3	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=396-2
 4-5	dell'	_	_	_	_	_	_	_	KID=396-3|SpaceAfter=No
 4	di	di	ADP	_	_	6	case	_	KID=396-3a
@@ -6095,14 +6095,14 @@
 3	architettura	architettura	NOUN	_	Gender=Fem|Number=Sing	2	nsubj	_	Intonation=WeaklyRising|KID=400-2|Prolonged=Yes
 4	c'	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	5	expl	_	KID=400-3|SpaceAfter=No
 5	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	KID=400-4|Prolonged=Yes
-6	ingegneri~	ingegneri~	X	_	_	5	nsubj	_	End=1533.01|ExtUPOS=NOUN|Interrupted=Yes|KID=400-5|OverlappingGroup=77
+6	ingegneri~	x	X	_	_	5	nsubj	_	End=1533.01|ExtUPOS=NOUN|Interrupted=Yes|KID=400-5|OverlappingGroup=77
 
 # sent_id = BOD2018_401
 # text = ingegn~ ingegneria sì
 # text_conversationanalysis = [ingegn~ ingegn]eria: sì
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	ingegn~	ingegn~	X	_	_	2	reparandum	_	Begin=1532.135|Interrupted=Yes|KID=401-0|OverlappingGroup=77
+1	ingegn~	x	X	_	_	2	reparandum	_	Begin=1532.135|Interrupted=Yes|KID=401-0|OverlappingGroup=77
 2	ingegneria	ingegneria	NOUN	_	Gender=Fem|Number=Sing	0	root	_	Coconstruct=nsubj::BOD2018_400::5|KID=401-1|OverlappingGroup=77|Prolonged=Yes
 3	sì	sì	ADV	_	_	2	advmod	_	End=1533.6|KID=401-2
 
@@ -6193,12 +6193,12 @@
 3	pure	pure	ADV	_	_	5	advmod	_	KID=408-2
 4	a	a	ADP	_	_	5	case	_	KID=408-3
 5	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	11	dislocated	_	KID=408-4
-6	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	11	iobj	_	KID=408-5
+6	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	11	iobj	_	KID=408-5
 7	l'	lo	PRON	_	Clitic=Yes|Number=Sing|Person=3|PronType=Prs	11	obj	_	KID=408-6|SpaceAfter=No
 8	hanno	avere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	KID=408-7
 9	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	KID=408-8
 10	sacco	sacco	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	KID=408-9
-11	sc~	sc~	X	_	_	1	conj:reform	_	Interrupted=Yes|KID=408-10
+11	sc~	x	X	_	_	1	conj:reform	_	Interrupted=Yes|KID=408-10
 
 # sent_id = BOD2018_408b_409
 # text = a parte io mh cioè non c'era lingue potevo anda' solamente o a urbino o a macerata
@@ -6264,7 +6264,7 @@
 # text_conversationanalysis = però in realtà io l' ho vista due volte:
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	7	cc	_	Begin=1562.636|KID=411-0
+1	però	però	ADV	_	_	7	advmod	_	Begin=1562.636|KID=411-0
 2	in	in	ADP	_	_	3	case	_	KID=411-1
 3	realtà	realtà	NOUN	_	Gender=Fem	7	obl	_	KID=411-2
 4	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	KID=411-3
@@ -6307,7 +6307,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	ehm	ehm	INTJ	_	_	4	discourse:filler	_	Begin=1571.846|KID=413-0|Prolonged=Yes
-2	però	però	CCONJ	_	_	4	cc	_	KID=413-1
+2	però	però	ADV	_	_	4	advmod	_	KID=413-1
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	KID=413-2
 4	carina	carino	ADJ	_	Gender=Fem|Number=Sing	0	root	_	KID=413-3|Prolonged=Yes
 
@@ -6341,7 +6341,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	certo	certo	ADV	_	_	4	advmod	_	Begin=1577.141|KID=414-0
-2	no~	no~	X	_	_	4	reparandum	_	Interrupted=Yes|KID=414-1
+2	no~	x	X	_	_	4	reparandum	_	Interrupted=Yes|KID=414-1
 3	non	non	ADV	_	PronType=Neg	4	advmod	_	KID=414-2
 4	penso	pensare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=414-3
 5	che	che	SCONJ	_	_	7	mark	_	KID=414-4
@@ -6362,7 +6362,7 @@
 # text_conversationanalysis = pe:rò è carina perché c' è il ma:re:: ci sta tutto sto viale coi negozi:,
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	3	cc	_	Begin=1582.495|KID=415-0|Prolonged=Yes
+1	però	però	ADV	_	_	3	advmod	_	Begin=1582.495|KID=415-0|Prolonged=Yes
 2	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	KID=415-1
 3	carina	carino	ADJ	_	Gender=Fem|Number=Sing	0	root	_	KID=415-2
 4	perché	perché	SCONJ	_	_	6	mark	_	KID=415-3
@@ -6385,7 +6385,7 @@
 # text_conversationanalysis = però [sì],
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	2	discourse	_	Begin=1588.725|KID=416-0
+1	però	però	ADV	_	_	2	discourse	_	Begin=1588.725|KID=416-0
 2	sì	sì	ADV	_	_	0	root	_	End=1589.365|Intonation=WeaklyRising|KID=416-1|OverlappingGroup=80
 
 # sent_id = BOD2018_417
@@ -6557,7 +6557,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	no	no	ADV	_	PronType=Neg	6	discourse	_	Begin=1616.01|KID=427-0|OverlappingGroup=86
-2	si	sì	INTJ	_	_	6	discourse	_	KID=427-1|OverlappingGroup=86
+2	si	sì	ADV	_	_	6	discourse	_	KID=427-1|OverlappingGroup=86
 3	effettivamente	effettivamente	ADV	_	_	6	advmod	_	KID=427-2|OverlappingGroup=86
 4	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=427-3
 5	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=427-4
@@ -6678,7 +6678,7 @@
 10-11	alle	_	_	_	_	_	_	_	KID=433-9|Prolonged=Yes
 10	a	a	ADP	_	_	9	fixed	_	KID=433-9a
 11	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	_	KID=433-9b
-12	altr~	altr~	X	_	_	13	reparandum	_	Interrupted=Yes|KID=433-10
+12	altr~	x	X	_	_	13	reparandum	_	Interrupted=Yes|KID=433-10
 13	altri	altro	DET	_	PronType=Ind	14	det	_	KID=433-11
 14	edifici	edificio	NOUN	_	Gender=Masc|Number=Plur	8	obl	_	KID=433-12
 
@@ -6687,7 +6687,7 @@
 # text_conversationanalysis = però per il resto è tutta molto::,
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	però	però	CCONJ	_	_	6	cc	_	KID=433-13
+1	però	però	ADV	_	_	6	advmod	_	KID=433-13
 2	per	per	ADP	_	_	4	case	_	KID=433-14
 3	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	KID=433-15
 4	resto	resto	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	KID=433-16
@@ -6729,7 +6729,7 @@
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	no	no	ADV	_	PronType=Neg	5	discourse	_	Begin=1658.56|KID=437-0
-2	comunque	comunque	CCONJ	_	_	5	advmod	_	KID=437-1
+2	comunque	comunque	ADV	_	_	5	advmod	_	KID=437-1
 3	non	non	ADV	_	PronType=Neg	5	advmod	_	KID=437-2
 4	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	5	expl	_	KID=437-3
 5	sta	stare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=437-4|Prolonged=Yes
@@ -6802,7 +6802,7 @@
 # text_conversationanalysis = [quindi] probabilmente dovrò andare ad ancona: e: visiterò la citta.
 # speaker_id = BO140
 # conversation_id = BOD2018
-1	quindi	quindi	CCONJ	_	_	4	cc	_	KID=442-7|OverlappingGroup=89
+1	quindi	quindi	ADV	_	_	4	advmod	_	KID=442-7|OverlappingGroup=89
 2	probabilmente	probabilmente	ADV	_	_	4	advmod	_	KID=442-8
 3	dovrò	dovere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	4	aux	_	KID=442-9
 4	andare	andare	VERB	_	VerbForm=Inf	0	root	_	KID=442-10
@@ -6884,7 +6884,7 @@
 # conversation_id = BOD2018
 1	va	andare	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Begin=1681.555|KID=450-0
 2	bene	bene	ADV	_	_	1	advmod	_	KID=450-1
-3	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	KID=450-2
+3	me	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	KID=450-2
 4	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	KID=450-3
 5	ricorderò	ricordare	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	1	conj	_	End=1682.8|Intonation=Falling|KID=450-4
 
