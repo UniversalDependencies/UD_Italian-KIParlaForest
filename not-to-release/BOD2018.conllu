@@ -513,7 +513,7 @@
 
 # sent_id = BOD2018_37a
 # text = sì cioè diciamo che io ho sempre vissuto fin da piccola con loro perché fan parte della mia famiglia non sono paren~ cioè non è una parentela di primo grado ma comunque di secron~ di secondo grado
-# text_conversationanalysis = si. cioè diciamo che io ho sempre vissuto:: fin da piccola con lo:ro perché fan parte della mia famiglia:: non sono paren~ cioè non: è una parentela di primo grado ma comunque di secron~ di secondo grado
+# text_conversationanalysis = sì. cioè diciamo che io ho sempre vissuto:: fin da piccola con lo:ro perché fan parte della mia famiglia:: non sono paren~ cioè non: è una parentela di primo grado ma comunque di secron~ di secondo grado
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=133.008|Clitic=Yes|Intonation=Falling|KID=37-0
@@ -1083,7 +1083,7 @@
 
 # sent_id = BOD2018_74_75
 # text = sì generalmente sì perché comunque sia non mh non ci sono piste ciclabili o cioè non c'è possibilità di prender la bici o cioè andare a piedi sì ma durante il giorno è possibile perché poi di sera comunque son delle strade abbastanza buie
-# text_conversationanalysis = sì generalmente sì perché comunque sia: non:: mh::, | non ci sono piste ciclabili: o: cioè non c' è possibilità di prender la bici o::: cioè andare a piedi si ma durante il giorno è possibile perché poi di sera comunque:: son delle strade: abbastanza buie:,
+# text_conversationanalysis = sì generalmente sì perché comunque sia: non:: mh::, | non ci sono piste ciclabili: o: cioè non c' è possibilità di prender la bici o::: cioè andare a piedi sì ma durante il giorno è possibile perché poi di sera comunque:: son delle strade: abbastanza buie:,
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=292.545|KID=74-0
@@ -2038,7 +2038,7 @@
 
 # sent_id = BOD2018_138_140
 # text = tutto quello che sta fuori diciamo da cioè fuori proprio no via irnerio zona irnerio così sono più sì anni cinquanta credo non lo so
-# text_conversationanalysis = tutto quello che sta fuori diciamo da:: cioè fuori proprio no via irnerio zona irnerio così: sono più:: si anni cinquanta credo. | [sì] (.) penso
+# text_conversationanalysis = tutto quello che sta fuori diciamo da:: cioè fuori proprio no via irnerio zona irnerio così: sono più:: sì anni cinquanta credo. | [sì] (.) penso
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	tutto	tutto	DET	_	Gender=Masc|Number=Sing|PronType=Tot	2	det	_	Begin=530.798|KID=138-0
@@ -2197,7 +2197,7 @@
 
 # sent_id = BOD2018_149
 # text = sì
-# text_conversationanalysis = si.
+# text_conversationanalysis = sì.
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Begin=579.39|Clitic=Yes|End=579.94|Intonation=Falling|KID=149-0
@@ -2752,7 +2752,7 @@
 
 # sent_id = BOD2018_179
 # text = sì
-# text_conversationanalysis = [si].
+# text_conversationanalysis = [sì].
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Backchannel=BOD2018_178_180::11|Begin=736.83|Clitic=Yes|End=737.34|Intonation=Falling|KID=179-0|OverlappingGroup=25
@@ -3459,7 +3459,7 @@
 
 # sent_id = BOD2018_229
 # text = sì
-# text_conversationanalysis = [si].
+# text_conversationanalysis = [sì].
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Backchannel=BOD2018_228::4|Begin=883.51|Clitic=Yes|End=884.14|Intonation=Falling|KID=229-0|OverlappingGroup=42
@@ -4188,7 +4188,7 @@
 
 # sent_id = BOD2018_274
 # text = sì
-# text_conversationanalysis = [si]
+# text_conversationanalysis = [sì]
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Backchannel=BOD2018_273::11|Begin=1073.36|Clitic=Yes|End=1073.59|KID=274-0|OverlappingGroup=52
@@ -5492,7 +5492,7 @@
 
 # sent_id = BOD2018_358
 # text = sì
-# text_conversationanalysis = [si:]
+# text_conversationanalysis = [sì:]
 # speaker_id = BO140
 # conversation_id = BOD2018
 1	sì	sì	ADV	_	_	0	root	_	Backchannel=BOD2018_355b::8|Begin=1404.2|Clitic=Yes|End=1404.79|KID=358-0|OverlappingGroup=69|Prolonged=Yes
