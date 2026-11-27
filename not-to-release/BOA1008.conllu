@@ -663,7 +663,7 @@
 # text_conversationanalysis = [quindi comunicher]ò,
 # speaker_id = BO026
 1	quindi	quindi	ADV	_	_	2	advmod	_	Begin=129.826|KID=66-0|OverlappingGroup=25
-2	comunicherò	comunicherare	VERB	_	_	0	root	_	End=130.779|Intonation=WeaklyRising|KID=66-1|OverlappingGroup=25
+2	comunicherò	comunicare	VERB	_	_	0	root	_	End=130.779|Intonation=WeaklyRising|KID=66-1|OverlappingGroup=25
 
 # sent_id = BOA1008_67
 # text = però nel caso dovessero collocarla prima manderò la valutazione scritta sono già d'accordo con la arancioni
