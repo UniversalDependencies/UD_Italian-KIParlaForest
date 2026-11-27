@@ -8670,7 +8670,7 @@
 18	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	KID=1165-8
 19	telefono	telefono	NOUN	_	Gender=Masc|Number=Sing	17	obj	_	KID=1165-9
 20	quindi	quindi	ADV	_	_	21	advmod	_	KID=1165-10
-21	interrompo	interrompere	NOUN	_	_	11	conj	_	KID=1165-11|OverlappingGroup=202
+21	interrompo	interrompere	VERB	_	_	11	conj	_	KID=1165-11|OverlappingGroup=202
 22	qua	qua	ADV	_	_	21	advmod	_	End=1815.021|KID=1165-12
 23	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	_	Begin=1815.8|KID=1168-0
 24	comunicazioni	comunicazione	NOUN	_	Gender=Fem|Number=Plur	21	obj	_	End=1816.758|KID=1168-1|OverlappingGroup=203
