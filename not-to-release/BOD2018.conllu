@@ -971,7 +971,7 @@
 19	zona	zona	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	KID=66-16
 20	dove	dove	ADV	_	_	21	reparandum	_	KID=66-17|Prolonged=Yes
 21	dove	dove	ADV	_	_	22	obl	_	KID=66-18
-22	abiti	abito	VERB	_	_	19	acl:relcl	_	End=266.05|Intonation=Rising|KID=66-19
+22	abiti	abitare	VERB	_	_	19	acl:relcl	_	End=266.05|Intonation=Rising|KID=66-19
 
 # sent_id = BOD2018_67_68
 # text = sì vabbè certo anche perché abito diciamo in una periferia cioè [TOWN_NAME] è piccola quindi appena ti sposti un po' dal centro a meno che non sia proprio la zona residenziale nuova eh entri molto nella campagna
@@ -2685,7 +2685,7 @@
 41	se	se	SCONJ	_	_	43	mark	_	KID=176-1
 42	volevo	volere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	43	aux	_	KID=176-2
 43-44	ritagliarmi	_	_	_	_	_	_	_	KID=176-3
-43	ritagliar	ritagliar	VERB	_	_	50	advcl	_	KID=176-3a
+43	ritagliar	ritagliare	VERB	_	_	50	advcl	_	KID=176-3a
 44	mi	mi	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	43	expl	_	KID=176-3b
 45	anche	anche	ADV	_	_	47	advmod	_	KID=176-4
 46	dei	del	DET	_	Gender=Masc|Number=Plur|PronType=Ind	47	det	_	KID=176-5

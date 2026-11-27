@@ -1151,7 +1151,7 @@
 # text_conversationanalysis = (allora) posto che un sacco di reti non hanno questa distinzione. maschile e femminile vanno insieme, | tutti questi dialetti ce l' hanno ancora,
 # speaker_id = TO017
 1	allora	allora	ADV	_	_	9	advmod	_	Begin=314.735|KID=144-0
-2	posto	posto	VERB	_	_	9	mark	_	KID=144-1
+2	posto	porre	VERB	_	_	9	mark	_	KID=144-1
 3	che	che	SCONJ	_	_	2	fixed	_	KID=144-2
 4	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	KID=144-3
 5	sacco	sacco	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	KID=144-4
@@ -2708,7 +2708,7 @@
 28	me	me	PRON	_	Clitic=Yes|Number=Sing|Person=1|PronType=Prs	25	iobj	_	End=793.823|KID=324-13
 29	per	per	ADP	_	_	30	case	_	Begin=794.047|KID=325-0
 30-32	raccontarvela	_	_	_	_	_	_	_	KID=325-1
-30	raccontar	raccontar	VERB	_	_	26	acl	_	End=795.276|KID=325-1a
+30	raccontar	raccontare	VERB	_	_	26	acl	_	End=795.276|KID=325-1a
 31	ve	vi	PRON	_	Clitic=Yes|Number=Plur|Person=2|PronType=Prs	30	iobj	_	End=795.276|KID=325-1b
 32	la	la	PRON	_	Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	iobj	_	End=795.276|KID=325-1c
 
