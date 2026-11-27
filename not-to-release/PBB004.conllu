@@ -5688,7 +5688,7 @@
 # text_conversationanalysis = sì: be:::h è nata che:: è (u)na città fatta così
 # speaker_id = BOI012
 1	sì	sì	ADV	_	_	0	root	_	Begin=1183.601|KID=624-0|Prolonged=Yes
-2	beh	beh	ADV	_	_	1	discourse	_	KID=624-1|Prolonged=Yes
+2	beh	beh	INTJ	_	_	1	discourse	_	KID=624-1|Prolonged=Yes
 3	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	KID=624-2
 4	nata	nascere	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	1	conj:reform	_	KID=624-3
 5	che	che	SCONJ	_	_	8	mark	_	KID=624-4|Prolonged=Yes
@@ -7104,7 +7104,7 @@
 # text = beh vabbè però se fai l'operaio metalmeccanico come me piuttosto che rimaner a lavorare a bologna e vai a lavorare a berlino e lavori alla volkswagen secondo secondo me stai meglio che qua eh
 # text_conversationanalysis = >°beh vabbè° però se fai l' operaio metalmeccanico come me piuttost(o) che rimaner a lavorare a bologna< | e vai a lavorare a berlino:: e lavori: alla volkswagen | secondo >secondo me stai< meglio che qua eh
 # speaker_id = BOI012
-1	beh	beh	ADV	_	_	5	discourse	_	Begin=1525.705|KID=807-0|PaceFast=Yes|Volume=low
+1	beh	beh	INTJ	_	_	5	discourse	_	Begin=1525.705|KID=807-0|PaceFast=Yes|Volume=low
 2	vabbè	vabbè	INTJ	_	_	5	discourse	_	KID=807-1|PaceFast=Yes|Volume=low
 3	però	però	ADV	_	_	5	advmod	_	KID=807-2|PaceFast=Yes
 4	se	se	SCONJ	_	_	5	mark	_	KID=807-3|PaceFast=Yes
