@@ -5280,7 +5280,7 @@
 # text_conversationanalysis = solo che la programmazione è alle due fino alle cinque sei (poi) basta
 # speaker_id = BO147
 # conversation_id = BOA3017
-1	so	sapere	ADV	_	_	0	root	_	Begin=1075.769|KID=691-0
+1	so	sapere	VERB	_	_	0	root	_	Begin=1075.769|KID=691-0
 2	che	che	SCONJ	_	_	5	mark	_	KID=691-1
 3	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	KID=691-2
 4	proclamazione	proclamazione	NOUN	_	Gender=Fem|Number=Sing	5	nsubj	_	KID=691-3
@@ -7796,7 +7796,7 @@
 # speaker_id = BO139
 # conversation_id = BOA3017
 1	no	no	ADV	_	PronType=Neg	2	discourse	_	Begin=1653.229|End=1653.28|KID=1056-0|OverlappingGroup=213|PauseAfter=Yes
-2	era	essere	INTJ	_	_	0	root	_	Begin=1653.229|End=1654.471|KID=1056-2|OverlappingGroup=213
+2	era	essere	VERB	_	_	0	root	_	Begin=1653.229|End=1654.471|KID=1056-2|OverlappingGroup=213
 
 # sent_id = BOA3017_1057
 # text = una cagata la deve spara' sempre e comunque xxx

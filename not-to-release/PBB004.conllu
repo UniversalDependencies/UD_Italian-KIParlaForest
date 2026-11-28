@@ -2181,7 +2181,7 @@
 1	non	non	ADV	_	PronType=Neg	3	advmod	_	Begin=434.96|KID=243-0|OverlappingGroup=54
 2	lo	lo	PRON	_	Clitic=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	KID=243-1|OverlappingGroup=54
 3	so	sapere	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	KID=243-2|OverlappingGroup=54
-4	sai	sai	ADV	_	_	3	parataxis:insert	_	KID=243-3|Prolonged=Yes
+4	sai	sapere	VERB	_	_	3	parataxis:insert	_	KID=243-3|Prolonged=Yes
 
 # sent_id = PBB004_243b
 # text = i giovani io coi giovani non ho dei gran contatti molto
