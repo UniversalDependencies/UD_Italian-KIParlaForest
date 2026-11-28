@@ -4378,7 +4378,7 @@
 8	eh	eh	INTJ	_	_	11	discourse:filler	_	ExtUPOS=INTJ|Interrupted=Yes|KID=502-6
 9	eh	eh	INTJ	_	_	11	discourse:filler	_	KID=502-7
 10	a	a	ADP	_	_	11	case	_	KID=502-8
-11	kurkh	Kurkh	NOUN	_	_	7	obl	_	KID=502-9
+11	kurkh	Kurkh	PROPN	_	_	7	obl	_	KID=502-9
 12-13	nel	_	_	_	_	_	_	_	KID=502-10
 12	in	in	ADP	_	_	14	case	_	KID=502-10a
 13	il	il	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	KID=502-10b
