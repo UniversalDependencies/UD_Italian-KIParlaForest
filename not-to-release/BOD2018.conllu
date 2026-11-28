@@ -1311,11 +1311,11 @@
 14	macchina	macchina	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	End=351.067|KID=84-11|OverlappingGroup=13
 
 # sent_id = BOD2018_85_86_87_89a
-# text = si anch'io infatti anch'io sto un po' fuori dal centro cioè io abito in questa frazione e anche solo per arrivare nel paese vero e proprio se dovessi anda' a piedi ci metterei tipo mezz'ora e quindi prendo sempre la macchina
-# text_conversationanalysis = [si: anch' io] | infatti anch' io sto un po' fuori dal centro:, cioè io abito in questa frazione: e anche solo per arrivare nel paese vero e proprio, | se dovessi anda' a piedi ci metterei tipo: mezz' ora, | e: quindi prendo sempre la macchina
+# text = sì anch'io infatti anch'io sto un po' fuori dal centro cioè io abito in questa frazione e anche solo per arrivare nel paese vero e proprio se dovessi anda' a piedi ci metterei tipo mezz'ora e quindi prendo sempre la macchina
+# text_conversationanalysis = [sì: anch' io] | infatti anch' io sto un po' fuori dal centro:, cioè io abito in questa frazione: e anche solo per arrivare nel paese vero e proprio, | se dovessi anda' a piedi ci metterei tipo: mezz' ora, | e: quindi prendo sempre la macchina
 # speaker_id = BO118
 # conversation_id = BOD2018
-1	si	sì	ADV	_	_	0	root	_	Begin=350.42|KID=85-0|OverlappingGroup=13|Prolonged=Yes
+1	sì	sì	ADV	_	_	0	root	_	Begin=350.42|KID=85-0|OverlappingGroup=13|Prolonged=Yes
 2	anch'	anche	ADV	_	_	3	advmod	_	KID=85-1|OverlappingGroup=13|SpaceAfter=No
 3	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	1	conj	_	End=351.07|KID=85-2|OverlappingGroup=13
 4	infatti	infatti	ADV	_	_	7	advmod	_	Begin=351.93|KID=86-0
@@ -6552,12 +6552,12 @@
 2	xx	x	X	_	_	1	dep	_	End=1612.555|KID=426-1|OverlappingGroup=85|Syllables=2|Unintelligible=Yes
 
 # sent_id = BOD2018_427a
-# text = no si effettivamente non ci stanno edifici che m'hanno lasciato oddio che bella ancona
-# text_conversationanalysis = [no si effettivamente] non ci stanno: edifici che m' (hanno lasciato oddio che bella ancona
+# text = no sì effettivamente non ci stanno edifici che m'hanno lasciato oddio che bella ancona
+# text_conversationanalysis = [no sì effettivamente] non ci stanno: edifici che m' (hanno lasciato oddio che bella ancona
 # speaker_id = BO118
 # conversation_id = BOD2018
 1	no	no	ADV	_	PronType=Neg	6	discourse	_	Begin=1616.01|KID=427-0|OverlappingGroup=86
-2	si	sì	ADV	_	_	6	discourse	_	KID=427-1|OverlappingGroup=86
+2	sì	sì	ADV	_	_	6	discourse	_	KID=427-1|OverlappingGroup=86
 3	effettivamente	effettivamente	ADV	_	_	6	advmod	_	KID=427-2|OverlappingGroup=86
 4	non	non	ADV	_	PronType=Neg	6	advmod	_	KID=427-3
 5	ci	ci	PRON	_	Clitic=Yes|Number=Plur|Person=1|PronType=Prs	6	expl	_	KID=427-4

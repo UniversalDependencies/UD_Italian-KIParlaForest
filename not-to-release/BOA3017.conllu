@@ -1877,7 +1877,7 @@
 # speaker_id = BO147
 # conversation_id = BOA3017
 1	lei	lei	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Prs	0	root	_	Begin=381.076|KID=235-0
-2	ahh	ah	INTJ	_	_	1	ccomp:reported	_	End=382.206|KID=235-1
+2	ahh	ahh	INTJ	_	_	1	ccomp:reported	_	End=382.206|KID=235-1
 3	io	io	PRON	_	Number=Sing|Person=1|PronType=Prs	2	conj	_	Begin=384.816|End=385.376|KID=239-0
 4	cioè	cioè	CCONJ	_	_	3	discourse	_	Begin=386.171|End=386.821|KID=240-0
 5	ma	ma	CCONJ	_	_	3	discourse	_	Begin=387.891|End=389.201|KID=241-0|Prolonged=Yes
