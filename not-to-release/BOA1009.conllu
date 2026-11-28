@@ -1448,7 +1448,7 @@
 5	ha	avere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	KID=118-4
 6	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	KID=118-5
 7	genitori	genitore	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	KID=118-6
-8	sordi	sorde	ADJ	_	_	7	amod	_	KID=118-7
+8	sordi	sordo	ADJ	_	_	7	amod	_	KID=118-7
 9	e	e	CCONJ	_	_	12	cc	_	KID=118-8
 10	lui	lui	PRON	_	Number=Sing|Person=3|PronType=Prs	12	nsubj	_	KID=118-9
 11	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	KID=118-10
@@ -1893,7 +1893,7 @@
 20	di	di	ADP	_	_	21	case	_	KID=152-17
 21	insegnanti	insegnante	NOUN	_	Number=Plur	11	nmod	_	KID=152-18|Prolonged=Yes
 22	sia	sia	CCONJ	_	_	23	cc	_	KID=152-19
-23	sordi	sordare	VERB	_	_	21	amod	_	KID=152-20
+23	sordi	sordo	ADJ	_	_	21	amod	_	KID=152-20
 24	che	che	CCONJ	_	_	25	cc	_	KID=152-21|OverlappingGroup=80
 25	udenti	udente	ADJ	_	_	23	conj	_	End=382.226|Intonation=Falling|KID=152-22|OverlappingGroup=80
 
