@@ -473,7 +473,7 @@
 2	si	si	PRON	_	Clitic=Yes|Person=3|PronType=Prs	3	expl	_	KID=34-12
 3	vedono	vedere	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	KID=34-13
 4	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	KID=34-14
-5	monti	monti	NOUN	_	_	3	nsubj	_	KID=34-15
+5	monti	monte	NOUN	_	_	3	nsubj	_	KID=34-15
 6	gli	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	KID=34-16
 7	appennini	Appennini	PROPN	_	_	5	conj:reform	_	KID=34-17|Prolonged=Yes
 8	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	reparandum	_	End=126.04|KID=34-18|Prolonged=Yes
@@ -524,7 +524,7 @@
 6	ho	avere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	aux	_	KID=37-5
 7	sempre	sempre	ADV	_	_	8	advmod	_	KID=37-6
 8	vissuto	vivere	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	ccomp	_	KID=37-7|Prolonged=Yes
-9	fin	fin	ADP	_	ExtPos=ADP	11	case	_	KID=37-8
+9	fin	fino	ADP	_	ExtPos=ADP	11	case	_	KID=37-8
 10	da	da	ADP	_	_	9	fixed	_	KID=37-9
 11	piccola	piccolo	ADJ	_	Gender=Fem|Number=Sing	8	obl	_	KID=37-10
 12	con	con	ADP	_	_	13	case	_	KID=37-11
@@ -1705,7 +1705,7 @@
 21	quattro	quattro	NUM	_	NumType=Card	22	nummod	_	KID=115-4
 22	anni	anno	NOUN	_	Gender=Masc|Number=Plur	20	obl	_	KID=115-5|Prolonged=Yes
 23	in	in	ADP	_	_	24	case	_	KID=115-6
-24	doppia	doppio	NOUN	_	_	20	obl	_	End=438.98|Intonation=WeaklyRising|KID=115-7
+24	doppia	doppia	NOUN	_	_	20	obl	_	End=438.98|Intonation=WeaklyRising|KID=115-7
 25	e	e	CCONJ	_	_	29	cc	_	Begin=439.91|KID=116-0|Prolonged=Yes
 26	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	KID=116-1
 27	casa	casa	NOUN	_	Gender=Fem|Number=Sing	29	nsubj	_	KID=116-2
@@ -2011,7 +2011,7 @@
 # conversation_id = BOD2018
 1	cioè	cioè	CCONJ	_	_	7	cc	_	Begin=521.025|KID=135-0|Prolonged=Yes
 2	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	3	det	_	KID=135-1
-3	vie	vie	NOUN	_	_	7	nsubj	_	KID=135-2
+3	vie	via	NOUN	_	_	7	nsubj	_	KID=135-2
 4	storiche	storico	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	KID=135-3|Prolonged=Yes
 5	sono	essere	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	End=523.12|KID=135-4|Prolonged=Yes
 6	dai	dare	VERB	_	_	7	discourse	_	KID=136-0
@@ -3383,7 +3383,7 @@
 6-7	dalle	_	_	_	_	_	_	_	KID=220-5
 6	da	da	ADP	_	_	8	case	_	KID=220-5a
 7	le	il	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	_	KID=220-5b
-8	mura	mura	NOUN	_	_	5	obl	_	End=872.467|Intonation=WeaklyRising|KID=220-6|Prolonged=Yes
+8	mura	muro	NOUN	_	_	5	obl	_	End=872.467|Intonation=WeaklyRising|KID=220-6|Prolonged=Yes
 9	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	Begin=872.73|KID=221-0
 10	diversa	diverso	ADJ	_	Gender=Fem|Number=Sing	1	conj	_	KID=221-1
 11	bologna	Bologna	PROPN	_	_	14	nsubj	_	KID=221-2|Prolonged=Yes
@@ -3893,7 +3893,7 @@
 36	bellissima	bello	ADJ	_	Degree=Abs|Gender=Fem|Number=Sing	35	amod	_	KID=257-9|Prolonged=Yes
 37	per	per	ADP	_	_	39	case	_	KID=257-10
 38	i	il	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	39	det	_	KID=257-11
-39	monti	monti	NOUN	_	_	33	obl	_	KID=257-12
+39	monti	monte	NOUN	_	_	33	obl	_	KID=257-12
 40	bella	bello	ADJ	_	Gender=Fem|Number=Sing	35	amod	_	End=999.65|Intonation=WeaklyRising|KID=257-13
 
 # sent_id = BOD2018_258_259

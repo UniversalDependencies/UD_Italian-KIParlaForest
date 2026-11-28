@@ -248,7 +248,7 @@
 4	non	non	ADV	_	PronType=Neg	7	advmod	_	KID=20-3
 5	sono	essere	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	KID=20-4
 6	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	KID=20-5
-7	esperta	esperta	NOUN	_	Gender=Fem|Number=Sing	0	root	_	KID=20-6
+7	esperta	esperto	NOUN	_	Gender=Fem|Number=Sing	0	root	_	KID=20-6
 8-9	della	_	_	_	_	_	_	_	KID=20-7|OverlappingGroup=8
 8	di	di	ADP	_	_	10	case	_	KID=20-7a
 9	la	il	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	KID=20-7b
