@@ -8371,12 +8371,12 @@
 1	ah	ah	INTJ	_	_	0	root	_	Begin=1753.031|End=1753.364|KID=1129-0
 
 # sent_id = BOA3017_1131
-# text = scienze erobistiche
+# text = scienze erboristiche
 # text_conversationanalysis = <sci[enze erobistiche]>?
 # speaker_id = BO147
 # conversation_id = BOA3017
 1	scienze	scienza	NOUN	_	Gender=Fem|Number=Plur	0	root	_	Begin=1755.243|KID=1131-0|OverlappingGroup=198|PaceSlow=Yes
-2	erobistiche	erobistico	ADJ	_	_	1	amod	_	End=1757.643|Intonation=Rising|KID=1131-1|OverlappingGroup=198|PaceSlow=Yes
+2	erboristiche	erboristico	ADJ	_	_	1	amod	_	End=1757.643|Intonation=Rising|KID=1131-1|OverlappingGroup=198|PaceSlow=Yes
 
 # sent_id = BOA3017_1132_1133
 # text = che figata scienze erboristiche fighissimo

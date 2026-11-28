@@ -8241,7 +8241,7 @@
 29	è	essere	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	reparandum	_	Begin=2506.258|End=2506.605|Intonation=WeaklyRising|KID=978-0
 30	eh	eh	INTJ	_	_	32	discourse:filler	_	Begin=2507.104|End=2508.334|KID=979-0|Prolonged=Yes
 31	è	essere	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	Begin=2508.951|KID=980-0
-32	incerta	incerto	VERB	_	_	8	conj	_	End=2509.916|Intonation=Falling|KID=980-1
+32	incerta	incerto	ADJ	_	_	8	conj	_	End=2509.916|Intonation=Falling|KID=980-1
 
 # sent_id = TOD1005bis_981_982
 # text = ce n'è una in particolare che è più vecchia che si pensa
